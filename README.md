@@ -2,7 +2,7 @@
 
 Code, archived measurements and analysis for **Copula-CODINE for Blind Source Separation with Prescribed Dependence**, by **Soukaina Elharouri and Abdelghani Ghazdali**, *Applied Soft Computing, under revision* (2026), manuscript ASOC-D-26-12196, revision R2.
 
-Copula-CODINE BSS estimates a linear separator using samples from a prescribed target copula, a neural density-ratio critic and smoothed marginal transforms. This release provides the implemented solver, experiment protocols, comparator implementations where redistribution is supported, and numerical records behind the article and supplement. See [CITATION.cff](CITATION.cff) for citation metadata; the repository URL and DOI are intentionally unset.
+Copula-CODINE BSS estimates a linear separator using samples from a prescribed target copula, a neural density-ratio critic and smoothed marginal transforms. This release provides the implemented solver, experiment protocols, comparator implementations where redistribution is supported, and numerical records behind the article and supplement. See [CITATION.cff](CITATION.cff) for citation metadata. Repository: https://github.com/elharourisokainacontact-sudo/copula-codine-bss
 
 ## Installation
 
@@ -144,7 +144,7 @@ These are archived measurements, not timing guarantees. Instrumented runs can ta
 
 Their saved measurements remain readable and aggregatable in data/. New separation runs for these two methods cannot be reproduced with this release alone.
 
-Large binary output/input archives and full checkpoint histories are not bundled. The planned external archive has no release URL or DOI yet. Commands in the result catalogue use the distributed records and compact inputs, and do not need those archives. Historical full-training and precision-campaign scripts can require the omitted frozen input archives; do not infer that every historical campaign is runnable from this repository alone. The single authorized smoke replay reconstructs its data without those archives.
+Large binary output/input archives and full checkpoint histories are not bundled. Commands in the result catalogue use the distributed records and compact inputs, and do not need those archives. Historical full-training and precision-campaign scripts can require the omitted frozen input archives; do not infer that every historical campaign is runnable from this repository alone. The single authorized smoke replay reconstructs its data without those archives.
 
 ## License and third-party code
 
