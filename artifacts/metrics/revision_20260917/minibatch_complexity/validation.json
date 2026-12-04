@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "cases": 6,
+  "torch": "2.5.1+cu118",
+  "device": "cpu",
+  "observation": "D matrix products of shapes (M,M) @ (M,D) per separator phase",
+  "cost_of_these_products": "Theta(M^2 D^2) using conventional dense multiplication",
+  "purpose": "Structural operation audit, not a timing fit or asymptotic runtime experiment",
+  "implementation_sha256": "35fd5f66c19837aad12bdc8a0280bfd59e16f71e668503852cec500ab0917f93"
+}

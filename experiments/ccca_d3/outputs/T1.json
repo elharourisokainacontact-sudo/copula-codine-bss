@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "elapsed_seconds": 0.08350020018406212,
+  "details": {
+    "test": "T1",
+    "n_points": 20000,
+    "seed": 8101,
+    "quantity": "log-density",
+    "absolute_tolerance": 1e-12,
+    "cases": [
+      {
+        "theta": 1.01,
+        "max_absolute_error": 7.105427357601002e-15,
+        "mean_absolute_error": 2.895258956626262e-16,
+        "max_absolute_density_error_informative": 1.9095836023552692e-14
+      },
+      {
+        "theta": 1.25,
+        "max_absolute_error": 5.773159728050814e-15,
+        "mean_absolute_error": 3.1973100382554077e-16,
+        "max_absolute_density_error_informative": 3.552713678800501e-14
+      },
+      {
+        "theta": 1.42857,
+        "max_absolute_error": 4.218847493575595e-15,
+        "mean_absolute_error": 3.28268705621082e-16,
+        "max_absolute_density_error_informative": 9.947598300641403e-14
+      },
+      {
+        "theta": 2,
+        "max_absolute_error": 4.440892098500626e-15,
+        "mean_absolute_error": 3.527870703901037e-16,
+        "max_absolute_density_error_informative": 2.4158453015843406e-13
+      },
+      {
+        "theta": 5,
+        "max_absolute_error": 1.4210854715202004e-14,
+        "mean_absolute_error": 1.0385160179732233e-15,
+        "max_absolute_density_error_informative": 2.3305801732931286e-12
+      },
+      {
+        "theta": 10,
+        "max_absolute_error": 2.842170943040401e-14,
+        "mean_absolute_error": 2.1688328216695753e-15,
+        "max_absolute_density_error_informative": 3.296918293926865e-12
+      }
+    ]
+  }
+}

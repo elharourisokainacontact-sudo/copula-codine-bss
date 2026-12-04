@@ -1,0 +1,248 @@
+[
+  {
+    "t": 312713.1987323,
+    "rss": 595394560,
+    "Dedicated Usage": 128806912,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312713.311065,
+    "rss": 739991552,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312713.4119629,
+    "rss": 740016128,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312713.523474,
+    "rss": 740040704,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312713.6262031,
+    "rss": 740061184,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312713.7272323,
+    "rss": 740081664,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312713.8437769,
+    "rss": 740098048,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312713.9503023,
+    "rss": 740118528,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.0586798,
+    "rss": 740130816,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.1679814,
+    "rss": 740167680,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.2856098,
+    "rss": 740188160,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.3877599,
+    "rss": 740196352,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.5113382,
+    "rss": 740204544,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.6186577,
+    "rss": 740331520,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.7292822,
+    "rss": 740347904,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.8346548,
+    "rss": 740360192,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312714.9376196,
+    "rss": 740364288,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.041881,
+    "rss": 740368384,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.1505227,
+    "rss": 740384768,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.2546574,
+    "rss": 740388864,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.3567471,
+    "rss": 740397056,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.4680264,
+    "rss": 740405248,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.5723961,
+    "rss": 740413440,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.6729514,
+    "rss": 740421632,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.7878112,
+    "rss": 740433920,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.8881664,
+    "rss": 740438016,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312715.9887087,
+    "rss": 740446208,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.1024845,
+    "rss": 740458496,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.2103542,
+    "rss": 740470784,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.3119438,
+    "rss": 740478976,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.4264697,
+    "rss": 740483072,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.5272978,
+    "rss": 740499456,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.6392324,
+    "rss": 740507648,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.7423544,
+    "rss": 740515840,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.8434171,
+    "rss": 740524032,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312716.9527859,
+    "rss": 740532224,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312717.0590135,
+    "rss": 740540416,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312717.1675042,
+    "rss": 740552704,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312717.268228,
+    "rss": 740560896,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312717.3724392,
+    "rss": 740564992,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312717.416197,
+    "rss": 741195776,
+    "Dedicated Usage": 239955968,
+    "Shared Usage": 88080384
+  }
+]

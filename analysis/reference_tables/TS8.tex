@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{\revtwo{CCCA precision comparison over five paired seeds.
+Time and SNR are means \(\pm\) sample SD; memory is the mean peak
+CUDA tensor allocation. Cap/tol. counts runs ending at the 500-update
+cap or the \(10^{-6}\) tolerance.}}
+\label{tab:ccca_precision}
+\revtwo{%
+\begin{tabular}{@{}rlrrrc@{}}
+\toprule
+\(N\) & Precision & Time (s) & SNR (dB) & Alloc. (GiB) & Cap / tol. \\
+\midrule
+1000 & float64 & \(4.25\pm0.04\) & \(30.07\pm1.76\) & 0.077 & 5/0 \\
+1000 & float32 & \(2.59\pm0.07\) & \(30.07\pm1.76\) & 0.042 & 5/0 \\
+2000 & float64 & \(13.27\pm0.05\) & \(36.98\pm7.08\) & 0.279 & 5/0 \\
+2000 & float32 & \(5.69\pm0.03\) & \(36.98\pm7.08\) & 0.144 & 5/0 \\
+5000 & float64 & \(75.84\pm0.05\) & \(42.54\pm13.09\) & 0.771 & 5/0 \\
+5000 & float32 & \(29.93\pm0.07\) & \(42.54\pm13.08\) & 0.391 & 5/0 \\
+7000 & float64 & \(146.53\pm1.16\) & \(43.37\pm4.85\) & 1.078 & 4/1 \\
+7000 & float32 & \(57.12\pm0.51\) & \(43.37\pm4.85\) & 0.545 & 4/1 \\
+\bottomrule
+\end{tabular}}
+\end{table}

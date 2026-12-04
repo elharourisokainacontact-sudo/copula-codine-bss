@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Arithmetic per complete run and separate exp/erf
+evaluation counts. The values coincide across precisions at the
+displayed rounding.}}
+\label{tab:comparator_flops}
+\revtwo{%
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Method & Updates & \makecell{Analytical\\FLOPs} & \makecell{Instrumented\\FLOPs} & Invisible &
+\makecell{exp/erf\\(\(\times10^9\))} \\
+\midrule
+Copula-CODINE BSS & 800 & \(1.17\times10^{12}\) & \(1.12\times10^{12}\) & --- & 8.39 / 6.71 \\
+Keziou & 30 & \(4.75\times10^{10}\) & \(2.11\times10^{10}\) & 55.6\% & 3.84 / 1.92 \\
+CCCA & 500 & \(5.12\times10^{11}\) & \(1.52\times10^{11}\) & 70.3\% & 32.0 / 16.0 \\
+\bottomrule
+\end{tabular}}
+\end{table}

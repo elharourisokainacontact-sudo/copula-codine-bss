@@ -1,0 +1,22 @@
+folder,method,N,D,epochs,batch,critic_steps,eval_every,dtype
+experience_1,Copula-CODINE BSS,4000,2,800,1024.0,3.0,100.0,float32
+experience_1,Keziou 2014,4000,2,30,,,,float64
+experience_2,Copula-CODINE BSS,4000,2,800,1024.0,3.0,100.0,float32
+experience_2,Keziou 2014 (FGM theta>0),4000,2,30,,,,float64
+experience_3,Copula-CODINE BSS,1000,2,800,1000.0,3.0,100.0,float32
+experience_3,Keziou 2014 (FGM theta>0),1000,2,30,,,,float64
+experience_3,Copula-CODINE BSS,2000,2,800,1024.0,3.0,100.0,float32
+experience_3,Keziou 2014 (FGM theta>0),2000,2,30,,,,float64
+experience_3,Copula-CODINE BSS,5000,2,800,1024.0,3.0,100.0,float32
+experience_3,Keziou 2014 (FGM theta>0),5000,2,30,,,,float64
+experience_3,Copula-CODINE BSS,7000,2,800,1024.0,3.0,100.0,float32
+experience_3,Keziou 2014 (FGM theta>0),7000,2,30,,,,float64
+experience_4,Copula-CODINE BSS,20000,2,1000,1024.0,3.0,100.0,float32
+experience_4,Copula-CODINE BSS,20000,3,1000,1024.0,3.0,100.0,float32
+experience_4,Copula-CODINE BSS,20000,5,1000,1024.0,3.0,100.0,float32
+experience_4,Copula-CODINE BSS,20000,8,1000,1024.0,3.0,100.0,float32
+experience_4,Copula-CODINE BSS,20000,10,1000,1024.0,3.0,100.0,float32
+experience_5,Copula-CODINE BSS,4000,2,800,1024.0,3.0,100.0,float32
+experience_5,Keziou 2014 (FGM theta>0),4000,2,30,,,,float64
+experience_6,Copula-CODINE BSS,4000,2,800,1024.0,3.0,100.0,float32
+experience_6,Keziou 2014 (matched copula),4000,2,30,,,,float64

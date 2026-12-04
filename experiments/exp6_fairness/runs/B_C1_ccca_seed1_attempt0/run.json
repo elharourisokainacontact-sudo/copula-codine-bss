@@ -1,0 +1,135 @@
+{
+  "tag": "B_C1_ccca_seed1_attempt0",
+  "task": "B",
+  "cell": "C1",
+  "seed": 1,
+  "method": "ccca",
+  "attempt": 0,
+  "block": 21,
+  "total_s": 918.4362784000114,
+  "optimization_s": 918.4327333999681,
+  "updates": 1000,
+  "stop_reason": "update_cap",
+  "first_tolerance_update": 545,
+  "scores": {
+    "final": {
+      "SNR": 24.752247822765618,
+      "MSE": 0.0039242888810689,
+      "corr": 0.9980353997342208,
+      "Amari": 0.06906056973335445,
+      "worst_SNR": 22.239095651331716,
+      "per_source": [
+        {
+          "variance": 0.999999999999986,
+          "mse": 0.0018769815365324142,
+          "abs_corr": 0.9990610684354921,
+          "snr_db": 27.265399994199516,
+          "beta": 1.0785316394291078,
+          "mse_identity": 0.0018769815365329027,
+          "estimate_variance": 0.8580612534002776
+        },
+        {
+          "variance": 0.9999999999999656,
+          "mse": 0.005971596225605386,
+          "abs_corr": 0.9970097310329495,
+          "snr_db": 22.239095651331716,
+          "beta": 0.9332152489830762,
+          "mse_identity": 0.005971596225605408,
+          "estimate_variance": 1.1413928323125713
+        }
+      ],
+      "perm": [
+        0,
+        1
+      ]
+    }
+  },
+  "published_check": {},
+  "peak_cuda": {
+    "allocated": 1647645184,
+    "reserved": 2170552320
+  },
+  "baseline_cuda": {
+    "allocated": 8519680,
+    "reserved": 20971520
+  },
+  "process_peaks": {
+    "rss": 877039616,
+    "Dedicated Usage": 2311958528,
+    "Shared Usage": 88080384
+  },
+  "memory_errors": [],
+  "input_hashes": {
+    "S": "d02b5c8a15693253599f635de8512f2d4a1686ad77db5f457b19d3cb1e10851c",
+    "X": "52d193314b8b39fff312dd875edd783274c78754ae1f0a6ffd24fa92883fdab1",
+    "A_eff": "0973e76a0968bdc16f151dce738bc2a7da48ccaeea9dfafffc52abfc5afabb78",
+    "A": "06db343cc6806912074a2a890906b286a06b96ddb2706abfe8146f5f788a6bcd"
+  },
+  "output_hashes": {
+    "final_Y": "ed3b82146af142f5c1073d1f2af0edce9bdb4473d6b4e0a5583fc0a7e5fc3e75",
+    "final_W": "f913167467d266d1b5bdd062f3cab518df188691523d4dea44f7c90126ee7d92",
+    "final_B": "f913167467d266d1b5bdd062f3cab518df188691523d4dea44f7c90126ee7d92"
+  },
+  "output_file_sha256": "50884875c5254fa970a84c4f9120b010dcc2d7124f88b0d4ba2c7419561a8ff8",
+  "protocol_sha256": "ba8fc686f200ccb5d62a66333537aa17fac678ad34ddc6fe9d7e5269ecdb6d01",
+  "code_sha256": {
+    "experiments/exp6_fairness/worker_v2.py": "1a7432a7029e73aa8bc16a4565a25513d334afffc9ecdbf8a549947045c7cd88",
+    "experiments/exp6_fairness/solvers.py": "a170f6e93fd9e57e5df2a84628769cf18388ac7ef8fc712c9b964a13102a7c8f",
+    "experiments/exp6_fairness/common.py": "6ad570b65bd6c7afff946b259da341a2e59b6404ccab362e254b215d099b9afa",
+    "experiments/exp6_fairness/sources/ccca_blocked_nd_precision.py": "b74a5cf14d75bb336be76685ea1bd0bc300f180e6dcfa688c35e969afdf24081",
+    "experiments/exp6_fairness/sources/ccca_precision_original.py": "1409126ff87dcac43ba31ce2210f735c74cb9079bc7582968d88d3444eb3ce07",
+    "experiments/exp6_fairness/sources/codine_instrumented.py": "ac5dd92d59cf4876d76e99eaf61dbfcfa2246736302ff37c549586574408e8b7",
+    "experiments/exp6_fairness/sources/gumbel_density_nd_precision.py": "2fab2f7ff758de1f7a157ad690f5ae94be03f7ea5f436c5ccf899c204332e401"
+  },
+  "environment_start": {
+    "utc": "2026-11-22T20:29:24.544886+00:00",
+    "pid": 27532,
+    "power": {
+      "ok": true,
+      "AC": 1,
+      "battery_percent": 100
+    },
+    "power_plan": {
+      "returncode": 0,
+      "stdout": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "stderr": ""
+    },
+    "locked": false,
+    "gpu": {
+      "returncode": 0,
+      "stdout": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], memory.used [MiB]\nNVIDIA GeForce RTX 2060, 536.99, P8, 300 MHz, 405 MHz, 69, 13.16 W, 877 MiB",
+      "stderr": ""
+    },
+    "python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.23.5",
+    "torch": "2.5.1+cu118",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 6
+  },
+  "environment_end": {
+    "utc": "2026-11-22T20:44:43.614124+00:00",
+    "pid": 27532,
+    "power": {
+      "ok": true,
+      "AC": 1,
+      "battery_percent": 100
+    },
+    "power_plan": {
+      "returncode": 0,
+      "stdout": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "stderr": ""
+    },
+    "locked": false,
+    "gpu": {
+      "returncode": 0,
+      "stdout": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], memory.used [MiB]\nNVIDIA GeForce RTX 2060, 536.99, P0, 1845 MHz, 5479 MHz, 79, 75.97 W, 3091 MiB",
+      "stderr": ""
+    },
+    "python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.23.5",
+    "torch": "2.5.1+cu118",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 6
+  },
+  "imports_during_timing": []
+}

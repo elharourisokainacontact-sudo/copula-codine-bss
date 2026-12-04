@@ -1,0 +1,22 @@
+{
+  "d": 3,
+  "block_size": 512,
+  "N": 20000,
+  "seed": 0,
+  "theta": 1.4285714285714286,
+  "max_updates": 1,
+  "status": "completed",
+  "pid": 5756,
+  "allocated": 993643520,
+  "reserved": 1191182336,
+  "driver_total": 6442123264,
+  "driver_free": 5368709120,
+  "X_sha256": "aa90f28ea3c1cd0842722fff3c98076b8741a903796f3328f2ac98f4b7e47f2a",
+  "gpu": "NVIDIA GeForce RTX 2060",
+  "torch": "2.5.1+cu118",
+  "cuda": "11.8",
+  "peak_reset": true,
+  "seconds": 4.9760038000531495,
+  "updates": 1,
+  "stop_reason": "update_cap"
+}

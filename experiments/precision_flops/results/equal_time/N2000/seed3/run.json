@@ -1,0 +1,14 @@
+{
+  "N": 2000,
+  "seed": 3,
+  "method": "CCCA float32",
+  "pid": 34600,
+  "status": "ok",
+  "last_update_norm": 4.3928856030106544e-05,
+  "attempted": 500,
+  "stop_reason": "update_cap",
+  "updates": 500,
+  "time_train_s": 5.430367198772728,
+  "final_snr": 33.68065853491508,
+  "same_separator_as_total_call": true
+}

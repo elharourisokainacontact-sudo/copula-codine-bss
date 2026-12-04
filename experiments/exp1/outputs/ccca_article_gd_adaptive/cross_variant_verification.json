@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "adaptive": {
+      "verified_seeds": 5,
+      "max_metric_recalculation_error": 0.0,
+      "initial_mean_snr_db": 13.174913596835788,
+      "runs_improving_input_snr": 5,
+      "stop_reasons": {
+        "update_cap": 5
+      },
+      "original_ccca_fidelity_certified": false
+    },
+    "frozen": {
+      "verified_seeds": 5,
+      "max_metric_recalculation_error": 0.0,
+      "initial_mean_snr_db": 13.174913596835788,
+      "runs_improving_input_snr": 5,
+      "stop_reasons": {
+        "update_cap": 5
+      },
+      "original_ccca_fidelity_certified": false
+    }
+  },
+  "matched_source_and_mixing_cases": 5,
+  "snapshot_hashes_verified": true,
+  "parameters_zero_verified": true,
+  "stopping_rules_verified": true
+}

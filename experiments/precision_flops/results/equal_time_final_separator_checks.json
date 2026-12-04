@@ -1,0 +1,57 @@
+[
+  {
+    "N": 2000,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "N": 2000,
+    "seed": 1,
+    "identical": true
+  },
+  {
+    "N": 2000,
+    "seed": 2,
+    "identical": true
+  },
+  {
+    "N": 2000,
+    "seed": 3,
+    "identical": true
+  },
+  {
+    "N": 2000,
+    "seed": 4,
+    "identical": true
+  },
+  {
+    "N": 4000,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "N": 7000,
+    "seed": 0,
+    "identical": true
+  },
+  {
+    "N": 7000,
+    "seed": 1,
+    "identical": true
+  },
+  {
+    "N": 7000,
+    "seed": 2,
+    "identical": true
+  },
+  {
+    "N": 7000,
+    "seed": 3,
+    "identical": true
+  },
+  {
+    "N": 7000,
+    "seed": 4,
+    "identical": true
+  }
+]

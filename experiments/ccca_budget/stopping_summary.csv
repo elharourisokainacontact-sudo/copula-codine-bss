@@ -1,0 +1,11 @@
+N,seed,first_tolerance_update,completed_updates,stop_reason
+4000,0,777,1000,update_cap
+4000,1,525,1000,update_cap
+4000,2,733,1000,update_cap
+4000,3,726,1000,update_cap
+4000,4,988,1000,update_cap
+7000,0,923,1000,update_cap
+7000,1,829,1000,update_cap
+7000,2,997,1000,update_cap
+7000,3,490,1000,update_cap
+7000,4,829,1000,update_cap

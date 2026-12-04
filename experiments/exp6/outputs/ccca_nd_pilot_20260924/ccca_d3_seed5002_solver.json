@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "converged": true,
+    "stop_reason": "gradient_tolerance",
+    "attempted_updates": 16,
+    "objective_calls": 18,
+    "final_objective": -0.17395428418546913,
+    "final_gradient_norm": 1.998278930598193e-08,
+    "final_gradient_max_abs": 1.4838735527974121e-08,
+    "separator_condition": 1.1973796280404507,
+    "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+    "original_ccca_fidelity_certified": false
+  },
+  "history": [
+    {
+      "update": 1,
+      "objective": -0.12701082333714558,
+      "gradient_norm": 0.1319087961545314
+    },
+    {
+      "update": 2,
+      "objective": -0.13667005896843518,
+      "gradient_norm": 0.12093981863165142
+    },
+    {
+      "update": 3,
+      "objective": -0.15312707538827858,
+      "gradient_norm": 0.17057841612318267
+    },
+    {
+      "update": 4,
+      "objective": -0.16745355764270717,
+      "gradient_norm": 0.10068469544665962
+    },
+    {
+      "update": 5,
+      "objective": -0.17170292263530776,
+      "gradient_norm": 0.05355612634797602
+    },
+    {
+      "update": 6,
+      "objective": -0.17365522168461348,
+      "gradient_norm": 0.020623809399762688
+    },
+    {
+      "update": 7,
+      "objective": -0.1738089547780751,
+      "gradient_norm": 0.008801946841785094
+    },
+    {
+      "update": 8,
+      "objective": -0.17386669895490656,
+      "gradient_norm": 0.006534883180246921
+    },
+    {
+      "update": 9,
+      "objective": -0.17392054374420365,
+      "gradient_norm": 0.005912567366872774
+    },
+    {
+      "update": 10,
+      "objective": -0.17395016800989793,
+      "gradient_norm": 0.0025164235673477337
+    },
+    {
+      "update": 11,
+      "objective": -0.17395401953720616,
+      "gradient_norm": 0.0005834011524102832
+    },
+    {
+      "update": 12,
+      "objective": -0.1739542574244633,
+      "gradient_norm": 0.00013992376578741484
+    },
+    {
+      "update": 13,
+      "objective": -0.17395428253033698,
+      "gradient_norm": 4.557206976048938e-05
+    },
+    {
+      "update": 14,
+      "objective": -0.1739542841532304,
+      "gradient_norm": 8.064182628245806e-06
+    },
+    {
+      "update": 15,
+      "objective": -0.17395428418342562,
+      "gradient_norm": 2.456511935345912e-06
+    },
+    {
+      "update": 16,
+      "objective": -0.17395428418546913,
+      "gradient_norm": 1.998278930598193e-08
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "method": "keziou_float64",
+    "outputs_identical_all_four": true,
+    "distinct_pids": [
+      34280,
+      17036,
+      28964,
+      37392
+    ],
+    "profile_full_coverage": true,
+    "profile_updates": 30,
+    "unmodelled_operators": [],
+    "positive_flop_operators": [
+      "aten::mm",
+      "aten::mul",
+      "aten::add"
+    ],
+    "arithmetic_per_update_min": 1584280024,
+    "arithmetic_per_update_max": 1584280024,
+    "analytical_initial": 88000,
+    "static_prediction_per_update": 1584280024,
+    "static_prediction_matches": true,
+    "static_prediction_initial": 88000,
+    "initial_prediction_matches": true,
+    "archive_differences": {
+      "W": {
+        "identical": false,
+        "max_abs_difference": 2.220446049250313e-16,
+        "left": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "ba9feffb8848991beffd9e7072ed5cabc6291c77382ba849cd792909a620cc14"
+        },
+        "right": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "49882d407d3752daa8c9ae1387f134f39fca00f9ab71d4875bcbfd62177868fe"
+        }
+      },
+      "Y": {
+        "identical": false,
+        "max_abs_difference": 8.881784197001252e-16,
+        "left": {
+          "shape": [
+            4000,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "c872ed37ad22057657cc13dcec271cd625fddd67d0d39d64fb308c07e636eaf3"
+        },
+        "right": {
+          "shape": [
+            4000,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "6883cd585aae610ce74599650b6903d8606bfec2ef0a98bd73d9270d7ee48864"
+        }
+      }
+    },
+    "archive_SNR_difference": 0.0,
+    "archive_regression_tolerance": 1e-08,
+    "archive_regression_pass": true
+  },
+  {
+    "method": "keziou_float32",
+    "outputs_identical_all_four": true,
+    "distinct_pids": [
+      37248,
+      18400,
+      13920,
+      24420
+    ],
+    "profile_full_coverage": true,
+    "profile_updates": 30,
+    "unmodelled_operators": [],
+    "positive_flop_operators": [
+      "aten::mm",
+      "aten::mul",
+      "aten::add"
+    ],
+    "arithmetic_per_update_min": 1584280024,
+    "arithmetic_per_update_max": 1584280024,
+    "analytical_initial": 88000,
+    "static_prediction_per_update": 1584280024,
+    "static_prediction_matches": true,
+    "static_prediction_initial": 88000,
+    "initial_prediction_matches": true,
+    "archive_differences": {
+      "W": {
+        "identical": false,
+        "max_abs_difference": 3.5060996994573657e-08,
+        "left": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "b0e1cba1703a388c634b8077b560481c68eb448db40cc9b12f60a8797f663e8a"
+        },
+        "right": {
+          "shape": [
+            2,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "49882d407d3752daa8c9ae1387f134f39fca00f9ab71d4875bcbfd62177868fe"
+        }
+      },
+      "Y": {
+        "identical": false,
+        "max_abs_difference": 1.1205223300336797e-06,
+        "left": {
+          "shape": [
+            4000,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "d5a1d5220d97d1e2afbca9376de58f20e560fb3c15b72a2f553dbc45ece2f370"
+        },
+        "right": {
+          "shape": [
+            4000,
+            2
+          ],
+          "dtype": "float64",
+          "sha256": "6883cd585aae610ce74599650b6903d8606bfec2ef0a98bd73d9270d7ee48864"
+        }
+      }
+    },
+    "archive_SNR_difference": 1.7591470680144994e-07
+  },
+  {
+    "method": "ccca_float64",
+    "outputs_identical_all_four": true,
+    "distinct_pids": [
+      6996,
+      2208,
+      4804,
+      36748
+    ],
+    "profile_full_coverage": true,
+    "profile_updates": 500,
+    "unmodelled_operators": [],
+    "positive_flop_operators": [
+      "aten::mm",
+      "aten::mul",
+      "aten::add"
+    ],
+    "arithmetic_per_update_min": 1024396063,
+    "arithmetic_per_update_max": 1024396063,
+    "analytical_initial": 0
+  },
+  {
+    "method": "ccca_float32",
+    "outputs_identical_all_four": true,
+    "distinct_pids": [
+      37440,
+      19540,
+      22080,
+      37272
+    ],
+    "profile_full_coverage": true,
+    "profile_updates": 500,
+    "unmodelled_operators": [],
+    "positive_flop_operators": [
+      "aten::mm",
+      "aten::mul",
+      "aten::add"
+    ],
+    "arithmetic_per_update_min": 1024396063,
+    "arithmetic_per_update_max": 1024404063,
+    "analytical_initial": 0
+  }
+]

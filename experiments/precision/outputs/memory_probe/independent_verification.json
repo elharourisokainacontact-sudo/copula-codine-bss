@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "checked_configurations": 4,
+  "old_results_unchanged_after_resume": true,
+  "exact_error_messages_match_json_traceback_log": 3,
+  "dense_failure_location": "kernel_coordinates, ccca_paper.py:189, initial L-BFGS-B evaluation",
+  "dense_completed_optimizer_updates": 0,
+  "blocked_updates_verified": 1,
+  "blocked_block_size": 512,
+  "inputs_reproduced_bitwise_with_original_generator": 3,
+  "D2_paired_bitwise": true,
+  "peak_counters_reset_and_driver_snapshots_checked": 4,
+  "nvidia_smi_after_probe": "NVIDIA GeForce RTX 2060, WDDM, 6144 MiB",
+  "observation_utc": "2026-11-15T12:44:35Z",
+  "verifier_sha256": "15a0f862da34aedee4f15cc1524036408835ef92d682e534664895094428d531",
+  "measured_json_sha256": {
+    "experiments/precision/outputs/memory_probe/dense_n20000_d2_seed5001.json": "ab0ab54421f918f1a8c831e10bdeef943461d5b51e22d9a5d3d15d4309fbde54",
+    "experiments/precision/outputs/memory_probe/dense_n20000_d3_seed5001.json": "fc9bce0d4f9f8eb64923a6b89ad409db314ed061238eba86c4c59278dbc8133e",
+    "experiments/precision/outputs/memory_probe/dense_n20000_d5_seed5001.json": "e5a861bc8d230454dda974d964b8994ba6d5b47061acf9226d5d13669e27b307",
+    "experiments/precision/outputs/memory_probe/blocked_n20000_d2_seed5001.json": "b07b9d48f89cd1afdaf12a09ac4f46663bdeabdf7f56bf362eb5908bec148870"
+  }
+}

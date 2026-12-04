@@ -1,0 +1,34 @@
+\begin{table}[H]
+\centering\small
+\caption{\revtwo{Same-session call times and memory peaks for Exp.~6 (mean \(\pm\) sample SD over five seeds).}}
+\label{tab:exp6_same_session}
+\revtwo{\begin{tabular}{lrrr}
+\toprule
+Cell & Copula-CODINE BSS (s) & CCCA float32 (s) & Time ratio \\
+\midrule
+C1 & \(31.26\pm2.91\) & \(452.05\pm38.03\) & 14.5 \\
+C2 & \(39.87\pm3.71\) & \(582.00\pm4.69\) & 14.6 \\
+C3 & \(30.49\pm1.99\) & \(472.45\pm1.79\) & 15.5 \\
+C4 & \(28.70\pm1.58\) & \(456.33\pm24.40\) & 15.9 \\
+\bottomrule
+\end{tabular}}
+\par\medskip
+\revtwo{\resizebox{\linewidth}{!}{\begin{tabular}{llrrrrr}
+\toprule
+Cell & Method & CUDA allocated & CUDA reserved & Host RSS & Dedicated & Shared \\
+\midrule
+C1 & Copula-CODINE BSS & \(0.039\pm0.000\) & \(0.050\pm0.000\) & \(1.057\pm0.005\) & \(0.167\pm0.000\) & \(0.088\pm0.000\) \\
+C1 & CCCA float32 & \(1.648\pm0.000\) & \(2.171\pm0.000\) & \(0.878\pm0.002\) & \(2.312\pm0.000\) & \(0.088\pm0.000\) \\
+C2 & Copula-CODINE BSS & \(0.039\pm0.000\) & \(0.050\pm0.000\) & \(1.059\pm0.010\) & \(0.167\pm0.000\) & \(0.088\pm0.000\) \\
+C2 & CCCA float32 & \(1.976\pm0.000\) & \(2.334\pm0.000\) & \(0.891\pm0.001\) & \(2.476\pm0.000\) & \(0.088\pm0.000\) \\
+C3 & Copula-CODINE BSS & \(0.039\pm0.000\) & \(0.050\pm0.000\) & \(1.061\pm0.003\) & \(0.167\pm0.000\) & \(0.088\pm0.000\) \\
+C3 & CCCA float32 & \(1.648\pm0.000\) & \(2.171\pm0.000\) & \(0.877\pm0.001\) & \(2.312\pm0.000\) & \(0.088\pm0.000\) \\
+C4 & Copula-CODINE BSS & \(0.039\pm0.000\) & \(0.050\pm0.000\) & \(1.055\pm0.008\) & \(0.167\pm0.000\) & \(0.088\pm0.000\) \\
+C4 & CCCA float32 & \(1.648\pm0.000\) & \(2.171\pm0.000\) & \(0.879\pm0.004\) & \(2.312\pm0.000\) & \(0.088\pm0.000\) \\
+\bottomrule
+\end{tabular}}}
+\par\smallskip
+\revtwo{\footnotesize Time ratio: mean CCCA time divided by mean Copula-CODINE BSS time.
+Memory is in decimal GB; SDs below the displayed precision round to zero.
+Dedicated and shared columns are Windows GPU process counters.}
+\end{table}

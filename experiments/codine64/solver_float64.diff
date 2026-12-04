@@ -1,0 +1,52 @@
+--- original/copula_codine_bss_demo.py
++++ codine64/solver_float64.py
+@@ -731,9 +731,9 @@
+         torch.cuda.manual_seed_all(config.seed)
+     np.random.seed(config.seed)
+ 
+-    x_data = torch.tensor(x_np.astype(np.float32), dtype=torch.float32, device=device)
++    x_data = torch.tensor(x_np.astype(np.float64), dtype=torch.float64, device=device)
+     n_src = int(x_data.shape[1])
+-    net = CodineNet(input_dim=n_src, hidden_dim=config.hidden_dim).to(device)
++    net = CodineNet(input_dim=n_src, hidden_dim=config.hidden_dim).to(device=device, dtype=torch.float64)
+     use_rotation = config.use_rotation_parameterization and config.orthogonalize_b and n_src == 2
+     valid_initializations = {"identity", "fastica"}
+     if config.initial_demixing not in valid_initializations:
+@@ -746,15 +746,15 @@
+ 
+     reference_data = None
+     if reference_uv_np is not None:
+-        reference_uv_np = np.asarray(reference_uv_np, dtype=np.float32)
++        reference_uv_np = np.asarray(reference_uv_np, dtype=np.float64)
+         if reference_uv_np.ndim != 2 or reference_uv_np.shape[1] != n_src:
+             raise ValueError(
+                 f"reference_uv_np must have shape (N, {n_src}); got {reference_uv_np.shape}."
+             )
+-        reference_data = torch.tensor(reference_uv_np, dtype=torch.float32, device=device)
++        reference_data = torch.tensor(reference_uv_np, dtype=torch.float64, device=device)
+ 
+     if use_rotation:
+-        theta = nn.Parameter(torch.tensor(0.0, dtype=torch.float32, device=device))
++        theta = nn.Parameter(torch.tensor(0.0, dtype=torch.float64, device=device))
+         theta_eval = theta.detach().clone()
+         theta_grad_ema = torch.zeros_like(theta)
+         b_matrix = rotation_matrix(theta)
+@@ -770,15 +770,15 @@
+                 tol=float(config.fastica_tol),
+             )
+             initializer.fit(x_np)
+-            initial_b_np = np.asarray(initializer.components_, dtype=np.float32)
+-            b_matrix = nn.Parameter(torch.tensor(initial_b_np, dtype=torch.float32, device=device))
++            initial_b_np = np.asarray(initializer.components_, dtype=np.float64)
++            b_matrix = nn.Parameter(torch.tensor(initial_b_np, dtype=torch.float64, device=device))
+             with torch.no_grad():
+                 if config.orthogonalize_b:
+                     symmetric_decorrelation_(b_matrix)
+                 else:
+                     row_normalize_(b_matrix)
+         else:
+-            b_matrix = nn.Parameter(torch.eye(n_src, dtype=torch.float32, device=device))
++            b_matrix = nn.Parameter(torch.eye(n_src, dtype=torch.float64, device=device))
+         b_eval_matrix = b_matrix.detach().clone()
+         b_grad_ema = torch.zeros_like(b_matrix)
+ 

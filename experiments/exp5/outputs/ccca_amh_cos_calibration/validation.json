@@ -1,0 +1,7 @@
+{
+  "validation_rmse": 0.038723224914932575,
+  "validation_max_abs_error": 0.09282287962502234,
+  "validation_projection_count": 4,
+  "training_draws": 153,
+  "validation_draws": 30
+}

@@ -1,0 +1,128 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Multi-copula benchmark. Values are mean \(\pm\) standard deviation
+\revisiontext{over 20 runs per copula family and 60 runs overall, for each method.}
+Best mean values are shown in bold.}
+\label{tab:exp5_multicopula}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llccccc}
+\toprule
+\textbf{Source copula} &
+\textbf{Method} &
+\textbf{SNR (dB)} &
+\(\boldsymbol{|r|}\) &
+\textbf{MSE} &
+\textbf{Amari index} &
+\textbf{Time (s)} \\
+\midrule
+Gaussian &
+Copula-CODINE BSS &
+\revisiontext{\(\mathbf{36.94\pm11.48}\)} &
+\revtwo{\(0.996727\pm0.008257\)} &
+\revtwo{\(6.47\times 10^{-3}\pm1.63\times 10^{-2}\)} &
+\revtwo{\(0.0496\pm0.0772\)} &
+\revisiontext{\(25.69\pm2.16\)} \\
+
+Gaussian &
+Keziou 2014 &
+\revisiontext{\(25.58\pm10.98\)} &
+\revisiontext{\(0.986488\pm0.028204\)} &
+\revisiontext{\(2.59\times 10^{-2}\pm5.28\times 10^{-2}\)} &
+\(0.1262\pm0.1578\) &
+\revisiontext{\(\mathbf{5.51\pm0.04}\)} \\
+
+\revtwo{Gaussian} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(31.03\pm7.27\)} &
+\revtwo{\(\mathbf{0.998618\pm0.001897}\)} &
+\revtwo{\(\mathbf{2.76\times 10^{-3}\pm3.78\times 10^{-3}}\)} &
+\revtwo{\(\mathbf{0.045027\pm0.035941}\)} &
+\revtwo{\(49.91\pm3.48\)} \\
+
+
+\midrule
+
+AMH &
+Copula-CODINE BSS &
+\revisiontext{\(\mathbf{37.84\pm9.98}\)} &
+\revisiontext{\(\mathbf{0.999514\pm0.000626}\)} &
+\(\mathbf{9.72\times 10^{-4}\pm1.25\times 10^{-3}}\) &
+\(\mathbf{0.0256\pm0.0199}\) &
+\revisiontext{\(28.41\pm1.23\)} \\
+
+AMH &
+Keziou 2014 &
+\revisiontext{\(27.37\pm10.32\)} &
+\revisiontext{\(0.989167\pm0.026159\)} &
+\revisiontext{\(2.07\times 10^{-2}\pm4.94\times 10^{-2}\)} &
+\revisiontext{\(0.1036\pm0.1513\)} &
+\revisiontext{\(\mathbf{5.40\pm0.02}\)} \\
+
+\revtwo{AMH} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(33.56\pm6.11\)} &
+\revtwo{\(0.999465\pm0.000619\)} &
+\revtwo{\(1.07\times 10^{-3}\pm1.24\times 10^{-3}\)} &
+\revtwo{\(0.029865\pm0.018368\)} &
+\revtwo{\(49.63\pm2.16\)} \\
+
+
+\midrule
+
+Gumbel &
+Copula-CODINE BSS &
+\revisiontext{\(\mathbf{35.29\pm8.50}\)} &
+\revtwo{\(0.998113\pm0.005532\)} &
+\revtwo{\(3.74\times 10^{-3}\pm1.09\times 10^{-2}\)} &
+\(\mathbf{0.0383\pm0.0587}\) &
+\revisiontext{\(24.51\pm1.90\)} \\
+
+Gumbel &
+Keziou 2014 &
+\revisiontext{\(25.10\pm9.87\)} &
+\revisiontext{\(0.992352\pm0.010862\)} &
+\revisiontext{\(1.51\times 10^{-2}\pm2.12\times 10^{-2}\)} &
+\revisiontext{\(0.1079\pm0.0945\)} &
+\revisiontext{\(\mathbf{5.42\pm0.03}\)} \\
+
+\revtwo{Gumbel} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(32.46\pm8.20\)} &
+\revtwo{\(\mathbf{0.998562\pm0.002113}\)} &
+\revtwo{\(\mathbf{2.87\times 10^{-3}\pm4.21\times 10^{-3}}\)} &
+\revtwo{\(0.043922\pm0.041072\)} &
+\revtwo{\(46.88\pm5.90\)} \\
+
+
+\midrule
+
+Overall mean &
+Copula-CODINE BSS &
+\revisiontext{\(\mathbf{36.69\pm9.95}\)} &
+\revtwo{\(0.998118\pm0.005767\)} &
+\revtwo{\(3.73\times 10^{-3}\pm1.14\times 10^{-2}\)} &
+\(\mathbf{0.0378\pm0.0570}\) &
+\revisiontext{\(26.21\pm2.42\)} \\
+
+Overall mean &
+Keziou 2014 &
+\revisiontext{\(26.01\pm10.27\)} &
+\revisiontext{\(0.989336\pm0.022812\)} &
+\revisiontext{\(2.06\times 10^{-2}\pm4.30\times 10^{-2}\)} &
+\revisiontext{\(0.1126\pm0.1355\)} &
+\revisiontext{\(\mathbf{5.44\pm0.06}\)} \\
+
+\revtwo{Overall mean} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(32.35\pm7.20\)} &
+\revtwo{\(\mathbf{0.998882\pm0.001701}\)} &
+\revtwo{\(\mathbf{2.23\times 10^{-3}\pm3.39\times 10^{-3}}\)} &
+\revtwo{\(0.039605\pm0.033412\)} &
+\revtwo{\(48.81\pm4.30\)} \\
+
+\bottomrule
+\end{tabular}}
+\end{table}

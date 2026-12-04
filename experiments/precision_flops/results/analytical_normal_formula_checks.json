@@ -1,0 +1,400 @@
+[
+  {
+    "method": "keziou_float64",
+    "formulas": {
+      "method": "keziou",
+      "N": 4000,
+      "D": 2,
+      "blocks": 2,
+      "arithmetic_per_update": {
+        "pairwise_differences": 288000000,
+        "marginal_smoothing": 320000000,
+        "copula_density": 160000002,
+        "gradient_contractions": 816080006,
+        "target_density_score": 104000,
+        "bandwidths": 64008,
+        "separator_update": 32008
+      },
+      "initial": {
+        "initial_preprocessing": 56000,
+        "separator_update": 32000
+      },
+      "predicted_instrumented_per_update": {
+        "pairwise_differences": 0,
+        "marginal_smoothing": 128000000,
+        "copula_density": 96000001,
+        "gradient_contractions": 480000001,
+        "target_density_score": 64000,
+        "bandwidths": 8,
+        "separator_update": 32004
+      },
+      "predicted_instrumented_initial": {
+        "initial_preprocessing": 0,
+        "separator_update": 32000
+      },
+      "transcendental_per_update": {
+        "exp": 128000000,
+        "erf": 64000000,
+        "log": 0,
+        "log1p": 0,
+        "sqrt": 4,
+        "opaque_svd": 0
+      },
+      "total_per_update": 1584280024,
+      "total_initial": 88000,
+      "predicted_instrumented_total_per_update": 704096014,
+      "cpu_final_separation": 0
+    },
+    "components": [
+      {
+        "component": "pairwise_differences",
+        "predicted": 8640000000,
+        "actual": 8640000000,
+        "equal": true
+      },
+      {
+        "component": "marginal_smoothing",
+        "predicted": 9600000000,
+        "actual": 9600000000,
+        "equal": true
+      },
+      {
+        "component": "copula_density",
+        "predicted": 4800000060,
+        "actual": 4800000060,
+        "equal": true
+      },
+      {
+        "component": "gradient_contractions",
+        "predicted": 24482400180,
+        "actual": 24482400180,
+        "equal": true
+      },
+      {
+        "component": "target_density_score",
+        "predicted": 3120000,
+        "actual": 3120000,
+        "equal": true
+      },
+      {
+        "component": "bandwidths",
+        "predicted": 1920240,
+        "actual": 1920240,
+        "equal": true
+      },
+      {
+        "component": "separator_update",
+        "predicted": 992240,
+        "actual": 992240,
+        "equal": true
+      },
+      {
+        "component": "initial_preprocessing",
+        "predicted": 56000,
+        "actual": 56000,
+        "equal": true
+      }
+    ],
+    "arithmetic_all_components_match": true,
+    "predicted_instrumented_total": 21122912420,
+    "observed_instrumented_total": 21122672420,
+    "instrumented_prediction_matches": false
+  },
+  {
+    "method": "keziou_float32",
+    "formulas": {
+      "method": "keziou",
+      "N": 4000,
+      "D": 2,
+      "blocks": 2,
+      "arithmetic_per_update": {
+        "pairwise_differences": 288000000,
+        "marginal_smoothing": 320000000,
+        "copula_density": 160000002,
+        "gradient_contractions": 816080006,
+        "target_density_score": 104000,
+        "bandwidths": 64008,
+        "separator_update": 32008
+      },
+      "initial": {
+        "initial_preprocessing": 56000,
+        "separator_update": 32000
+      },
+      "predicted_instrumented_per_update": {
+        "pairwise_differences": 0,
+        "marginal_smoothing": 128000000,
+        "copula_density": 96000001,
+        "gradient_contractions": 480000001,
+        "target_density_score": 64000,
+        "bandwidths": 8,
+        "separator_update": 32004
+      },
+      "predicted_instrumented_initial": {
+        "initial_preprocessing": 0,
+        "separator_update": 32000
+      },
+      "transcendental_per_update": {
+        "exp": 128000000,
+        "erf": 64000000,
+        "log": 0,
+        "log1p": 0,
+        "sqrt": 4,
+        "opaque_svd": 0
+      },
+      "total_per_update": 1584280024,
+      "total_initial": 88000,
+      "predicted_instrumented_total_per_update": 704096014,
+      "cpu_final_separation": 0
+    },
+    "components": [
+      {
+        "component": "pairwise_differences",
+        "predicted": 8640000000,
+        "actual": 8640000000,
+        "equal": true
+      },
+      {
+        "component": "marginal_smoothing",
+        "predicted": 9600000000,
+        "actual": 9600000000,
+        "equal": true
+      },
+      {
+        "component": "copula_density",
+        "predicted": 4800000060,
+        "actual": 4800000060,
+        "equal": true
+      },
+      {
+        "component": "gradient_contractions",
+        "predicted": 24482400180,
+        "actual": 24482400180,
+        "equal": true
+      },
+      {
+        "component": "target_density_score",
+        "predicted": 3120000,
+        "actual": 3120000,
+        "equal": true
+      },
+      {
+        "component": "bandwidths",
+        "predicted": 1920240,
+        "actual": 1920240,
+        "equal": true
+      },
+      {
+        "component": "separator_update",
+        "predicted": 992240,
+        "actual": 992240,
+        "equal": true
+      },
+      {
+        "component": "initial_preprocessing",
+        "predicted": 56000,
+        "actual": 56000,
+        "equal": true
+      }
+    ],
+    "arithmetic_all_components_match": true,
+    "predicted_instrumented_total": 21122912420,
+    "observed_instrumented_total": 21122672420,
+    "instrumented_prediction_matches": false
+  },
+  {
+    "method": "ccca_float64",
+    "formulas": {
+      "method": "ccca",
+      "N": 4000,
+      "D": 2,
+      "blocks": 2,
+      "arithmetic_per_update": {
+        "pairwise_differences": 320000000,
+        "marginal_smoothing": 224000000,
+        "copula_density": 144000004,
+        "gradient_contractions": 336208028,
+        "target_density_score": 92000,
+        "bandwidths": 64004,
+        "separation": 32000,
+        "separator_update": 27
+      },
+      "initial": {},
+      "predicted_instrumented_per_update": {
+        "pairwise_differences": 64000000,
+        "marginal_smoothing": 128000000,
+        "copula_density": 32000000,
+        "gradient_contractions": 128084022,
+        "target_density_score": 44000,
+        "bandwidths": 4,
+        "separation": 32000,
+        "separator_update": 4
+      },
+      "predicted_instrumented_initial": {},
+      "transcendental_per_update": {
+        "exp": 64000000,
+        "erf": 32000000,
+        "log": 4002,
+        "log1p": 4000,
+        "sqrt": 6,
+        "opaque_svd": 1
+      },
+      "total_per_update": 1024396063,
+      "total_initial": 0,
+      "predicted_instrumented_total_per_update": 352160030,
+      "cpu_final_separation": 32000,
+      "ordinary_prod_backward": "zero-free result/input path; every update verified in ordinary traces"
+    },
+    "components": [
+      {
+        "component": "pairwise_differences",
+        "predicted": 160000000000,
+        "actual": 160000000000,
+        "equal": true
+      },
+      {
+        "component": "marginal_smoothing",
+        "predicted": 112000000000,
+        "actual": 112000000000,
+        "equal": true
+      },
+      {
+        "component": "copula_density",
+        "predicted": 72000002000,
+        "actual": 72000002000,
+        "equal": true
+      },
+      {
+        "component": "gradient_contractions",
+        "predicted": 168104014000,
+        "actual": 168104014000,
+        "equal": true
+      },
+      {
+        "component": "target_density_score",
+        "predicted": 46000000,
+        "actual": 46000000,
+        "equal": true
+      },
+      {
+        "component": "bandwidths",
+        "predicted": 32002000,
+        "actual": 32002000,
+        "equal": true
+      },
+      {
+        "component": "separation",
+        "predicted": 16000000,
+        "actual": 16000000,
+        "equal": true
+      },
+      {
+        "component": "separator_update",
+        "predicted": 13500,
+        "actual": 13500,
+        "equal": true
+      }
+    ],
+    "arithmetic_all_components_match": true,
+    "predicted_instrumented_total": 176080015000,
+    "observed_instrumented_total": 152068019500,
+    "instrumented_prediction_matches": false
+  },
+  {
+    "method": "ccca_float32",
+    "formulas": {
+      "method": "ccca",
+      "N": 4000,
+      "D": 2,
+      "blocks": 2,
+      "arithmetic_per_update": {
+        "pairwise_differences": 320000000,
+        "marginal_smoothing": 224000000,
+        "copula_density": 144000004,
+        "gradient_contractions": 336208028,
+        "target_density_score": 92000,
+        "bandwidths": 64004,
+        "separation": 32000,
+        "separator_update": 27
+      },
+      "initial": {},
+      "predicted_instrumented_per_update": {
+        "pairwise_differences": 64000000,
+        "marginal_smoothing": 128000000,
+        "copula_density": 32000000,
+        "gradient_contractions": 128084022,
+        "target_density_score": 44000,
+        "bandwidths": 4,
+        "separation": 32000,
+        "separator_update": 4
+      },
+      "predicted_instrumented_initial": {},
+      "transcendental_per_update": {
+        "exp": 64000000,
+        "erf": 32000000,
+        "log": 4002,
+        "log1p": 4000,
+        "sqrt": 6,
+        "opaque_svd": 1
+      },
+      "total_per_update": 1024396063,
+      "total_initial": 0,
+      "predicted_instrumented_total_per_update": 352160030,
+      "cpu_final_separation": 32000,
+      "ordinary_prod_backward": "zero-free result/input path; every update verified in ordinary traces"
+    },
+    "components": [
+      {
+        "component": "pairwise_differences",
+        "predicted": 160000000000,
+        "actual": 160000000000,
+        "equal": true
+      },
+      {
+        "component": "marginal_smoothing",
+        "predicted": 112000000000,
+        "actual": 112000000000,
+        "equal": true
+      },
+      {
+        "component": "copula_density",
+        "predicted": 72000002000,
+        "actual": 72000002000,
+        "equal": true
+      },
+      {
+        "component": "gradient_contractions",
+        "predicted": 168104014000,
+        "actual": 168104014000,
+        "equal": true
+      },
+      {
+        "component": "target_density_score",
+        "predicted": 46008000,
+        "actual": 46008000,
+        "equal": true
+      },
+      {
+        "component": "bandwidths",
+        "predicted": 32002000,
+        "actual": 32002000,
+        "equal": true
+      },
+      {
+        "component": "separation",
+        "predicted": 16000000,
+        "actual": 16000000,
+        "equal": true
+      },
+      {
+        "component": "separator_update",
+        "predicted": 13500,
+        "actual": 13500,
+        "equal": true
+      }
+    ],
+    "arithmetic_all_components_match": true,
+    "predicted_instrumented_total": 176080015000,
+    "observed_instrumented_total": 152068027500,
+    "instrumented_prediction_matches": false
+  }
+]

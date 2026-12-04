@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Cumulative cProfile times with blocking CUDA launches
+for one Exp.~2 run. Percentages use the 55.823~s solver-call time.
+The rows overlap because they contain nested function calls.}
+\label{tab:r2_profile}
+\begin{tabular}{@{}>{\raggedright\arraybackslash\leavevmode}p{0.60\linewidth}rrr@{}}
+\toprule
+Component & Calls & Seconds & \% of call \\
+\midrule
+Marginal smoothing, including bandwidths & 6400 & 25.286 & 45.30 \\
+Bandwidth statistics and quantiles & 6400 & 15.886 & 28.46 \\
+Separator gradient, including smoothing & 800 & 10.834 & 19.41 \\
+Critic objective (forward evaluation) & 2400 & 5.313 & 9.52 \\
+Checkpoint copula MMD & 8 & 1.086 & 1.95 \\
+Adam optimizer steps & 3200 & 2.523 & 4.52 \\
+Mini-batch draws: sources and target & 5600 & 0.840 & 1.50 \\
+Target-pool generation & 1 & 0.001 & 0.002 \\
+\bottomrule
+\end{tabular}
+\end{table}

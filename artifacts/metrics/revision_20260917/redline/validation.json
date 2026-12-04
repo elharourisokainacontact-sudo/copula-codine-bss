@@ -1,0 +1,10 @@
+{
+  "baseline": "~\\Desktop\\article4\\audit_metrics\\revision_20260917\\original\\article_bss_clean\\DV_ICA_clean.tex",
+  "table_cells": 167,
+  "paragraphs": 24,
+  "captions": 2,
+  "figures": 1,
+  "content_preservation_check": "passed",
+  "tex_sha256": "fec9d95dbfcd9cbf4744b985e91432bce57c079ae356802f2ae62c94e6671da6",
+  "pdf_sha256": "1a525d4d695e0322c6d9687b4aaff867c2450008cabf5490712adf91074edefe"
+}

@@ -1,0 +1,43 @@
+{
+  "case": "dense_n20000_d3_seed5001",
+  "implementation": "ccca_fgm_nd",
+  "N": 20000,
+  "D": 3,
+  "seed": 5001,
+  "dtype": "float64",
+  "theta": 0.3,
+  "max_updates": 1,
+  "pid": 33656,
+  "status": "out_of_memory",
+  "error_type": "OutOfMemoryError",
+  "error_message": "CUDA out of memory. Tried to allocate 2.98 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the allocated memory 11.93 GiB is allocated by PyTorch, and 12.96 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+  "cuda_error_message_exact": "CUDA out of memory. Tried to allocate 2.98 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the allocated memory 11.93 GiB is allocated by PyTorch, and 12.96 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)",
+  "traceback": "Traceback (most recent call last):\n  File \".\\A7\\outputs\\memory_probe\\run_memory_probe.py\", line 201, in worker\n    result=run_ccca_fgm_nd(x,spec[\"theta\"],max_updates=1,device=\"cuda\")\n  File \".\\methodes\\ccca_fgm_nd.py\", line 73, in run_ccca_fgm_nd\n    result = minimize(value_gradient, np.eye(d).ravel(), jac=True, method='L-BFGS-B',\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_minimize.py\", line 731, in minimize\n    res = _minimize_lbfgsb(fun, x0, args, jac, bounds,\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_lbfgsb_py.py\", line 347, in _minimize_lbfgsb\n    sf = _prepare_scalar_function(fun, x0, jac=jac, args=args, epsilon=eps,\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_optimize.py\", line 288, in _prepare_scalar_function\n    sf = ScalarFunction(fun, x0, args, grad, hess,\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_differentiable_functions.py\", line 222, in __init__\n    self._update_fun()\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_differentiable_functions.py\", line 294, in _update_fun\n    fx = self._wrapped_fun(self.x)\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_differentiable_functions.py\", line 20, in wrapped\n    fx = fun(np.copy(x), *args)\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_optimize.py\", line 79, in __call__\n    self._compute_if_needed(x, *args)\n  File \"~\\AppData\\Local\\Programs\\Python\\Python310\\lib\\site-packages\\scipy\\optimize\\_optimize.py\", line 73, in _compute_if_needed\n    fg = self.fun(x, *args)\n  File \".\\methodes\\ccca_fgm_nd.py\", line 58, in value_gradient\n    loss = objective(xt, b, theta)\n  File \".\\methodes\\ccca_fgm_nd.py\", line 29, in objective\n    u, _, bandwidth = kernel_coordinates(x, b, orientation='cdf')\n  File \".\\methodes\\ccca_paper.py\", line 189, in kernel_coordinates\n    u = torch.stack([torch.special.ndtr(sign*(y[:, None, j]-y[None, :, j])/h[j]).mean(1)\n  File \".\\methodes\\ccca_paper.py\", line 189, in <listcomp>\n    u = torch.stack([torch.special.ndtr(sign*(y[:, None, j]-y[None, :, j])/h[j]).mean(1)\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.98 GiB. GPU 0 has a total capacity of 6.00 GiB of which 0 bytes is free. Of the allocated memory 11.93 GiB is allocated by PyTorch, and 12.96 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)\n",
+  "driver_total_bytes_before": 6442123264,
+  "driver_free_bytes_before": 5368709120,
+  "max_memory_allocated_bytes": 12810497536,
+  "max_memory_reserved_bytes": 12824084480,
+  "theoretical_dense_array_bytes": 9600000000,
+  "input_X": {
+    "shape": [
+      20000,
+      3
+    ],
+    "dtype": "<f8",
+    "sha256": "b401671e8783effeee77648a098fa0cb97259c7e6ba41028b283062f1c5fc96f"
+  },
+  "input_npz_sha256": "5dcafb20278d4a68236fcb1bd0f4762769b335c2ac8b69c5356d0c7fa13424a8",
+  "solver_returned": false,
+  "started_utc": "2026-11-15T12:41:56Z",
+  "gpu_name": "NVIDIA GeForce RTX 2060",
+  "torch": "2.5.1+cu118",
+  "cuda": "11.8",
+  "allocated_bytes_before": 0,
+  "reserved_bytes_before": 0,
+  "peak_stats_reset": true,
+  "elapsed_solver_seconds": 9.716654299991205,
+  "allocated_bytes_after": 8519680,
+  "reserved_bytes_after": 12824084480,
+  "allocator_num_ooms": 1,
+  "input_X_unchanged": true
+}

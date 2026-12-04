@@ -1,0 +1,93 @@
+\begin{table}[!htbp]
+
+
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+
+\caption{\revisiontext{Copula assessment of Exp.~2 outputs using unsmoothed ranks (mean $\pm$ sample SD, five seeds; target $\tau=0.20$). The last two rows are reference controls.} \revtwo{Bold identifies the lowest mean copula discrepancy and absolute Kendall error among the methods; reference controls are excluded from this comparison.}}
+\label{tab:external_copula_validation}
+
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+Method / control
+& $10^4\mathcal D_C$
+& $\widehat{\tau}_b$
+& $|\widehat{\tau}_b-0.20|$ \\
+\midrule
+Copula-CODINE BSS &
+\(0.075\pm0.028\) &
+\(0.1938\pm0.0106\) &
+\(0.0103\pm0.0053\) \\
+
+Keziou 2014 &
+\(0.062\pm0.023\) &
+\(0.1994\pm0.0053\) &
+\(0.0043\pm0.0024\) \\
+
+ANICA-linear &
+\(7.282\pm0.952\) &
+\(0.0278\pm0.0121\) &
+\(0.1722\pm0.0121\) \\
+
+DV-ICA &
+\revtwo{\(7.649\pm0.368\)} &
+\revtwo{\(0.0221\pm0.0042\)} &
+\revtwo{\(0.1779\pm0.0042\)} \\
+
+DDICA-linear &
+\(11.164\pm0.500\) &
+\(-0.0182\pm0.0040\) &
+\(0.2182\pm0.0040\) \\
+
+GB-ICA &
+\(12.049\pm1.063\) &
+\(-0.0228\pm0.0057\) &
+\(0.2228\pm0.0057\) \\
+
+FastICA &
+\(10.214\pm0.275\) &
+\(-0.0126\pm0.0027\) &
+\(0.2126\pm0.0027\) \\
+
+JADE &
+\(9.977\pm0.661\) &
+\(-0.0109\pm0.0036\) &
+\(0.2109\pm0.0036\) \\
+
+RADICAL &
+\(11.469\pm0.404\) &
+\(-0.0200\pm0.0037\) &
+\(0.2200\pm0.0037\) \\
+
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(\mathbf{0.051\pm0.015}\)} &
+\revtwo{\(0.1968\pm0.0023\)} &
+\revtwo{\(\mathbf{0.0032\pm0.0023}\)} \\
+
+
+\revtwo{ECOPICA} &
+\revtwo{\(9.952\pm0.395\)} &
+\revtwo{\(-0.0109\pm0.0030\)} &
+\revtwo{\(0.2109\pm0.0030\)} \\
+
+\revtwo{CorInfoMax} &
+\revtwo{\(53.042\pm45.719\)} &
+\revtwo{\(-0.2585\pm0.2228\)} &
+\revtwo{\(0.4585\pm0.2228\)} \\
+
+True sources (reference) &
+\(0.050\pm0.015\) &
+\(0.2035\pm0.0063\) &
+\(0.0052\pm0.0045\) \\
+
+Permuted-source control &
+\(9.028\pm0.883\) &
+\(-0.0011\pm0.0103\) &
+\(0.2011\pm0.0103\) \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

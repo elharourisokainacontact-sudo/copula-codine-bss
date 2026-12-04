@@ -1,0 +1,49 @@
+family,profile,generators,method,n,mean_snr_db,sample_sd_snr_db
+amh,laplace_tanh,G1/G2,Copula-CODINE BSS,5,33.14302191536223,8.582558928051808
+amh,laplace_tanh,G1/G2,Keziou 2014 (matched copula),5,25.028483662351647,1.4995991073824764
+amh,logistic_bimodal,G7/G8,Copula-CODINE BSS,5,42.965224885795024,10.51136190612828
+amh,logistic_bimodal,G7/G8,Keziou 2014 (matched copula),5,20.954338029793554,11.827121383630228
+amh,student_bpsk,G3/G5,Copula-CODINE BSS,5,43.44554123536531,10.186735702026851
+amh,student_bpsk,G3/G5,Keziou 2014 (matched copula),5,23.75094111271555,7.591367378722068
+amh,uniform_saw,G4/G9,Copula-CODINE BSS,5,31.79875363312317,6.346450607346124
+amh,uniform_saw,G4/G9,Keziou 2014 (matched copula),5,39.732108343580954,6.362493169945203
+gaussian,laplace_tanh,G1/G2,Copula-CODINE BSS,5,36.38243818749473,15.652156850162326
+gaussian,laplace_tanh,G1/G2,Keziou 2014 (matched copula),5,20.93894416406049,2.852849217267633
+gaussian,logistic_bimodal,G7/G8,Copula-CODINE BSS,5,39.81583410932521,5.548076980244539
+gaussian,logistic_bimodal,G7/G8,Keziou 2014 (matched copula),5,22.991175462613747,11.430202548437357
+gaussian,student_bpsk,G3/G5,Copula-CODINE BSS,5,39.98153511079616,9.589603343041942
+gaussian,student_bpsk,G3/G5,Keziou 2014 (matched copula),5,20.97219802554356,11.00560783901934
+gaussian,uniform_saw,G4/G9,Copula-CODINE BSS,5,31.560589097826572,14.14160931293652
+gaussian,uniform_saw,G4/G9,Keziou 2014 (matched copula),5,37.42354822814335,8.668039398611047
+gumbel,laplace_tanh,G1/G2,Copula-CODINE BSS,5,31.238218035785337,11.104449206155243
+gumbel,laplace_tanh,G1/G2,Keziou 2014 (matched copula),5,20.52891502193368,0.9852256030485059
+gumbel,logistic_bimodal,G7/G8,Copula-CODINE BSS,5,37.99355063232086,4.481662892859271
+gumbel,logistic_bimodal,G7/G8,Keziou 2014 (matched copula),5,25.967139153970116,2.664420894096343
+gumbel,student_bpsk,G3/G5,Copula-CODINE BSS,5,37.490784345071184,3.8235444702021044
+gumbel,student_bpsk,G3/G5,Keziou 2014 (matched copula),5,14.74707361611826,2.7205078142193484
+gumbel,uniform_saw,G4/G9,Copula-CODINE BSS,5,34.45667022258991,12.19781198562801
+gumbel,uniform_saw,G4/G9,Keziou 2014 (matched copula),5,39.14393828265256,6.316814392182367
+amh,laplace_tanh,G1/G2,ccca_known,5,26.143809179647565,1.3976176164772767
+amh,logistic_bimodal,G7/G8,ccca_known,5,33.5798114138,2.0996772009261515
+amh,student_bpsk,G3/G5,ccca_known,5,33.9728803960676,1.894972242506017
+amh,uniform_saw,G4/G9,ccca_known,5,40.53800682698462,6.138553764898766
+gaussian,laplace_tanh,G1/G2,ccca_known,5,21.28351930220793,1.594865420362678
+gaussian,logistic_bimodal,G7/G8,ccca_known,5,33.789064097461804,1.7602656602138225
+gaussian,student_bpsk,G3/G5,ccca_known,5,31.93331376966875,2.380485225628208
+gaussian,uniform_saw,G4/G9,ccca_known,5,37.11157735190393,8.012880926626577
+gumbel,laplace_tanh,G1/G2,ccca_known,5,20.752780210068128,0.7716723118374097
+gumbel,logistic_bimodal,G7/G8,ccca_known,5,38.89333233555321,3.3295214746052673
+gumbel,student_bpsk,G3/G5,ccca_known,5,31.528354728098737,3.038040463845817
+gumbel,uniform_saw,G4/G9,ccca_known,5,38.66835724151577,5.1311016021843985
+all,laplace_tanh,G1/G2,Copula-CODINE BSS,15,33.587892712880766,11.450135131992225
+all,laplace_tanh,G1/G2,Keziou 2014 (matched copula),15,22.165447616115273,2.768837917298336
+all,logistic_bimodal,G7/G8,Copula-CODINE BSS,15,40.25820320914703,7.114784901388933
+all,logistic_bimodal,G7/G8,Keziou 2014 (matched copula),15,23.304217548792472,9.157640368931428
+all,student_bpsk,G3/G5,Copula-CODINE BSS,15,40.30595356374422,8.154032545191692
+all,student_bpsk,G3/G5,Keziou 2014 (matched copula),15,19.823404251459124,8.268640109581716
+all,uniform_saw,G4/G9,Copula-CODINE BSS,15,32.60533765117989,10.630294358480521
+all,uniform_saw,G4/G9,Keziou 2014 (matched copula),15,38.766531618125626,6.742537539594176
+all,laplace_tanh,G1/G2,ccca_known,15,22.726702897307874,2.7857861229194074
+all,logistic_bimodal,G7/G8,ccca_known,15,35.42073594893834,3.4322314728637258
+all,student_bpsk,G3/G5,ccca_known,15,32.4781829646117,2.55112245502484
+all,uniform_saw,G4/G9,ccca_known,15,38.77264714013477,6.223789883093519

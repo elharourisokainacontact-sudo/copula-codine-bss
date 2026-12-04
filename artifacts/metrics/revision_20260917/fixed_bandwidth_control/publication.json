@@ -1,0 +1,8 @@
+{
+  "tex_sha256": "ede7ac42f47852e1d476e5d4477a188c0edbbfb10e1e0a9970f9b9c4f1eb9237",
+  "pdf_sha256": "dd7585ea690bdefd207ffe4f267dd09b9c43d2eb0a8d582064a1e1f7a970ef25",
+  "new_fixed_bandwidth_runs": 20,
+  "total_sensitivity_runs": 50,
+  "numerical_bandwidth_calls_verified": 128000,
+  "changes_in_red": true
+}

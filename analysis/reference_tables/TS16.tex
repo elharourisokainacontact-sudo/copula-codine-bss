@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Analytical and instrumented FLOPs per outer iteration
+for the Exp.~2 control. Partial entries include only operations costed
+by the profiler. The recorded total also includes operations not listed
+separately, initialization and checkpoints.}}
+\label{tab:instrumented_flops}
+\revtwo{%
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.28\linewidth}rr>{\raggedright\arraybackslash}p{0.19\linewidth}@{}}
+\toprule
+Contribution & Analytical & Instrumented & Coverage \\
+\midrule
+Network products & \(1.358\times10^9\) & \(1\,354\,760\,192\) & Matrix products \\
+Marginal smoothing & \(83.91\times10^6\) & \(33\,554\,472\) & Partial \\
+Separator gradient, excluding smoothing and \(\mathsf K_iX_b\) &
+\(12.58\times10^6\) & \(4\,200\,450\) & Partial; includes local terms \\
+Products \(\mathsf K_iX_b\) & \(8.39\times10^6\) & \(8\,388\,608\) & Matrix products \\
+Separated batches & \(32\,768\) & \(32\,768\) & Matrix products \\
+Total & \(\approx1.46\times10^9\) & \(1\,401\,040\,501\) & Incomplete \\
+\bottomrule
+\end{tabular}}
+\end{table}

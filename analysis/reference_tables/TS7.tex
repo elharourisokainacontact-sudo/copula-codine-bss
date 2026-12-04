@@ -1,0 +1,31 @@
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Copula-CODINE BSS precision control in Exp.~6 over five
+paired seeds per dimension. Values are means and sample standard
+deviations. The time ratio is the mean of the per-seed float64/float32
+ratios; positive differences count seeds with higher float64 SNR.}}
+\label{tab:codine_precision_control}
+\revtwo{%
+\begin{tabular}{@{}llcc@{}}
+\toprule
+\(D\) & Precision & SNR (dB) & Total-call time (s) \\
+\midrule
+2 & float32 (Sept.\ rerun) & \(35.32\pm6.08\) & \(30.50\pm1.07\) \\
+2 & float64 (control) & \(37.38\pm11.90\) & \(39.99\pm0.77\) \\
+3 & float32 (Sept.\ rerun) & \(28.69\pm2.36\) & \(38.97\pm0.63\) \\
+3 & float64 (control) & \(28.13\pm2.32\) & \(49.23\pm0.53\) \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\(D\) & \(\Delta\mathrm{SNR}_{64-32}\) (dB) & Positive differences & Time ratio \\
+\midrule
+2 & \(+2.06\pm7.53\) & 2/5 & 1.31 \\
+3 & \(-0.56\pm1.27\) & 2/5 & 1.26 \\
+\bottomrule
+\end{tabular}}
+\end{table}

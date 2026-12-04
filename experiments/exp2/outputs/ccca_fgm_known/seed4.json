@@ -1,0 +1,128 @@
+{
+  "row": {
+    "Method": "CCCA 2023 (extension FGM, theta connu)",
+    "SNR(dB)": 35.25418743307824,
+    "|r|": 0.999840452916848,
+    "MSE": 0.0003190654976570859,
+    "Amari": 0.018096897381635512,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999857,
+    "source_1.mse": 0.0004324206907339677,
+    "source_1.abs_corr": 0.9997837662761213,
+    "source_1.snr_db": 33.640935338292564,
+    "source_1.beta": 1.193868480000544,
+    "source_1.mse_identity": 0.0004324206907340083,
+    "source_1.estimate_variance": 0.7012924911703396,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999655,
+    "source_2.mse": 0.00020571030458020406,
+    "source_2.abs_corr": 0.9998971395575746,
+    "source_2.snr_db": 36.86743952786393,
+    "source_2.beta": 0.976771985585448,
+    "source_2.mse_identity": 0.00020571030458004636,
+    "source_2.estimate_variance": 1.047910667467077,
+    "source_2.estimated_column": 1,
+    "meta.evaluation_artifact": "audit_metrics\\retained_outputs\\e48400df3164042abe49c476f7a68e544b36118dd07b27e93669084e35f52a38.npz",
+    "seed": 4,
+    "time(s)": 1.3424383997917175,
+    "scenario": "dependent_fgm",
+    "preprocess": "standardized",
+    "meta.family": "fgm",
+    "meta.theta_pair": 0.9,
+    "meta.target_mode": "known_parameter",
+    "meta.parameter_source": "experiment_protocol",
+    "meta.implementation": "ccca_direct_kde_fgm_extension",
+    "meta.original_ccca_fidelity_certified": false,
+    "meta.optimizer": "lbfgs",
+    "meta.initialization": "identity",
+    "meta.orientation": "cdf",
+    "meta.bandwidth_gradient": "adaptive",
+    "meta.max_updates": 500,
+    "meta.tolerance": 1e-06,
+    "meta.optimizer_ftol": 1e-12,
+    "meta.optimizer_maxfun": 5000,
+    "meta.optimizer_maxls": 30,
+    "meta.device": "cuda",
+    "meta.torch_dtype": "float64",
+    "meta.stop_reason": "gradient_tolerance",
+    "meta.attempted_updates": 8,
+    "meta.objective_calls": 10,
+    "meta.final_objective": -0.10078080536058166,
+    "meta.final_gradient_norm": 1.3408710924348264e-07,
+    "meta.optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+    "N_samples": 4000,
+    "D": 2,
+    "source_theta": 0.9,
+    "initial_SNR_dB": 27.435965453177676
+  },
+  "history": [
+    {
+      "update": 1,
+      "objective": -0.08020516037869131,
+      "parameter": 0.9,
+      "objective_calls": 3,
+      "gradient_norm": 0.18815833745150926,
+      "condition": 1.3770998218410146
+    },
+    {
+      "update": 2,
+      "objective": -0.09020999628128124,
+      "parameter": 0.9,
+      "objective_calls": 4,
+      "gradient_norm": 0.1847299153557403,
+      "condition": 1.5590814011438987
+    },
+    {
+      "update": 3,
+      "objective": -0.09626364770330122,
+      "parameter": 0.9,
+      "objective_calls": 5,
+      "gradient_norm": 0.09410181569843895,
+      "condition": 1.4769820423455737
+    },
+    {
+      "update": 4,
+      "objective": -0.10075635728820047,
+      "parameter": 0.9,
+      "objective_calls": 6,
+      "gradient_norm": 0.013251240174858228,
+      "condition": 1.3940953602463078
+    },
+    {
+      "update": 5,
+      "objective": -0.10077980695605011,
+      "parameter": 0.9,
+      "objective_calls": 7,
+      "gradient_norm": 0.0023917537346447833,
+      "condition": 1.3857369998975229
+    },
+    {
+      "update": 6,
+      "objective": -0.1007808018253994,
+      "parameter": 0.9,
+      "objective_calls": 8,
+      "gradient_norm": 7.39974565011578e-05,
+      "condition": 1.386318197144262
+    },
+    {
+      "update": 7,
+      "objective": -0.10078080535038911,
+      "parameter": 0.9,
+      "objective_calls": 9,
+      "gradient_norm": 5.4916090734058e-06,
+      "condition": 1.3862652805112181
+    },
+    {
+      "update": 8,
+      "objective": -0.10078080536058166,
+      "parameter": 0.9,
+      "objective_calls": 10,
+      "gradient_norm": 1.3408710924348264e-07,
+      "condition": 1.3862599206666117
+    }
+  ]
+}

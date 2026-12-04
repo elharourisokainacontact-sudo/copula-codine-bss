@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "distinct_gpu_processes": 6,
+  "total_validation_only_updates": 6,
+  "same_X_across_block_sizes": true,
+  "max_peak_allocated_GiB": 3.6734495162963867,
+  "max_peak_reserved_GiB": 4.30859375,
+  "tolerances_changed": false,
+  "campaign_launched": false,
+  "formatting_only_report_changes": true,
+  "stage_result_sha256": {
+    "experiments/ccca_d3/outputs/T1.json": "7fce38f958fc9d125eadcd9658b591a9df879412a6ae904aad500c7cb83ec902",
+    "experiments/ccca_d3/outputs/T2.json": "47307f89e2d57506735d90d20b73dc26fb01aa59dfb986a76eaad3940982ab77",
+    "experiments/ccca_d3/outputs/T3.json": "38f8638845e4f88a0d4707dd4777d728ad9624d81a15960c5707cadfd9fb290f",
+    "experiments/ccca_d3/outputs/T4.json": "227ef8a3821112cc1d015ef16bd7a4b1fe430196fe52c5408743df80f2714a8a",
+    "experiments/ccca_d3/outputs/B2.json": "029eb701bfd9fb2c3cdeba0ca9934e0bd332a27de31129fbb63b6bdb74ac0a90",
+    "experiments/ccca_d3/outputs/MEMORY.json": "fb5e92fb68e63483f4772392b91e8600210b1a4c272596b76605e526bf19a9cd"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "protected_sha256": {
+    "repo_bootstrap.py": "9637d09ef155cea43ab659bf417acf61d7cf7ef6babedbf7c8da3afa0894866b",
+    "src/bss_metrics.py": "cacacc31fdbd9fba85a3b0c6b84bf9abc31054372f8b891da79fc6edf9244c21",
+    "src/copula_target_samplers.py": "4d233ef33c53ed0a4cac5ceeb0cde36836ba864c34ea509c65a6da0aed6aa9d5",
+    "src/copula_codine_bss_demo.py": "a7e23ecc3cb127fc94b3e6784273c8dff677748c7a3a5207e0a76c57f0d87cb5",
+    "src/codine_experiment_utils.py": "014ff4fd5f0139bed5f19b82bb176e2535aeff40b5c9eb5f17522f4cc30d0b70",
+    "src/run_copula_codine_main_experiments.py": "56fe690a384cf782b6ae2d192e798a30d5e0ce7080f860045fc2d20ca58c7c26",
+    "experiments/comparisons/a1_common.py": "291d3d1f93428ef393e642ef692cc32ae8ed30f359be6d8aa16609e7056a64ee",
+    "comparators/methods_a1/__init__.py": "799d59a0820395a5c8ec99e0622680579e54f795a44481dfad37d1fdb6fee685",
+    "comparators/methods_a1/ccca_variants.py": "f370473f010c4ad74fae9992dbb0db4aae5608b77709dc65d040a4995011e98a",
+    "comparators/methods_a1/copulas_torch.py": "777ef54bfb0c77c72f06d042f4d811efcd98f3fdfa450d61b6d14f1db6961898",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "comparators/methodes/ccca_blocked.py": "4e657ef0cbaecd2c30a93f7886f92e08d4493dacd05fe7bd5bd1a8c79cada8e0",
+    "comparators/methodes/_utils.py": "914a31da75b48345d73e8653b31ca5b25e87563b7f8d5e0655dc65235fc1b98c",
+    "experiments/exp2/benchmark_utils.py": "dd43d6bd696baec5a3d5ff9c1a92524169e9724452580a92aa36d87ae7eaba71",
+    "experiments/exp6/run_exp4_gumbel_tau_dimensionality.py": "3eb66024b0324d8e52499ef03685cfb3e6ed8c16c6816dcfe7e1dda50eca663a",
+    "experiments/exp6/benchmark_utils.py": "5dc178e60d772211c8812e302b0c83bc8a159d432f678b264fc61000bcebb0d4",
+    "experiments/ccca_d2/run_a6.py": "7e91251f621b89d52d387ebd1e09e0d510a4b698e30997ae8b84e9c4885c85d2",
+    "data/exp6_d2_ccca_runs.csv": "5a11232c5be7a1c420c8cebf6719e1d30a8a3a9137b90b9016b75f022a192207",
+    "artifacts/metrics/revision_20260917/experience_4/outputs/exp4_gumbel_tau030_runs.csv": "bf77b31a5a0efb23281b7967898517edb41b057a04f43b0ce2e9f17cd18332f9"
+  },
+  "a8_code_sha256": {
+    "a8_env.py": "09c8db27a71da212c5e4410c53d2e76165cd2ab6da66ab7dde5b89a8539c0cd4",
+    "ccca_blocked_nd.py": "4a292ad6718d98e6e8e11fe0775ae9f678870d137b75d411f79c78ba8480dacd",
+    "gumbel_density_nd.py": "fd6f1bbf2c843932034bbdefce754d8f1ca2bcf9d53f641e4f3c57ea464984da",
+    "run_campaign_d3.py": "28d81cf6155f595c5f8641b9b236f8cc26e7d6cf815ed9ea5fa418f699985846",
+    "run_validation.py": "b825d01dee66454e5d4ae1b79276a9a948b370da58013d33a534c90ec4ea6d61",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_campaign_cpu.py": "674d3c169293fbd448f5dd2254879a29896299492a3c6709ac8579784b947d8f",
+    "tests/validation.py": "4a9ac5a0ce1ff8b0783fb29d76cc82317c2d0c4ea92d4577648123d869ff087d"
+  },
+  "plan_sha256": "686203e1509764ec2a17cfb95793eef9a7858fad9221fc16c62e2fb6d4e7b1c8",
+  "created_utc": "2026-11-15T13:27:47Z",
+  "no_campaign": true,
+  "stop_at_first_failure": true
+}

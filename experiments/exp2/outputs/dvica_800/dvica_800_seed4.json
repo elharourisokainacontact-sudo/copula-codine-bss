@@ -1,0 +1,145 @@
+{
+  "version": "dvica-exp2-800-v1",
+  "seed": 4,
+  "status": "completed",
+  "config": {
+    "num_epochs": 800,
+    "lr": 0.001,
+    "batch_size": 1024,
+    "hidden_dim": 128,
+    "log_every": 200,
+    "verbose": false,
+    "device": "cuda",
+    "critic_steps": 1,
+    "return_best": false,
+    "torch_seed": 42
+  },
+  "effective_defaults": {
+    "num_epochs": 6000,
+    "batch_size": 4096,
+    "lr_gamma": 0.1,
+    "log_every": 500,
+    "output_clip": 8.0,
+    "critic_steps": 1,
+    "stop_grad_neg": false,
+    "standardize_batch": false,
+    "orthogonalize_B": false,
+    "det_reg": 0.0,
+    "return_best": false,
+    "torch_seed": 42,
+    "hidden_dim": 512,
+    "verbose": false
+  },
+  "effective_milestones": [
+    600
+  ],
+  "effective_final_lr": 0.0001,
+  "metric_version": "centered-reference-ls-v1",
+  "pairing": {
+    "checks": {
+      "X": true,
+      "S": true,
+      "A": true,
+      "S_vs_DV_archive": true,
+      "A_whitened_vs_DV_archive": true
+    },
+    "hashes": {
+      "X": "6e9b1b1c228d30e04e62373be62049a55c1c6c6cf931f6bd2acdf2ab983b4436",
+      "S": "b8389e020ed0c46dbdad1a30c7b41c5ac8b5977a58633e84f8a8a83d10e7274f",
+      "A": "26415dc45fcb01749038d9fc0503bcd74670e1527ab81b121270c1552968b62c",
+      "X_whitened": "c5e1c507f193957f80a0f3f584ac5966c9ae390f58f57ea559f3cd4c459e8389",
+      "A_whitened": "a96f7d3d4f7823f6894c78d7ccd7cef9bc992ce2c6d10a493c0f8b95540c3ca2"
+    },
+    "shared_input_archive": ".\\audit_metrics\\revision_20260917\\smoothing_sensitivity\\alpha1_batch1024_seed4.npz",
+    "shared_input_archive_sha256": "b7e6b921cf1aade28e21d6d2672a523b45443b05cc693b39a724fc8f1ca1e444",
+    "old_DV_archive": ".\\audit_metrics\\retained_outputs\\b75eec5e03c7eb1233cd52df4074c11aa0e769c4f8579d866ec4271d9e5eacdf.npz",
+    "old_DV_archive_sha256": "f5b0cca37c2f64c0cb1ce4a6dd841c210a99dea963014e8a8ece3dc948ebf213",
+    "note": "Old DV NPZ retains S,A_whitened,Y,W but not X; X,S,A are compared bytewise with the paired published Exp.2 input archive."
+  },
+  "result": {
+    "Method": "DV-ICA",
+    "seed": 4,
+    "D": 2,
+    "N_samples": 4000,
+    "preprocess": "standardized+whitened",
+    "status": "ok",
+    "SNR(dB)": 24.808168943252188,
+    "|r|": 0.9889711891127404,
+    "MSE": 0.021817113790560467,
+    "Amari": 0.11420177168204854,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999857,
+    "source_1.mse": 0.043382429543443395,
+    "source_1.abs_corr": 0.978068285170599,
+    "source_1.snr_db": 13.626861298744918,
+    "source_1.beta": 0.978190478255342,
+    "source_1.mse_identity": 0.04338242954344333,
+    "source_1.estimate_variance": 0.9997501806540949,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999655,
+    "source_2.mse": 0.0002517980376775396,
+    "source_2.abs_corr": 0.9998740930548818,
+    "source_2.snr_db": 35.989476587759455,
+    "source_2.beta": 0.9999990379667845,
+    "source_2.mse_identity": 0.00025179803767748886,
+    "source_2.estimate_variance": 0.9997501255470187,
+    "source_2.estimated_column": 1,
+    "time_total(s)": 9.18014630000107,
+    "time_core(s)": 9.17112740012817,
+    "meta.replay_config_json": "{\"num_epochs\": 800, \"lr\": 0.001, \"batch_size\": 1024, \"hidden_dim\": 128, \"log_every\": 200, \"verbose\": false, \"device\": \"cuda\", \"critic_steps\": 1, \"return_best\": false, \"torch_seed\": 42}",
+    "meta.device": "cuda",
+    "meta.num_epochs": 800,
+    "meta.batch_size": 1024,
+    "meta.lr": 0.001,
+    "meta.lr_T": 0.001,
+    "meta.lr_B": 0.001,
+    "meta.torch_seed": 42,
+    "meta.hidden_dim": 128,
+    "meta.milestones": [
+      600
+    ]
+  },
+  "copula": {
+    "copula_ISE": 0.0007389958408638014,
+    "kendall_tau": 0.025497624406101524,
+    "abs_tau_error": 0.17450237559389847,
+    "raw_copula_ISE": 0.0007389958408638014,
+    "raw_kendall_tau": 0.025497624406101524,
+    "permutation": "[0, 1]",
+    "signs": "[1.0, 1.0]",
+    "ties": 0
+  },
+  "per_source": [
+    {
+      "variance": 0.9999999999999857,
+      "mse": 0.043382429543443395,
+      "abs_corr": 0.978068285170599,
+      "snr_db": 13.626861298744918,
+      "beta": 0.978190478255342,
+      "mse_identity": 0.04338242954344333,
+      "estimate_variance": 0.9997501806540949
+    },
+    {
+      "variance": 0.9999999999999655,
+      "mse": 0.0002517980376775396,
+      "abs_corr": 0.9998740930548818,
+      "snr_db": 35.989476587759455,
+      "beta": 0.9999990379667845,
+      "mse_identity": 0.00025179803767748886,
+      "estimate_variance": 0.9997501255470187
+    }
+  ],
+  "arrays": ".\\experience_2\\outputs\\dvica_800\\dvica_800_seed4.npz",
+  "arrays_sha256": "1c5a83f2b589d97e01ea89965fa4079c6d314b66ae1a9836469e9147131e8e15",
+  "provenance": {
+    "experiments/exp2/rerun_exp2_dvica_800.py": "7d784e13c522447e893525e29322f2b22ea271fb7cfeb9945c06f96232f114fd",
+    "comparators/methodes/standard_dv_method.py": "3ff29080999439046d34c0286df6db91d20a0ba0af5d960a452463cc895b1584",
+    "src/bss_metrics.py": "cacacc31fdbd9fba85a3b0c6b84bf9abc31054372f8b891da79fc6edf9244c21",
+    "analysis/recalculate_article_tables.py": "5d6e67fe9814b29a3ff5c2b49f2704d54b51a0a9974011433d7685b15d55ac3c",
+    "experiments/exp7/evaluate_rank_copula.py": "d791fe983569f463339897f20da614e8932bc9b516129c68d20eca7f36e97b3a"
+  }
+}

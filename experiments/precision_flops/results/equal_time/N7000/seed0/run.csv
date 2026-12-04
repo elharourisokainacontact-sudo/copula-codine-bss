@@ -1,0 +1,2 @@
+N,seed,method,pid,status,last_update_norm,attempted,stop_reason,updates,time_train_s,final_snr
+7000,0,CCCA float32,35096,ok,5.906619117013179e-05,500,update_cap,500,57.0002274994622,45.58956105492113

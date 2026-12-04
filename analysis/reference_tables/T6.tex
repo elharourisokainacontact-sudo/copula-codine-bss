@@ -1,0 +1,42 @@
+\begin{table}[H]
+\centering
+\fontsize{8.5}{10}\selectfont
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Copula-CODINE BSS protocol by experiment. Update counts refer
+to the separator/critic. \(F_t\): final evaluation iterate at step \(t\);
+\(P(\mathcal E)\): plateau selection over \(\mathcal E\), as defined in
+Supplementary Section~S2.8.}}
+\label{tab:r2_consolidated_protocol}
+\begin{tabular}{@{}>{\raggedright\arraybackslash\leavevmode}p{0.045\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.085\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.055\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.14\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.105\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.11\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.06\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.125\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.10\linewidth}>{\raggedright\arraybackslash\leavevmode}p{0.052\linewidth}@{}}
+\toprule
+\revtwo{Exp.} & \revtwo{\(N\)} & \revtwo{\(D\)} & \revtwo{Target} & \revtwo{Separator} & \revtwo{Updates} & \revtwo{LR step} & \revtwo{Retained rule} & \revtwo{Target pool} & \revtwo{Seeds} \\
+\midrule
+\revtwo{1} & \revtwo{4000} & \revtwo{2} & \revtwo{Independence} & \revtwo{Rotation} & \revtwo{800/2400} & \revtwo{300} & \revtwo{\(F_{800}\)} & \revtwo{4096} & \revtwo{\(S\)} \\
+\addlinespace
+\revtwo{2} & \revtwo{4000} & \revtwo{2} & \revtwo{FGM\newline\(\theta=0.9\)} & \revtwo{Free} & \revtwo{800/2400} & \revtwo{600} & \revtwo{\(P(\mathcal E_{100})\)} & \revtwo{4096} & \revtwo{\(S\)} \\
+\addlinespace
+\revtwo{3} & \revtwo{1000, 2000, 5000, 7000} & \revtwo{2} & \revtwo{FGM\newline\(\theta=0.9\)} & \revtwo{Free} & \revtwo{800/2400} & \revtwo{600} & \revtwo{\(P(\mathcal E_{100})\)} & \revtwo{4096, 4096, 5000, 7000} & \revtwo{\(S\)} \\
+\addlinespace
+\revtwo{4} & \revtwo{4000} & \revtwo{2} & \revtwo{FGM\newline\(\theta/\theta_{\max}\in a\cup b\)} & \revtwo{Rotation at 0; free otherwise} & \revtwo{800/2400} & \revtwo{300 (\(a\)); 600 (\(b\))} & \revtwo{\(F_{800}\) (\(a\));\newline\(P(\mathcal E_{100})\) (\(b\))} & \revtwo{4096} & \revtwo{\(S\)} \\
+\addlinespace
+\revtwo{5} & \revtwo{4000} & \revtwo{2} & \revtwo{Gaussian, AMH, Gumbel; \(\tau=0.3\)} & \revtwo{Free} & \revtwo{800/2400} & \revtwo{300} & \revtwo{\(F_{800}\)} & \revtwo{\(4096^{\dagger}\)} & \revtwo{\(S\)} \\
+\addlinespace
+\revtwo{6} & \revtwo{20000} & \revtwo{2, 3, 5, 8, 10} & \revtwo{Gumbel\newline\(\tau=0.3\)} & \revtwo{Free} & \revtwo{1000/3000} & \revtwo{700} & \revtwo{\(P(\mathcal E_{200})\)} & \revtwo{20000} & \revtwo{\(S\)} \\
+\addlinespace
+\revtwo{7} & \multicolumn{8}{>{\raggedright\arraybackslash\leavevmode}p{\dimexpr0.78\linewidth+28pt\relax}}{\revtwo{Reuse of the 60 retained Exp.~2 outputs included in the main comparison; no further training or checkpoint selection (Section~\ref{subsec:rank_copula_validation}).}} & \revtwo{\(S\)} \\
+\addlinespace
+\revtwo{8} & \multicolumn{8}{>{\raggedright\arraybackslash\leavevmode}p{\dimexpr0.78\linewidth+28pt\relax}}{\revtwo{Exp.~2 settings, data and target pools; bandwidth and batch-size sweeps in Section~\ref{subsec:smoothing_sensitivity}.}} & \revtwo{\(S\)} \\
+\bottomrule
+\end{tabular}
+
+\vspace{3pt}
+\begin{minipage}{\linewidth}
+\fontsize{8.5}{10}\selectfont
+\revtwo{\(\mathcal E_{100}=\{100,200,\ldots,800\}\),
+\(\mathcal E_{200}=\{200,300,\ldots,1000\}\);
+\(a=\{0,0.4\}\), \(b=\{0.8,0.95,1\}\).
+Pool sizes in Exp.~3 follow the order of \(N\).
+\(\dagger\) Separate pool for each family/profile/seed combination.}
+\end{minipage}
+\end{table}

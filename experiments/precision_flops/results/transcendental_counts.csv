@@ -1,0 +1,35 @@
+method,operation,calls,elements_per_run,origin
+Copula-CODINE float32 (archive A9),aten::erf,6400,6710886400,archived_profiler
+Copula-CODINE float32 (archive A9),aten::exp,10400,8391065600,archived_profiler
+keziou_float64,exp,,3840000000,normal_path_model_and_observed_shapes
+keziou_float64,erf,,1920000000,normal_path_model_and_observed_shapes
+keziou_float64,log,,0,normal_path_model_and_observed_shapes
+keziou_float64,log1p,,0,normal_path_model_and_observed_shapes
+keziou_float64,Phi,,0,normal_path_model_and_observed_shapes
+keziou_float64,sqrt,,122,normal_path_model_and_observed_shapes
+keziou_float64,pow_other,,0,normal_path_model_and_observed_shapes
+keziou_float64,opaque_svd,,0,normal_path_model_and_observed_shapes
+keziou_float32,exp,,3840000000,normal_path_model_and_observed_shapes
+keziou_float32,erf,,1920000000,normal_path_model_and_observed_shapes
+keziou_float32,log,,0,normal_path_model_and_observed_shapes
+keziou_float32,log1p,,0,normal_path_model_and_observed_shapes
+keziou_float32,Phi,,0,normal_path_model_and_observed_shapes
+keziou_float32,sqrt,,122,normal_path_model_and_observed_shapes
+keziou_float32,pow_other,,0,normal_path_model_and_observed_shapes
+keziou_float32,opaque_svd,,0,normal_path_model_and_observed_shapes
+ccca_float64,exp,,32000000000,normal_path_model_and_observed_shapes
+ccca_float64,erf,,16000000000,normal_path_model_and_observed_shapes
+ccca_float64,log,,2001000,normal_path_model_and_observed_shapes
+ccca_float64,log1p,,2000000,normal_path_model_and_observed_shapes
+ccca_float64,Phi,,0,normal_path_model_and_observed_shapes
+ccca_float64,sqrt,,3000,normal_path_model_and_observed_shapes
+ccca_float64,pow_other,,0,normal_path_model_and_observed_shapes
+ccca_float64,opaque_svd,,500,normal_path_model_and_observed_shapes
+ccca_float32,exp,,32000000000,normal_path_model_and_observed_shapes
+ccca_float32,erf,,16000000000,normal_path_model_and_observed_shapes
+ccca_float32,log,,2001000,normal_path_model_and_observed_shapes
+ccca_float32,log1p,,2000000,normal_path_model_and_observed_shapes
+ccca_float32,Phi,,0,normal_path_model_and_observed_shapes
+ccca_float32,sqrt,,3000,normal_path_model_and_observed_shapes
+ccca_float32,pow_other,,0,normal_path_model_and_observed_shapes
+ccca_float32,opaque_svd,,500,normal_path_model_and_observed_shapes

@@ -1,0 +1,128 @@
+{
+  "row": {
+    "Method": "CCCA 2023 (extension FGM, theta connu)",
+    "SNR(dB)": 30.04509683876679,
+    "|r|": 0.9994921395873049,
+    "MSE": 0.0010154499669724375,
+    "Amari": 0.03281837758645181,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999861,
+    "source_1.mse": 0.0012428094406683637,
+    "source_1.abs_corr": 0.9993784020876836,
+    "source_1.snr_db": 29.055954564030536,
+    "source_1.beta": 0.9775784222503066,
+    "source_1.mse_identity": 0.0012428094406682182,
+    "source_1.estimate_variance": 1.045097250305918,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999657,
+    "source_2.mse": 0.0007880904932765113,
+    "source_2.abs_corr": 0.9996058770869263,
+    "source_2.snr_db": 31.03423911350304,
+    "source_2.beta": 0.9527513595304481,
+    "source_2.mse_identity": 0.0007880904932768559,
+    "source_2.estimate_variance": 1.1007747205872418,
+    "source_2.estimated_column": 1,
+    "meta.evaluation_artifact": "audit_metrics\\retained_outputs\\7618c3cc418f137afd7bf524d8d4ba1d2fe92f2a048ad06c974e5a8b749c19a4.npz",
+    "seed": 2003,
+    "time(s)": 0.12302580010145903,
+    "scenario": "dependent_fgm",
+    "preprocess": "standardized",
+    "meta.family": "fgm",
+    "meta.theta_pair": 0.9,
+    "meta.target_mode": "known_parameter",
+    "meta.parameter_source": "experiment_protocol",
+    "meta.implementation": "ccca_direct_kde_fgm_extension",
+    "meta.original_ccca_fidelity_certified": false,
+    "meta.optimizer": "lbfgs",
+    "meta.initialization": "identity",
+    "meta.orientation": "cdf",
+    "meta.bandwidth_gradient": "adaptive",
+    "meta.max_updates": 500,
+    "meta.tolerance": 1e-06,
+    "meta.optimizer_ftol": 1e-12,
+    "meta.optimizer_maxfun": 5000,
+    "meta.optimizer_maxls": 30,
+    "meta.device": "cuda",
+    "meta.torch_dtype": "float64",
+    "meta.stop_reason": "gradient_tolerance",
+    "meta.attempted_updates": 8,
+    "meta.objective_calls": 11,
+    "meta.final_objective": -0.11487394591487562,
+    "meta.final_gradient_norm": 5.3398491232751975e-08,
+    "meta.optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+    "N_samples": 1000,
+    "D": 2,
+    "source_theta": 0.9,
+    "initial_SNR_dB": 26.413013300143277
+  },
+  "history": [
+    {
+      "update": 1,
+      "objective": -0.08029852771381549,
+      "parameter": 0.9,
+      "objective_calls": 3,
+      "gradient_norm": 0.1641824604229174,
+      "condition": 1.3310106572488918
+    },
+    {
+      "update": 2,
+      "objective": -0.0928541273560354,
+      "parameter": 0.9,
+      "objective_calls": 4,
+      "gradient_norm": 0.16962765515016107,
+      "condition": 1.4247033823701636
+    },
+    {
+      "update": 3,
+      "objective": -0.10702598883795301,
+      "parameter": 0.9,
+      "objective_calls": 6,
+      "gradient_norm": 0.20798946502757423,
+      "condition": 1.5796137685394658
+    },
+    {
+      "update": 4,
+      "objective": -0.11344151317503251,
+      "parameter": 0.9,
+      "objective_calls": 7,
+      "gradient_norm": 0.0860874639448781,
+      "condition": 1.5035760140205807
+    },
+    {
+      "update": 5,
+      "objective": -0.11487276772041065,
+      "parameter": 0.9,
+      "objective_calls": 8,
+      "gradient_norm": 0.0013101963927807131,
+      "condition": 1.4580650731597715
+    },
+    {
+      "update": 6,
+      "objective": -0.11487393112980922,
+      "parameter": 0.9,
+      "objective_calls": 9,
+      "gradient_norm": 0.00018544882299761394,
+      "condition": 1.4574403308000916
+    },
+    {
+      "update": 7,
+      "objective": -0.11487394591350286,
+      "parameter": 0.9,
+      "objective_calls": 10,
+      "gradient_norm": 2.2774502330249743e-06,
+      "condition": 1.4573026620704452
+    },
+    {
+      "update": 8,
+      "objective": -0.11487394591487562,
+      "parameter": 0.9,
+      "objective_calls": 11,
+      "gradient_norm": 5.3398491232751975e-08,
+      "condition": 1.4573017900389942
+    }
+  ]
+}

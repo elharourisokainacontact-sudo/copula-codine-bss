@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Overview of the numerical experiments.}
+\label{tab:numerical_design}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{p{1.2cm}p{3.2cm}p{6.2cm}p{6.4cm}}
+\toprule
+Exp. & Main stress factor & Scientific question & Principal comparison \\
+\midrule
+Exp.~0 & Gradient validation & Does the implemented separator gradient agree with finite-difference approximations? & Copula-CODINE BSS analytic gradient vs. central finite differences \\
+Exp.~1 & Independent-copula reference & Does the method remain consistent when the prescribed target copula is the independence copula? & \revtwo{Copula-CODINE BSS, classical and neural ICA, Keziou 2014, CCCA with independence target, ECOPICA and CorInfoMax} \\
+Exp.~2 & Dependent FGM benchmark & Does matching a prescribed dependent copula improve separation when the independence assumption is invalid? & \revtwo{Copula-CODINE BSS, classical and neural ICA, Keziou 2014, CCCA with known \(\theta\), ECOPICA and CorInfoMax} \\
+Exp.~3 & Number of samples $N$ & Does the mini-batch variational criterion remain practical as the sample size increases, and how does it compare with direct copula-divergence estimation? & \revtwo{Copula-CODINE BSS, CCCA with known \(\theta\), and Keziou 2014} \\
+Exp.~4 & Dependence strength & Is the separation performance stable as the FGM dependence parameter approaches its admissible boundary? & \revtwo{Copula-CODINE BSS, Keziou 2014 and CCCA with known \(\theta\)} \\
+Exp.~5 & Copula family & Does the observed improvement persist beyond the FGM copula family? & \revtwo{Copula-CODINE BSS, Keziou 2014 and CCCA with known \(\theta\)} \\
+Exp.~6 & Fixed dependence across $D$ & What happens when \(N\) and the pairwise dependence strength remain constant as dimension increases, beyond the practical range of the direct Keziou implementation? & \revtwo{Copula-CODINE BSS across dimensions; known-parameter CCCA at \(D=2,3\)} \\
+\revisiontext{Exp.~7} 
+& \revisiontext{Critic-independent copula assessment} 
+& \revisiontext{Do the recovered components reproduce the prescribed dependence structure when evaluated independently of the training critic?} 
+& \revtwo{Rank-based assessment of the twelve methods in the main Exp.~2 comparison} \\
+
+\revisiontext{Exp.~8} 
+& \revisiontext{Bandwidth and batch-size sensitivity} 
+& \revisiontext{How do the smoothing bandwidth and mini-batch size affect source recovery and external agreement with the target copula?} 
+& \revisiontext{Paired sensitivity analyses based on Exp.~2, using the same five seeds and a fixed number of updates} \\
+
+\bottomrule
+\end{tabular}}
+\end{table}

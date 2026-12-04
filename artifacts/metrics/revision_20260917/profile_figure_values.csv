@@ -1,0 +1,25 @@
+source_profile,source_copula_family,Method,mean,std
+laplace_tanh,amh,Copula-CODINE BSS,33.14302191536223,8.582558928051808
+laplace_tanh,amh,Keziou 2014 (matched copula),26.24743801528941,7.357652494833176
+laplace_tanh,gaussian,Copula-CODINE BSS,36.38243818749473,15.652156850162326
+laplace_tanh,gaussian,Keziou 2014 (matched copula),20.938944164060235,2.852849217266801
+laplace_tanh,gumbel,Copula-CODINE BSS,31.238218035785337,11.104449206155243
+laplace_tanh,gumbel,Keziou 2014 (matched copula),19.324083507486925,0.7052718997360797
+logistic_bimodal,amh,Copula-CODINE BSS,42.965224885795024,10.51136190612828
+logistic_bimodal,amh,Keziou 2014 (matched copula),30.13215839748791,6.577570418535223
+logistic_bimodal,gaussian,Copula-CODINE BSS,39.81583410932521,5.548076980244539
+logistic_bimodal,gaussian,Keziou 2014 (matched copula),22.99117546261577,11.430202548436158
+logistic_bimodal,gumbel,Copula-CODINE BSS,37.99355063232086,4.481662892859271
+logistic_bimodal,gumbel,Keziou 2014 (matched copula),16.726430378373067,2.1132034180712527
+student_bpsk,amh,Copula-CODINE BSS,43.44554123536531,10.186735702026851
+student_bpsk,amh,Keziou 2014 (matched copula),27.15372659727179,9.720627543789533
+student_bpsk,gaussian,Copula-CODINE BSS,39.98153511079616,9.589603343041942
+student_bpsk,gaussian,Keziou 2014 (matched copula),20.972198025544653,11.005607839020639
+student_bpsk,gumbel,Copula-CODINE BSS,37.490784345071184,3.8235444702021044
+student_bpsk,gumbel,Keziou 2014 (matched copula),14.601264466866258,3.0640522622274693
+uniform_saw,amh,Copula-CODINE BSS,31.79875363312317,6.346450607346124
+uniform_saw,amh,Keziou 2014 (matched copula),30.086582838651545,3.497244921776813
+uniform_saw,gaussian,Copula-CODINE BSS,31.560589097826572,14.14160931293652
+uniform_saw,gaussian,Keziou 2014 (matched copula),37.42354822815436,8.668039398619
+uniform_saw,gumbel,Copula-CODINE BSS,34.45667022258991,12.19781198562801
+uniform_saw,gumbel,Keziou 2014 (matched copula),37.98793915008059,0.5167935552968557

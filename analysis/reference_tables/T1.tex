@@ -1,0 +1,19 @@
+\begin{minipage}{\linewidth}
+\captionsetup{hypcap=false}
+\captionof{table}{\revtwo{Leading operation counts and training workspace for the evaluated dense Keziou update and one Copula-CODINE BSS outer iteration; stored data, target pools and checkpoints are excluded from workspace.}}
+\label{tab:operation_counts}
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.36\linewidth}@{}}
+\toprule
+Operation & Dense Keziou update & Copula-CODINE BSS iteration \\
+\midrule
+Linear separation & \(O(ND^2)\) & \(O((q+1)MD^2)\) \\
+Marginal smoothing & \(O(N^2D)\) & \(O((q+1)M^2D)\) \\
+Gradient contractions & \(O(N^2D^2)\) & \(O(M^2D^2)\) \\
+Density/critic evaluation & \(O(N^2D)+C_{\mathrm{ref}}\) & \(O((q+1)MP)\) \\
+Training workspace & \(O(N^2D+ND^2)\) & \(O(M^2+MD^2+MH+P)\) \\
+\bottomrule
+\end{tabular}
+\end{minipage}

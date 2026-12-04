@@ -1,0 +1,161 @@
+{
+  "version": "A8-validation-v1",
+  "no_campaign": true,
+  "stop_at_first_failure": true,
+  "T1": {
+    "dimension": 2,
+    "n_points": 20000,
+    "seed": 8101,
+    "thetas": [
+      1.01,
+      1.25,
+      1.42857,
+      2,
+      5,
+      10
+    ],
+    "absolute_tolerance": 1e-12,
+    "quantity": "log-density returned by both functions; density absolute differences also reported"
+  },
+  "T2": {
+    "dimensions": [
+      2,
+      3,
+      4
+    ],
+    "points_per_dimension": 12,
+    "seed": 8102,
+    "point_range": [
+      0.2,
+      0.8
+    ],
+    "thetas": [
+      1.01,
+      1.25,
+      1.4285714285714286,
+      2,
+      5,
+      10
+    ],
+    "mp_dps": 90,
+    "steps": [
+      0.002,
+      0.001,
+      0.0005,
+      0.00025,
+      0.000125,
+      0.0000625,
+      0.00003125,
+      0.000015625,
+      0.0000078125,
+      0.00000390625,
+      0.000001953125,
+      9.765625e-7
+    ],
+    "max_final_relative_error": 0.000001,
+    "criterion": "maximum relative error over 12 fixed points strictly decreases at each halving, for each d/theta"
+  },
+  "T3": {
+    "quadrature_dimensions": [
+      2,
+      3
+    ],
+    "thetas": [
+      1.01,
+      1.25,
+      1.4285714285714286,
+      2,
+      5,
+      10
+    ],
+    "tensor_orders": [
+      32,
+      64
+    ],
+    "absolute_tolerance": 0.000001,
+    "successive_order_tolerance": 0.000001,
+    "coordinates": "r=(sum(-ln u)^theta)^(1/theta), stick-breaking simplex w; Gauss-Laguerre x Gauss-Legendre^(d-1), full Jacobian, evaluated using log_density",
+    "mc_dimension": 5,
+    "mc_theta": 1.4285714285714286,
+    "mc_samples": 2000000,
+    "mc_seed": 8103,
+    "mc_confidence": 0.99,
+    "mc_max_halfwidth": 0.01,
+    "mc_criterion": "99% Student-t batch-mean CI contains 1; halfwidth<=0.01",
+    "mc_batches": 100,
+    "mc_proposal": "r~Exp(1), w~Dirichlet(1,...,1); importance weights from log_density and exact Jacobian, finite polynomial moments"
+  },
+  "T4": {
+    "dimension": 3,
+    "theta": 1.4285714285714286,
+    "seed": 8104,
+    "n_samples": 200000,
+    "edges": [
+      0.1,
+      0.5,
+      0.9
+    ],
+    "cells": "8 interior cubes plus their complement",
+    "quadrature_orders": [
+      24,
+      48
+    ],
+    "probability_tolerance": 1e-9,
+    "alpha": 0.001,
+    "df": 8,
+    "min_expected_count": 5,
+    "criterion": "quadrature agreement with analytic-CDF cell probabilities, then chi-square p>=0.001"
+  },
+  "B2": {
+    "N": 1000,
+    "dimensions": [
+      2,
+      3
+    ],
+    "seed": 8105,
+    "theta": 1.4285714285714286,
+    "block_sizes": [
+      127,
+      512,
+      1024
+    ],
+    "separators": [
+      "identity",
+      "I+0.05 normal(seed=8106+d)"
+    ],
+    "relative_tolerance": 1e-10,
+    "reference": "unmodified original kernel_coordinates; dense Gaussian product KDE with d/2 normalization; target = validated Gumbel ND; d=2 also compared with original ccca_paper.objective"
+  },
+  "memory": {
+    "N": 20000,
+    "dimensions": [
+      2,
+      3
+    ],
+    "block_sizes": [
+      512,
+      1024,
+      2048
+    ],
+    "seed": 0,
+    "theta": 1.4285714285714286,
+    "updates": 1,
+    "dtype": "float64",
+    "device": "cuda",
+    "max_peak_allocated_bytes": 6442450944,
+    "max_peak_reserved_bytes": 6442450944,
+    "worker_timeout_seconds": 600
+  },
+  "comparison": {
+    "step": 0.01,
+    "max_updates": 500,
+    "tolerance": 0.000001,
+    "orientation": "cdf",
+    "bandwidth_gradient": "adaptive",
+    "dtype": "float64",
+    "selection": "last iterate",
+    "initialization": "identity",
+    "observations": "standardized by original Exp.6 generator",
+    "whitening": false
+  }
+}

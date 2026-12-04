@@ -1,0 +1,20 @@
+{
+  "chunk": 1,
+  "path": "results\\flops\\keziou_float32\\with_flops\\trace_001.json",
+  "updates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "event_count": 6389,
+  "flops": 7040912140,
+  "export_and_aggregation_s": 0.7005068999715149,
+  "bytes": 2409528
+}

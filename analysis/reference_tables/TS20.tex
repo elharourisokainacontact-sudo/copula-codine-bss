@@ -1,0 +1,50 @@
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\caption{Resource scaling under the stated method-specific
+budgets. Training times \revtwo{and SNRs} are means \(\pm\) sample SD of completed runs;
+memory is the maximum recorded CUDA tensor-allocation peak in decimal
+GB (\(10^9\) bytes), including a failed attempt where available.
+OOM denotes a recorded allocation failure. Timeout is the 900~s
+process limit. Skipped runs were not attempted, and are not counted as
+observed OOMs or timeouts. A dash denotes an unavailable measurement.}
+\label{tab:r2_scaling}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{rlrrll}
+\toprule
+\(N\) & Method & Training (s) & \revtwo{SNR (dB)} & Peak (GB) & Status \\
+\midrule
+7000 & Copula-CODINE BSS & \(22.83\pm2.11\) & \revtwo{\(36.02\pm11.83\)} & 0.04 & 5 completed \\
+7000 & Keziou float32 & \(6.38\pm0.13\) & \revtwo{\(39.90\pm5.56\)} & 2.75 & 5 completed \\
+7000 & Keziou float64 & \(145.67\pm11.11\) & \revtwo{\(39.90\pm5.56\)} & 5.50 & 5 completed \\
+7000 & \revtwo{CCCA float64} & \(146.52\pm1.18\) & \revtwo{\(43.37\pm4.85\)} & 1.16 & 5 completed \\
+\revtwo{7000} & \revtwo{CCCA float32} & \revtwo{\(59.25\pm0.69\)} & \revtwo{\(43.37\pm4.85\)} & \revtwo{0.59} & \revtwo{5 completed} \\
+\midrule
+10000 & Copula-CODINE BSS & \(21.81\pm0.22\) & \revtwo{\(38.22\pm2.35\)} & 0.04 & 5 completed \\
+10000 & Keziou float32 & \(60.52\pm1.20\) & \revtwo{\(36.16\pm2.23\)} & 5.61 & 5 completed \\
+10000 & Keziou float64 & \(755.77\pm52.60\) & \revtwo{\(36.16\pm2.23\)} & 11.21 & 5 completed \\
+10000 & \revtwo{CCCA float64} & \(301.19\pm0.06\) & \revtwo{\(43.01\pm8.89\)} & 1.65 & 5 completed \\
+\revtwo{10000} & \revtwo{CCCA float32} & \revtwo{\(119.43\pm2.35\)} & \revtwo{\(43.01\pm8.89\)} & \revtwo{0.83} & \revtwo{5 completed} \\
+\midrule
+15000 & Copula-CODINE BSS & \(22.97\pm2.08\) & \revtwo{\(40.34\pm8.30\)} & 0.04 & 5 completed \\
+15000 & Keziou float32 & \(409.92\pm78.09\) & \revtwo{\(42.26\pm8.57\)} & 12.61 & 5 completed \\
+15000 & Keziou float64 & --- & --- & 10.81 & 1 OOM; 4 skipped \\
+15000 & \revtwo{CCCA float64} & \(679.11\pm0.21\) & \revtwo{\(41.97\pm3.74\)} & 2.47 & 5 completed \\
+\revtwo{15000} & \revtwo{CCCA float32} & \revtwo{\(264.06\pm3.51\)} & \revtwo{\(41.97\pm3.74\)} & \revtwo{1.24} & \revtwo{5 completed} \\
+\midrule
+20000 & Copula-CODINE BSS & \(24.75\pm2.52\) & \revtwo{\(43.45\pm10.78\)} & 0.04 & 5 completed \\
+20000 & Keziou float32 & --- & --- & 12.81 & 1 OOM; 4 skipped \\
+20000 & Keziou float64 & --- & --- & --- & 5 skipped \\
+20000 & \revtwo{CCCA float64} & --- & --- & --- & 1 timeout; 4 skipped \\
+\revtwo{20000} & \revtwo{CCCA float32} & \revtwo{\(475.59\pm5.59\)} & \revtwo{\(49.95\pm6.37\)} & \revtwo{1.65} & \revtwo{5 completed} \\
+\midrule
+50000 & Copula-CODINE BSS & \(25.55\pm2.76\) & \revtwo{\(36.84\pm8.51\)} & 0.04 & 5 completed \\
+50000 & Keziou float32 & --- & --- & --- & 5 skipped \\
+50000 & Keziou float64 & --- & --- & --- & 5 skipped \\
+50000 & \revtwo{CCCA float64} & --- & --- & --- & 5 skipped \\
+\revtwo{50000} & \revtwo{CCCA float32} & \revtwo{---} & \revtwo{---} & \revtwo{---} & \revtwo{1 timeout; 4 skipped} \\
+\bottomrule
+\end{tabular}}
+\end{table}

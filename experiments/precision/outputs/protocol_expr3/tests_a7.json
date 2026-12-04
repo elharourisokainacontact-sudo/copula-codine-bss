@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "device": "CPU only",
+  "checks": [
+    "Only declared Exp.3 configuration fields differ from Exp.6",
+    "Exp.6 output write guard rejects mutation before opening",
+    "12 configurations and bitwise paired X/S/A cases",
+    "Existing FGM sampler and density agree with pairwise target in all four dimensions",
+    "Existing symmetric whitening uses covariance divisor N",
+    "CPU intervention: changing S and A leaves all training objectives, selected checkpoint, Y and B bitwise unchanged",
+    "Latest qualifying plateau checkpoint independently checked",
+    "Write audit hook blocks any path outside A7"
+  ]
+}

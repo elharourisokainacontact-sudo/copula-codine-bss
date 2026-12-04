@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "seed": 4,
+  "metric_version": "centered-reference-ls-v1",
+  "pairing_gaps": {
+    "empirical_tau_mean": 0.0,
+    "mixing_condition_number": 0.0
+  },
+  "metric_reevaluation_gaps": {
+    "SNR(dB)": 0.0,
+    "|r|": 0.0,
+    "MSE": 0.0,
+    "Amari": 0.0
+  },
+  "per_source_identical": true,
+  "W_identical": true,
+  "available_seeds": 5,
+  "completed_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "failed_seeds": [],
+  "protected_sha256": {
+    "experiments/ccca_d3/outputs/d3_ccca_seed0.json": "2753724f0420be4b1128eb7bcd8f95973374f29e6c5cc5056306fadc96f9ba8b",
+    "experiments/ccca_d3/outputs/d3_ccca_seed1.json": "3f3bec4d00aba09b6cad062614b0987c59a7193f5d411ad57b73403aa85d44ed",
+    "experiments/ccca_d3/outputs/d3_ccca_seed2.json": "16dc6e03e9ee67a4da0cc260918a340b49f854d93294e179fdf3fe734acadc9f",
+    "experiments/ccca_d3/outputs/d3_ccca_seed3.json": "9b65a93cbd58e03729be5e186a1aedc87232a1c48070801e38c214b2e6e31dc1",
+    "experiments/ccca_d3/run_campaign_d3.py": "28d81cf6155f595c5f8641b9b236f8cc26e7d6cf815ed9ea5fa418f699985846",
+    "experiments/ccca_d3/ccca_blocked_nd.py": "4a292ad6718d98e6e8e11fe0775ae9f678870d137b75d411f79c78ba8480dacd",
+    "experiments/ccca_d3/gumbel_density_nd.py": "fd6f1bbf2c843932034bbdefce754d8f1ca2bcf9d53f641e4f3c57ea464984da"
+  },
+  "protected_unchanged": {
+    ".\\A8\\outputs\\d3_ccca_seed0.json": true,
+    ".\\A8\\outputs\\d3_ccca_seed1.json": true,
+    ".\\A8\\outputs\\d3_ccca_seed2.json": true,
+    ".\\A8\\outputs\\d3_ccca_seed3.json": true,
+    ".\\A8\\run_campaign_d3.py": true,
+    ".\\A8\\ccca_blocked_nd.py": true,
+    ".\\A8\\gumbel_density_nd.py": true
+  },
+  "evaluation_artifact": ".\\A8\\outputs\\d3_retained\\79e661fb3b13ff96794319792cc223f8cb330aa4bb11c1755b8340686e3d95fe.npz",
+  "evaluation_artifact_sha256": "191b7fbafaf3222517cfcb120f9d1c3801275bfbc2f7564006195c8b03505739",
+  "result_json_sha256": "43a7bef555dfd2621379c2e56dfb7d598f8c06e93e002b1e40b9b89cf697eb61",
+  "aggregate_csv_sha256": "599a887899c6a40e6a330fb49c0773dfcb3da8d5b6866eb8f586e4f1592ac28c",
+  "aggregate_report_sha256": "f17b11b58ebeeef430e541d83093463e3b1b6efe1f852da8c52c39249ba90767"
+}

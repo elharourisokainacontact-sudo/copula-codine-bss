@@ -1,0 +1,9 @@
+component,arithmetic,exp,erf,log,log1p,Phi,sqrt,pow_other,opaque_svd,unmodelled
+separator_update,13500,0,0,0,0,0,1000,0,500,0
+separation,16000000,0,0,0,0,0,0,0,0,0
+bandwidths,32002000,0,0,0,0,0,2000,0,0,0
+gradient_contractions,168104014000,0,0,0,0,0,0,0,0,0
+pairwise_differences,160000000000,0,0,0,0,0,0,0,0,0
+marginal_smoothing,112000000000,16000000000,16000000000,0,0,0,0,0,0,0
+copula_density,72000002000,16000000000,0,2001000,0,0,0,0,0,0
+target_density_score,50000000,0,0,0,2000000,0,0,0,0,0

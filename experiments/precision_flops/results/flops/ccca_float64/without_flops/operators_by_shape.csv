@@ -1,0 +1,306 @@
+component,name,shapes,calls,flops
+separator_update,aten::lift_fresh,"[[4000, 2]]",1,0
+separator_update,aten::to,"[[4000, 2], [], [], [], [], []]",1,0
+separator_update,aten::_to_copy,"[[4000, 2], [], [], [], [], [], []]",501,0
+separator_update,aten::empty_strided,"[[], [], [], [], [], []]",1502,0
+separator_update,aten::copy_,"[[4000, 2], [4000, 2], []]",501,0
+separator_update,aten::detach_,"[[4000, 2]]",1,0
+separator_update,aten::eye,"[[], [], [], [], []]",1,0
+separator_update,aten::empty,"[[], [], [], [], [], []]",2001,0
+separator_update,aten::eye,"[[], [], [0]]",1,0
+separator_update,aten::resize_,"[[0], [], []]",1001,0
+separator_update,aten::zero_,"[[2, 2]]",1,0
+separator_update,aten::fill_,"[[2, 2], []]",1,0
+separator_update,aten::as_strided,"[[2, 2], [], [], []]",501,0
+separator_update,aten::fill_,"[[2], []]",1,0
+separation,aten::numpy_T,"[[2, 2]]",500,0
+separation,aten::permute,"[[2, 2], []]",500,0
+separation,aten::as_strided,"[[2, 2], [], [], []]",500,0
+separation,aten::matmul,"[[4000, 2], [2, 2]]",500,0
+separation,aten::mm,"[[4000, 2], [2, 2]]",500,0
+bandwidths,aten::std,"[[4000, 2], [], [], []]",1000,0
+bandwidths,aten::empty,"[[], [], [], [], [], []]",1000,0
+bandwidths,aten::resize_,"[[0], [], []]",1000,0
+bandwidths,aten::as_strided,"[[2], [], [], []]",1000,0
+bandwidths,aten::mul,"[[2], []]",1000,0
+gradient_contractions,aten::le,"[[2], []]",500,0
+gradient_contractions,aten::any,[[2]],500,0
+gradient_contractions,aten::as_strided,"[[], [], [], []]",2500,0
+gradient_contractions,aten::is_nonzero,[[]],500,0
+gradient_contractions,aten::item,[[]],500,0
+gradient_contractions,aten::_local_scalar_dense,[[]],500,0
+gradient_contractions,aten::empty_like,"[[4000, 2], [], [], [], [], []]",1500,0
+gradient_contractions,aten::empty_strided,"[[], [], [], [], [], []]",2000,0
+pairwise_differences,aten::slice,"[[4000, 2], [], [], [], []]",6000,0
+pairwise_differences,aten::as_strided,"[[4000, 2], [], [], []]",12000,0
+pairwise_differences,aten::select,"[[2048, 2], [], []]",2000,0
+pairwise_differences,aten::as_strided,"[[2048, 2], [], [], []]",3000,0
+pairwise_differences,aten::unsqueeze,"[[2048], []]",2000,0
+pairwise_differences,aten::as_strided,"[[2048], [], [], []]",2000,0
+pairwise_differences,aten::unsqueeze,"[[4000, 2], []]",6000,0
+pairwise_differences,aten::slice,"[[1, 4000, 2], [], [], [], []]",8000,0
+pairwise_differences,aten::as_strided,"[[1, 4000, 2], [], [], []]",12000,0
+pairwise_differences,aten::select,"[[1, 4000, 2], [], []]",4000,0
+pairwise_differences,aten::sub,"[[2048, 1], [1, 4000], []]",2000,0
+pairwise_differences,aten::mul,"[[2048, 4000], []]",2000,0
+pairwise_differences,aten::select,"[[2], [], []]",4000,0
+pairwise_differences,aten::as_strided,"[[2], [], [], []]",4000,0
+pairwise_differences,aten::div,"[[2048, 4000], []]",2000,0
+marginal_smoothing,aten::special_ndtr,"[[2048, 4000]]",1000,0
+marginal_smoothing,aten::mul,"[[2048, 4000], []]",3000,0
+marginal_smoothing,aten::erf,"[[2048, 4000]]",1000,0
+marginal_smoothing,aten::add,"[[2048, 4000], [], []]",1000,0
+marginal_smoothing,aten::mean,"[[2048, 4000], [], [], []]",1000,0
+marginal_smoothing,aten::as_strided,"[[2048], [], [], []]",1000,0
+marginal_smoothing,aten::slice,"[[4000, 2], [], [], [], []]",2000,0
+marginal_smoothing,aten::as_strided,"[[4000, 2], [], [], []]",2000,0
+marginal_smoothing,aten::select,"[[2048, 2], [], []]",1000,0
+marginal_smoothing,aten::as_strided,"[[2048, 2], [], [], []]",1000,0
+marginal_smoothing,aten::copy_,"[[2048], [2048], []]",1000,0
+pairwise_differences,aten::select,"[[1952, 2], [], []]",2000,0
+pairwise_differences,aten::as_strided,"[[1952, 2], [], [], []]",3000,0
+pairwise_differences,aten::unsqueeze,"[[1952], []]",2000,0
+pairwise_differences,aten::as_strided,"[[1952], [], [], []]",2000,0
+pairwise_differences,aten::sub,"[[1952, 1], [1, 4000], []]",2000,0
+pairwise_differences,aten::mul,"[[1952, 4000], []]",2000,0
+pairwise_differences,aten::div,"[[1952, 4000], []]",2000,0
+marginal_smoothing,aten::special_ndtr,"[[1952, 4000]]",1000,0
+marginal_smoothing,aten::mul,"[[1952, 4000], []]",3000,0
+marginal_smoothing,aten::erf,"[[1952, 4000]]",1000,0
+marginal_smoothing,aten::add,"[[1952, 4000], [], []]",1000,0
+marginal_smoothing,aten::mean,"[[1952, 4000], [], [], []]",1000,0
+marginal_smoothing,aten::as_strided,"[[1952], [], [], []]",1000,0
+marginal_smoothing,aten::select,"[[1952, 2], [], []]",1000,0
+marginal_smoothing,aten::as_strided,"[[1952, 2], [], [], []]",1000,0
+marginal_smoothing,aten::copy_,"[[1952], [1952], []]",1000,0
+gradient_contractions,aten::empty,"[[], [], [], [], [], []]",2500,0
+pairwise_differences,aten::unsqueeze,"[[2048, 2], []]",1000,0
+pairwise_differences,aten::slice,"[[2048, 1, 2], [], [], [], []]",1000,0
+pairwise_differences,aten::as_strided,"[[2048, 1, 2], [], [], []]",1000,0
+pairwise_differences,aten::sub,"[[2048, 1, 2], [1, 4000, 2], []]",1000,0
+pairwise_differences,aten::div,"[[2048, 4000, 2], [2]]",1000,0
+copula_density,aten::square,"[[2048, 4000, 2]]",1000,0
+copula_density,aten::pow,"[[2048, 4000, 2], []]",1000,0
+copula_density,aten::result_type,"[[2048, 4000, 2], []]",1000,0
+copula_density,aten::to,"[[2048, 4000, 2], [], [], [], []]",1000,0
+copula_density,aten::sum,"[[2048, 4000, 2], [], [], []]",1000,0
+copula_density,aten::as_strided,"[[2048, 4000], [], [], []]",1000,0
+copula_density,aten::mul,"[[2048, 4000], []]",1000,0
+copula_density,aten::exp,"[[2048, 4000]]",1000,0
+copula_density,aten::sum,"[[2048, 4000], [], [], []]",500,0
+copula_density,aten::as_strided,"[[2048], [], [], []]",500,0
+copula_density,aten::slice,"[[4000], [], [], [], []]",1000,0
+copula_density,aten::as_strided,"[[4000], [], [], []]",1000,0
+copula_density,aten::copy_,"[[2048], [2048], []]",500,0
+pairwise_differences,aten::unsqueeze,"[[1952, 2], []]",1000,0
+pairwise_differences,aten::slice,"[[1952, 1, 2], [], [], [], []]",1000,0
+pairwise_differences,aten::as_strided,"[[1952, 1, 2], [], [], []]",1000,0
+pairwise_differences,aten::sub,"[[1952, 1, 2], [1, 4000, 2], []]",1000,0
+pairwise_differences,aten::div,"[[1952, 4000, 2], [2]]",1000,0
+copula_density,aten::square,"[[1952, 4000, 2]]",1000,0
+copula_density,aten::pow,"[[1952, 4000, 2], []]",1000,0
+copula_density,aten::result_type,"[[1952, 4000, 2], []]",1000,0
+copula_density,aten::to,"[[1952, 4000, 2], [], [], [], []]",1000,0
+copula_density,aten::sum,"[[1952, 4000, 2], [], [], []]",1000,0
+copula_density,aten::as_strided,"[[1952, 4000], [], [], []]",1000,0
+copula_density,aten::mul,"[[1952, 4000], []]",1000,0
+copula_density,aten::exp,"[[1952, 4000]]",1000,0
+copula_density,aten::sum,"[[1952, 4000], [], [], []]",500,0
+copula_density,aten::as_strided,"[[1952], [], [], []]",500,0
+copula_density,aten::copy_,"[[1952], [1952], []]",500,0
+copula_density,aten::log,[[4000]],500,0
+copula_density,aten::mean,"[[4000], []]",500,0
+copula_density,aten::as_strided,"[[], [], [], []]",1000,0
+copula_density,aten::sub,"[[], [], []]",1500,0
+copula_density,aten::log,[[2]],500,0
+copula_density,aten::sum,"[[2], []]",500,0
+gradient_contractions,aten::reciprocal,[[2]],500,0
+gradient_contractions,aten::mul,"[[2], []]",2500,0
+gradient_contractions,aten::slice,"[[4000], [], [], [], []]",2000,0
+gradient_contractions,aten::as_strided,"[[4000], [], [], []]",3000,0
+gradient_contractions,aten::unsqueeze,"[[2048], []]",1000,0
+gradient_contractions,aten::as_strided,"[[2048], [], [], []]",3000,0
+gradient_contractions,aten::reciprocal,"[[2048, 1]]",500,0
+gradient_contractions,aten::mul,"[[2048, 1], []]",500,0
+gradient_contractions,aten::unsqueeze,"[[4000], []]",1000,0
+gradient_contractions,aten::slice,"[[1, 4000], [], [], [], []]",1000,0
+gradient_contractions,aten::as_strided,"[[1, 4000], [], [], []]",1000,0
+gradient_contractions,aten::reciprocal,"[[1, 4000]]",1000,0
+gradient_contractions,aten::mul,"[[1, 4000], []]",1000,0
+gradient_contractions,aten::add,"[[2048, 1], [1, 4000], []]",500,0
+gradient_contractions,aten::mul,"[[2048, 4000], [2048, 4000]]",1500,0
+gradient_contractions,aten::slice,"[[2048, 4000], [], [], [], []]",2000,0
+gradient_contractions,aten::as_strided,"[[2048, 4000], [], [], []]",3000,0
+gradient_contractions,aten::unsqueeze,"[[2048, 4000], []]",1000,0
+gradient_contractions,aten::mul,"[[2048, 4000, 1], [2048, 4000, 2]]",1000,0
+gradient_contractions,aten::sum,"[[2048, 4000, 2], [], [], []]",1000,0
+gradient_contractions,aten::as_strided,"[[2048, 2], [], [], []]",3500,0
+gradient_contractions,aten::neg,"[[2048, 2]]",500,0
+gradient_contractions,aten::div,"[[2048, 2], [2]]",500,0
+gradient_contractions,aten::slice,"[[4000, 2], [], [], [], []]",9000,0
+gradient_contractions,aten::as_strided,"[[4000, 2], [], [], []]",11500,0
+gradient_contractions,aten::copy_,"[[2048, 2], [2048, 2], []]",500,0
+gradient_contractions,aten::div,"[[2048, 4000], [2048, 1]]",500,0
+gradient_contractions,aten::as_strided,"[[2], [], [], []]",11000,0
+gradient_contractions,aten::div,"[[2], [2]]",1000,0
+gradient_contractions,aten::add_,"[[2], [2], []]",1000,0
+gradient_contractions,aten::unsqueeze,"[[1952], []]",1000,0
+gradient_contractions,aten::as_strided,"[[1952], [], [], []]",3000,0
+gradient_contractions,aten::reciprocal,"[[1952, 1]]",500,0
+gradient_contractions,aten::mul,"[[1952, 1], []]",500,0
+gradient_contractions,aten::add,"[[1952, 1], [1, 4000], []]",500,0
+gradient_contractions,aten::mul,"[[1952, 4000], [1952, 4000]]",1500,0
+gradient_contractions,aten::slice,"[[1952, 4000], [], [], [], []]",2000,0
+gradient_contractions,aten::as_strided,"[[1952, 4000], [], [], []]",3000,0
+gradient_contractions,aten::unsqueeze,"[[1952, 4000], []]",1000,0
+gradient_contractions,aten::mul,"[[1952, 4000, 1], [1952, 4000, 2]]",1000,0
+gradient_contractions,aten::sum,"[[1952, 4000, 2], [], [], []]",1000,0
+gradient_contractions,aten::as_strided,"[[1952, 2], [], [], []]",3500,0
+gradient_contractions,aten::neg,"[[1952, 2]]",500,0
+gradient_contractions,aten::div,"[[1952, 2], [2]]",500,0
+gradient_contractions,aten::copy_,"[[1952, 2], [1952, 2], []]",500,0
+gradient_contractions,aten::div,"[[1952, 4000], [1952, 1]]",500,0
+target_density_score,aten::detach,"[[4000, 2]]",500,0
+target_density_score,aten::mul,"[[4000, 2], []]",500,0
+target_density_score,aten::rsub,"[[4000, 2], [], []]",500,0
+target_density_score,aten::sub,"[[], [4000, 2], []]",500,0
+target_density_score,aten::prod,"[[4000, 2], [], [], []]",500,0
+target_density_score,aten::as_strided,"[[4000], [], [], []]",500,0
+target_density_score,aten::mul,"[[4000], []]",500,0
+target_density_score,aten::log1p,[[4000]],500,0
+target_density_score,aten::sum,"[[4000], []]",500,0
+target_density_score,aten::as_strided,"[[], [], [], []]",1000,0
+target_density_score,aten::ones_like,"[[], [], [], [], [], []]",500,0
+target_density_score,aten::empty_like,"[[], [], [], [], [], []]",500,0
+target_density_score,aten::empty_strided,"[[], [], [], [], [], []]",500,0
+target_density_score,aten::fill_,"[[], []]",500,0
+separator_update,aten::expand,"[[], [], []]",500,0
+separator_update,aten::as_strided,"[[], [], [], []]",2500,0
+separator_update,aten::add,"[[4000], [], []]",500,0
+separator_update,aten::div,"[[4000], [4000]]",500,0
+separator_update,aten::mul,"[[4000], []]",500,0
+separator_update,aten::to,"[[4000, 2], [], [], [], []]",1000,0
+separator_update,aten::unsqueeze,"[[4000], []]",1000,0
+separator_update,aten::as_strided,"[[4000], [], [], []]",1000,0
+separator_update,aten::eq,"[[4000, 2], []]",500,0
+separator_update,aten::sum,"[[4000, 2], [], [], []]",500,0
+separator_update,aten::sum,"[[4000, 1], []]",500,0
+separator_update,aten::item,[[]],4000,0
+separator_update,aten::_local_scalar_dense,[[]],4000,0
+separator_update,aten::div,"[[4000, 1], [4000, 2]]",500,0
+separator_update,aten::mul,"[[4000, 1], [4000, 2]]",500,0
+separator_update,aten::neg,"[[4000, 2]]",500,0
+separator_update,aten::mul,"[[4000, 2], []]",500,0
+target_density_score,aten::detach,[[4000]],500,0
+target_density_score,aten::mean,"[[4000], []]",500,0
+target_density_score,aten::sub_,"[[], [], []]",500,0
+target_density_score,aten::div,"[[4000, 2], []]",500,0
+target_density_score,aten::sub_,"[[4000, 2], [4000, 2], []]",500,0
+gradient_contractions,aten::mean,"[[4000, 2], [], [], []]",1000,0
+gradient_contractions,aten::sub,"[[4000, 2], [2], []]",1000,0
+gradient_contractions,aten::mul,"[[2], [2]]",1000,0
+gradient_contractions,aten::mul,"[[2], [4000, 2]]",1000,0
+gradient_contractions,aten::square,"[[4000, 2]]",1000,0
+gradient_contractions,aten::pow,"[[4000, 2], []]",1000,0
+gradient_contractions,aten::result_type,"[[4000, 2], []]",1000,0
+gradient_contractions,aten::to,"[[4000, 2], [], [], [], []]",1000,0
+gradient_contractions,aten::sum,"[[4000, 2], [], [], []]",1000,0
+gradient_contractions,aten::div,"[[4000, 2], [2]]",1000,0
+gradient_contractions,aten::add_,"[[4000, 2], [4000, 2], []]",1000,0
+gradient_contractions,aten::zeros_like,"[[2], [], [], [], [], []]",500,0
+gradient_contractions,aten::empty_like,"[[2], [], [], [], [], []]",500,0
+gradient_contractions,aten::zero_,[[2]],500,0
+gradient_contractions,aten::fill_,"[[2], []]",500,0
+marginal_smoothing,aten::square,"[[2048, 4000]]",1000,0
+marginal_smoothing,aten::pow,"[[2048, 4000], []]",1000,0
+marginal_smoothing,aten::result_type,"[[2048, 4000], []]",1000,0
+marginal_smoothing,aten::to,"[[2048, 4000], [], [], [], []]",1000,0
+marginal_smoothing,aten::exp,"[[2048, 4000]]",1000,0
+marginal_smoothing,aten::div,"[[2048, 4000], []]",1000,0
+gradient_contractions,aten::select,"[[2048, 2], [], []]",3000,0
+gradient_contractions,aten::sum,"[[2048, 4000], [], [], []]",2000,0
+gradient_contractions,aten::mul,"[[2048], [2048]]",2000,0
+gradient_contractions,aten::select,"[[4000, 2], [], []]",2000,0
+gradient_contractions,aten::matmul,"[[2048, 4000], [4000]]",1000,0
+gradient_contractions,aten::mv,"[[2048, 4000], [4000]]",1000,0
+gradient_contractions,aten::addmv_,"[[2048], [2048, 4000], [4000], [], []]",1000,0
+gradient_contractions,aten::sub,"[[2048], [2048], []]",1000,0
+gradient_contractions,aten::mul,"[[2048], []]",1000,0
+gradient_contractions,aten::select,"[[2], [], []]",8000,0
+gradient_contractions,aten::mul,"[[], []]",4000,0
+gradient_contractions,aten::div,"[[2048], []]",1000,0
+gradient_contractions,aten::copy_,"[[2048], [2048], []]",1000,0
+gradient_contractions,aten::sum,"[[2048], []]",1000,0
+gradient_contractions,aten::div,"[[], []]",2000,0
+gradient_contractions,aten::sub_,"[[], [], []]",2000,0
+gradient_contractions,aten::copy_,"[[], [], []]",2000,0
+marginal_smoothing,aten::square,"[[1952, 4000]]",1000,0
+marginal_smoothing,aten::pow,"[[1952, 4000], []]",1000,0
+marginal_smoothing,aten::result_type,"[[1952, 4000], []]",1000,0
+marginal_smoothing,aten::to,"[[1952, 4000], [], [], [], []]",1000,0
+marginal_smoothing,aten::exp,"[[1952, 4000]]",1000,0
+marginal_smoothing,aten::div,"[[1952, 4000], []]",1000,0
+gradient_contractions,aten::select,"[[1952, 2], [], []]",3000,0
+gradient_contractions,aten::sum,"[[1952, 4000], [], [], []]",2000,0
+gradient_contractions,aten::mul,"[[1952], [1952]]",2000,0
+gradient_contractions,aten::matmul,"[[1952, 4000], [4000]]",1000,0
+gradient_contractions,aten::mv,"[[1952, 4000], [4000]]",1000,0
+gradient_contractions,aten::addmv_,"[[1952], [1952, 4000], [4000], [], []]",1000,0
+gradient_contractions,aten::sub,"[[1952], [1952], []]",1000,0
+gradient_contractions,aten::mul,"[[1952], []]",1000,0
+gradient_contractions,aten::div,"[[1952], []]",1000,0
+gradient_contractions,aten::copy_,"[[1952], [1952], []]",1000,0
+gradient_contractions,aten::sum,"[[1952], []]",1000,0
+gradient_contractions,aten::numpy_T,"[[4000, 2]]",500,0
+gradient_contractions,aten::permute,"[[4000, 2], []]",500,0
+gradient_contractions,aten::matmul,"[[2, 4000], [4000, 2]]",500,0
+gradient_contractions,aten::mm,"[[2, 4000], [4000, 2]]",500,0
+separator_update,aten::mul,"[[2, 2], []]",500,0
+separator_update,aten::sub,"[[2, 2], [2, 2], []]",1000,0
+separator_update,aten::isfinite,"[[2, 2]]",500,0
+separator_update,aten::abs,"[[2, 2]]",500,0
+separator_update,aten::abs,"[[2, 2], [0]]",500,0
+separator_update,aten::ne,"[[2, 2], []]",500,0
+separator_update,aten::eq,"[[2, 2], [2, 2]]",500,0
+separator_update,aten::mul,"[[2, 2], [2, 2]]",500,0
+separator_update,aten::all,"[[2, 2]]",500,0
+separator_update,aten::is_nonzero,[[]],1000,0
+separator_update,aten::isfinite,[[]],500,0
+separator_update,aten::abs,[[]],500,0
+separator_update,aten::abs,"[[], [0]]",500,0
+separator_update,aten::ne,"[[], []]",500,0
+separator_update,aten::eq,"[[], []]",500,0
+separator_update,aten::mul,"[[], []]",500,0
+separator_update,aten::linalg_cond,"[[2, 2], []]",500,0
+separator_update,aten::linalg_svdvals,"[[2, 2], []]",500,0
+separator_update,aten::_linalg_svd,"[[2, 2], [], [], []]",500,0
+separator_update,aten::zeros,"[[], [], [], [], []]",500,0
+separator_update,aten::zero_,[[]],500,0
+separator_update,aten::fill_,"[[], []]",500,0
+separator_update,aten::mT,"[[2, 2]]",500,0
+separator_update,aten::transpose,"[[2, 2], [], []]",500,0
+separator_update,aten::clone,"[[2, 2], []]",500,0
+separator_update,aten::empty_like,"[[2, 2], [], [], [], [], []]",500,0
+separator_update,aten::copy_,"[[2, 2], [2, 2], []]",501,0
+separator_update,aten::transpose_,"[[2, 2], [], []]",500,0
+separator_update,aten::as_strided_,"[[2, 2], [], [], []]",500,0
+separator_update,aten::to,"[[], [], [], [], [], [], [], []]",500,0
+separator_update,aten::_to_copy,"[[], [], [], [], [], [], []]",1000,0
+separator_update,aten::copy_,"[[], [], []]",1500,0
+separator_update,aten::_linalg_check_errors,"[[], [], []]",500,0
+separator_update,aten::any,[[]],500,0
+separator_update,aten::view_as,"[[], []]",500,0
+separator_update,aten::view,"[[], []]",500,0
+separator_update,aten::to,"[[], [], [], [], []]",500,0
+separator_update,aten::narrow,"[[2], [], [], []]",1000,0
+separator_update,aten::slice,"[[2], [], [], [], []]",1000,0
+separator_update,aten::as_strided,"[[2], [], [], []]",1000,0
+separator_update,aten::div,"[[1], [1]]",500,0
+separator_update,aten::squeeze,"[[1], []]",500,0
+separator_update,aten::as_strided,"[[1], [], [], []]",500,0
+separator_update,aten::linalg_vector_norm,"[[2, 2], [], [], [], []]",1000,0
+separator_update,aten::to,"[[2, 2], [], [], [], [], [], [], []]",2,0
+separator_update,aten::_to_copy,"[[2, 2], [], [], [], [], [], []]",1,0
+separator_update,aten::detach,"[[2, 2]]",1,0
+separator_update,aten::resolve_conj,"[[2, 2]]",1,0
+separator_update,aten::resolve_neg,"[[2, 2]]",1,0

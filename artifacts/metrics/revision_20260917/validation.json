@@ -1,0 +1,10 @@
+{
+  "runs": 325,
+  "per_source_rows": 740,
+  "metric_version": "centered-reference-ls-v1",
+  "raw_archive_checks": "passed",
+  "independent_least_squares_checks": "passed",
+  "paired_reference_sources": "passed",
+  "saved_matrix_amari_checks": "passed",
+  "manuscript_updated": true
+}

@@ -1,0 +1,27 @@
+\begin{table}[H]
+\centering
+\small
+
+\setlength{\tabcolsep}{4pt}
+\caption{\revtwo{Training workload per run in the sample-size benchmark. \(B\) and \(T\) denote the separator and critic. Row visits are reported in millions, including repeats. Ranges indicate variation across the five seeds.}}
+\label{tab:resource_work}
+\begin{tabular}{rlrrrr}
+\toprule
+\(N\) & Method & \(B\) updates & \(T\) updates &
+Source visits & Target visits \\
+\midrule
+1000 & Copula-CODINE BSS & 800 & 2400 & 3.2000 & 2.4000 \\
+1000 & Keziou & 30 & 0 & 0.0300 & 0.0000 \\
+\revtwo{1000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{500} & \revtwo{0} & \revtwo{0.5000} & \revtwo{0.0000} \\
+2000 & Copula-CODINE BSS & 800 & 2400 & 3.2768 & 2.4576 \\
+2000 & Keziou & 30 & 0 & 0.0600 & 0.0000 \\
+\revtwo{2000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{500} & \revtwo{0} & \revtwo{1.0000} & \revtwo{0.0000} \\
+5000 & Copula-CODINE BSS & 800 & 2400 & 3.2768 & 2.4576 \\
+5000 & Keziou & 30 & 0 & 0.1500 & 0.0000 \\
+\revtwo{5000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{500} & \revtwo{0} & \revtwo{2.5000} & \revtwo{0.0000} \\
+7000 & Copula-CODINE BSS & 800 & 2400 & 3.2768 & 2.4576 \\
+7000 & Keziou & 30 & 0 & 0.2100 & 0.0000 \\
+\revtwo{7000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{\(491\text{--}500\)} & \revtwo{0} & \revtwo{\(3.4370\text{--}3.5000\)} & \revtwo{0.0000} \\
+\bottomrule
+\end{tabular}
+\end{table}

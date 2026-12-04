@@ -1,0 +1,426 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "D": 2,
+      "seed": 5001,
+      "input_sha256": "66204e7921f95508f9fc670b8f82527cb071e56f138cd79e13ace60a76cf5c40",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d2_seed5001_input.npz",
+      "input_file_sha256": "0f2cd411f4ddd73c7947918680b078a31fd652f9265b6a14b5509696ecd299dc",
+      "keziou_input_file_sha256": "0f2cd411f4ddd73c7947918680b078a31fd652f9265b6a14b5509696ecd299dc",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            2
+          ],
+          "sha256": "8e00e20ed971c6cbfdad52e445b7c5a645e03a401677eeace9becf6ecff9ad9b"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            2
+          ],
+          "sha256": "5bbacf4d3735ee65b63f94c353b3c7baae8a664312eb680a67be1927a1e4efa5"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            2,
+            2
+          ],
+          "sha256": "ac0e98cd1574d944fec35ff97c342956c2f5cd0401fbabb70672e329d7239bd2"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 2,
+      "seed": 5002,
+      "input_sha256": "b77eac49110b08f13d94fc812d7abfa7fc3600da47d27c1e325b338866d47428",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d2_seed5002_input.npz",
+      "input_file_sha256": "1c8ebec9277adfa978080c51e7d8ebbc13a659d8bc89551176caa4c0d46c7f79",
+      "keziou_input_file_sha256": "1c8ebec9277adfa978080c51e7d8ebbc13a659d8bc89551176caa4c0d46c7f79",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            2
+          ],
+          "sha256": "1e41c3675fea796b02db09f0bfd9c56a410a70ed349a2b41461d0ee8c4c658f5"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            2
+          ],
+          "sha256": "61210e3d04a7a1a911b87055f1318bf21b9f613821530888b67ace2e3c47cb57"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            2,
+            2
+          ],
+          "sha256": "789246a5eed99314a75743a679c387e1e7dd203795986007fbb595a10d9630a2"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 2,
+      "seed": 5003,
+      "input_sha256": "c84f47d03d7ad914a7553109c067a2b17266ffaf18f8a0a61ae825a33ef8678e",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d2_seed5003_input.npz",
+      "input_file_sha256": "80edbc98a5b983dd614805c06d47e337d7e26d622a365de01ee1e6937fda9d61",
+      "keziou_input_file_sha256": "80edbc98a5b983dd614805c06d47e337d7e26d622a365de01ee1e6937fda9d61",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            2
+          ],
+          "sha256": "9dd403d0c6eacb994c312e16c7d5809c3a2dd56709ef377bde829dc88238ed26"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            2
+          ],
+          "sha256": "10a706fead7f8e6e7ef1c4af0654e0ef4993eca111dc3936250cea724bc6535c"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            2,
+            2
+          ],
+          "sha256": "c3f0fb1248a1d2df7705e38d81594b02821ca7caafbfb7db268c9a6d979908c3"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 3,
+      "seed": 5001,
+      "input_sha256": "a65fbab490c1954d01287093388d330bf92914237dc7b7f8f8d44f88bf03d8a4",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d3_seed5001_input.npz",
+      "input_file_sha256": "5a42bd899cf506643c06ff17ebbc09d8dc4a734bb7ed7f0de5f918d05e8af5ca",
+      "keziou_input_file_sha256": "5a42bd899cf506643c06ff17ebbc09d8dc4a734bb7ed7f0de5f918d05e8af5ca",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            3
+          ],
+          "sha256": "4c0178ce69e62b69a0f19d2a32fba0604840d5734b863fe9d805ae99a2febe90"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            3
+          ],
+          "sha256": "3c0fbd0a5ea3bf79ba996a6a9c54a9c190821e0a4b82b8322f988d4045d1ef1a"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            3
+          ],
+          "sha256": "2c1196caffc8bd786970c95ccdd8b31f7f28bcf98891dd83a9e8e7e5ef7146a7"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 3,
+      "seed": 5002,
+      "input_sha256": "6f13a2d54acfd73ab0dc1ce25e74ad280dcac277c9f12baba2f6c18a973558b1",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d3_seed5002_input.npz",
+      "input_file_sha256": "4fec3b46dfcc5ab9273a56de2148ae864567e45b4d2e440e6abc376060405403",
+      "keziou_input_file_sha256": "4fec3b46dfcc5ab9273a56de2148ae864567e45b4d2e440e6abc376060405403",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            3
+          ],
+          "sha256": "a9a17adc3fe37a0ad4cb86e2642db9a0ca690680d7f23155e43ccc3a33fc5d22"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            3
+          ],
+          "sha256": "40ded63730cb0e43455872072a692c1956d0ef6e96978425f63a0aa0fe1420b1"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            3
+          ],
+          "sha256": "4570cec350f15fdcc071ccaa0c2e7e947fa6bbb14c5d830340e04350f2b4d18c"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 3,
+      "seed": 5003,
+      "input_sha256": "c22eaae2f85f8bc6c210be79e6e819d600bf9e68a20791ae590d46abf0f4b498",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d3_seed5003_input.npz",
+      "input_file_sha256": "f8cf231da2d0a81331347fa3afc2fcfa17b4f863655851acd18bb6f8c7af6a00",
+      "keziou_input_file_sha256": "f8cf231da2d0a81331347fa3afc2fcfa17b4f863655851acd18bb6f8c7af6a00",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            3
+          ],
+          "sha256": "7bc08fa8b7d73eb752f77cfc263365ccf1f77cd444c76830d8a7c95f057da1b7"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            3
+          ],
+          "sha256": "e654c7da8dddcad8f1b2bcaa5e47aa066fe2c310ec5aa8f87110b511f664e7a0"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            3,
+            3
+          ],
+          "sha256": "076a8db76fa5a16758cadbe8ea035a3af6d37f4bb17b682fdbf43ce0aaca94f5"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 5,
+      "seed": 5001,
+      "input_sha256": "65744efaf9a7963885e618607a9166a937968e98e09bb56aaebb70159a5de88e",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d5_seed5001_input.npz",
+      "input_file_sha256": "3eecd679e2d3c435c3c4754ca00be8621fd3e322a585d996cfdbd433523808dd",
+      "keziou_input_file_sha256": "3eecd679e2d3c435c3c4754ca00be8621fd3e322a585d996cfdbd433523808dd",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            5
+          ],
+          "sha256": "9c3094d1ca36791e4234fbf741e8c3a4bd928485d8c5a676e23c36ac5f052ff1"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            5
+          ],
+          "sha256": "bc4dd003c5119eec4fa7e654ed187de4d756ad50162b4b49a904ddf093391b98"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            5,
+            5
+          ],
+          "sha256": "5a7b00ece689dc221796ec027fef16bcda1b3e5bc3847fd34684318b9ac6bd5a"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 5,
+      "seed": 5002,
+      "input_sha256": "c54a88d53a0caf39b28c4e89a5b603d71b86d8eda159cdafcfb0a562a06301a5",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d5_seed5002_input.npz",
+      "input_file_sha256": "f6405ccfd1deb2b17dd8030a9c3ee9990864c97e6030c264a05db5aa30280bad",
+      "keziou_input_file_sha256": "f6405ccfd1deb2b17dd8030a9c3ee9990864c97e6030c264a05db5aa30280bad",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            5
+          ],
+          "sha256": "8f40947214cd4e55e0b6faa08f6cf6c25bfa5add5d519f921825bc6ba12caf53"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            5
+          ],
+          "sha256": "92c6c4fbb8f0ea35334adac0a272365be3a224dd60f6502bc87a11d22ca1241d"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            5,
+            5
+          ],
+          "sha256": "f4e24af969a7f44ba4d6efaf05a7458b35c1ebb85f98e34105aee242cd1ced2a"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 5,
+      "seed": 5003,
+      "input_sha256": "15a7ac4fac451b838d5181a03eae27e818af7a47af8fa10f2e426c3e0cbe5b9b",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d5_seed5003_input.npz",
+      "input_file_sha256": "5ea01fffd8991ed54e176262f437cd65c30606bb7dd1b467a7dd84b417527a78",
+      "keziou_input_file_sha256": "5ea01fffd8991ed54e176262f437cd65c30606bb7dd1b467a7dd84b417527a78",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            5
+          ],
+          "sha256": "2933b01a26639bd227ca79e3e69b960b509ee69861ea79268c5a08776f9f94d8"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            5
+          ],
+          "sha256": "43f91967d1c4a0a1e0ff760a4174679567e8e1598bafbea8c9d9cc546e38881f"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            5,
+            5
+          ],
+          "sha256": "ffae2aff0972cd01cb279ea5aa797334a3d251bcae76362e6d52cbfb201d340e"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 10,
+      "seed": 5001,
+      "input_sha256": "6caa7159fe1f1787dbca57e4a48a897fde81489be6d69e2cb650d080e636eeb4",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d10_seed5001_input.npz",
+      "input_file_sha256": "235cbeb4ebcbffc3df253ec2d6a5d83ef3ebb5537a82144a102b9f4d968121af",
+      "keziou_input_file_sha256": "235cbeb4ebcbffc3df253ec2d6a5d83ef3ebb5537a82144a102b9f4d968121af",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            10
+          ],
+          "sha256": "0bac4d393db4c87e54840ed36c6e9ae0769d88234ab2bfd8d841b9143cdb2e45"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            10
+          ],
+          "sha256": "36044b2eb2bf64c403f00fea7d9cfa4c32655c19ddd0bec72904ad2ef90f26e6"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            10,
+            10
+          ],
+          "sha256": "c23c3cf14f4e963a15fda75d4bcae1f0ba2008ebb3cfdba50827da8689af0d8e"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 10,
+      "seed": 5002,
+      "input_sha256": "cd85809344e5626479dd48ae1c1186475f9297d6d4068905533c5447381501cc",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d10_seed5002_input.npz",
+      "input_file_sha256": "5ac1f549c6ae79fdb9f70549c5cf4aed6c2bfffcc31a54597db7fdc0f459bbe4",
+      "keziou_input_file_sha256": "5ac1f549c6ae79fdb9f70549c5cf4aed6c2bfffcc31a54597db7fdc0f459bbe4",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            10
+          ],
+          "sha256": "d1d6c59656aa7e3595f62642aff956997a404277d3266bb1348ff56edb4b2d9b"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            10
+          ],
+          "sha256": "63d035986370c1a582f17a11379c5b4c244c829a8807b24d01dd999de848a262"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            10,
+            10
+          ],
+          "sha256": "82df5b61a91a669a7755729cc4079240d06b0200579c3d4b215686ad7421fa16"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    },
+    {
+      "D": 10,
+      "seed": 5003,
+      "input_sha256": "6505fe881074ef12827ca6a37530521a6d5929aa8e2937b163bec629be1291d3",
+      "input_file": "experience_4\\outputs\\ccca_nd_pilot_20260924\\ccca_d10_seed5003_input.npz",
+      "input_file_sha256": "d718f90462049bfed555e459ccdf9485268c32a99cbf1f8441aa5694657628c2",
+      "keziou_input_file_sha256": "d718f90462049bfed555e459ccdf9485268c32a99cbf1f8441aa5694657628c2",
+      "arrays": {
+        "X": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            10
+          ],
+          "sha256": "57b2fd8586df03ee077d748dd5ff73ac7e1630d6a685f0716e3f515e1b69d65b"
+        },
+        "S": {
+          "dtype": "<f8",
+          "shape": [
+            1000,
+            10
+          ],
+          "sha256": "05e868f4b75755b504bf51bc86be6dfce7438c06231501a13b7e30858e2f3566"
+        },
+        "A": {
+          "dtype": "<f8",
+          "shape": [
+            10,
+            10
+          ],
+          "sha256": "34cf19eb5165c4d3e28e9f396d5d99990d9a782bd0d49672a772c4b1142d62fa"
+        }
+      },
+      "X_S_A_bitwise_paired": true
+    }
+  ],
+  "checks": "dtype, shape, exact C-order bytes: new raw inputs = pilot CCCA = pilot Keziou = preserved Exp.6 archives"
+}

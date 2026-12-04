@@ -1,0 +1,7 @@
+M,D,critic_parameters,kernel_times_X_products,multiply_accumulates_per_kernel_times_X,multiply_accumulates_all_kernel_times_X,dense_separator_products,bandwidth_sort_calls
+32,2,33537,2,2048,4096,1,4
+32,4,33793,4,4096,16384,1,8
+32,8,34305,8,8192,65536,1,16
+64,2,33537,2,8192,16384,1,4
+64,4,33793,4,16384,65536,1,8
+64,8,34305,8,32768,262144,1,16

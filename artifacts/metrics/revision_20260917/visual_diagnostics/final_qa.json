@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "pages": 43,
+  "new_figures": 6,
+  "preexisting_tables_preserved": 23,
+  "changed_pages": {
+    "Inspection of the two weaker": [
+      22
+    ],
+    "Visual diagnostics of the retained": [
+      26
+    ],
+    "Reference FGM training histories": [
+      27
+    ],
+    "Target versus recovered FGM": [
+      27
+    ],
+    "Sample size versus runtime": [
+      28
+    ],
+    "Sensitivity on the same five": [
+      28
+    ],
+    "All five original": [
+      29
+    ],
+    "Residual mixing in the": [
+      30
+    ],
+    "Retained-separator audit for": [
+      40
+    ],
+    "Final-separator conditioning": [
+      40
+    ]
+  },
+  "tex_sha256": "7e33a6c36331f636081db0c3b770d7dc6bb1a9abc8930454d6a5d92ebf355290",
+  "pdf_sha256": "67ac051fa48cad535b2af77c96e412e41246ea587b3355992a4db8fc86989caa",
+  "final_log_unresolved_references": false
+}

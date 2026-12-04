@@ -1,0 +1,21 @@
+\begin{table}[H]
+\centering\small
+\caption{\revtwo{Validation of the local three-dimensional Gumbel density and score.}}
+\label{tab:exp6_gumbel_validation}
+\revtwo{\begin{tabular}{p{0.25\linewidth}p{0.24\linewidth}p{0.29\linewidth}l}
+\toprule
+Check & Maximum error & Tolerance & Result \\
+\midrule
+Density & \(E=2.21\times10^{-5}\) & \(a=10^{-10},\ b=10^{-9}\) & Pass \\
+Score & \(E=4.42\times10^{-5}\) & \(a=10^{-8},\ b=2\times10^{-8}\) & Pass \\
+Cube integral & \(|\widehat I-1|=1.97\times10^{-5}\) & \(\max(0.002,6\,\mathrm{SE})\); \(\mathrm{SE}\leq0.002\) & Pass \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\revtwo{\footnotesize For density and score, \(E=\max |\widehat f-f|/(a+b|f|)\),
+so acceptance requires \(E\leq1\); maxima span all tested parameters
+and grid coordinates. The integral estimate is
+\(\widehat I=0.999980305852\pm1.59\times10^{-5}\), where the uncertainty
+is the standard error across scrambles. This numerical check is not
+a proof over the full cube.}
+\end{table}

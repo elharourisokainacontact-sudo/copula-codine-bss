@@ -1,0 +1,105 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revisiontext{Dependent FGM benchmark. Values are reported as mean \(\pm\) standard
+deviation over five random seeds. Best mean values are shown in bold; highlighting is based on unrounded means.}  \revtwo{All times are elapsed total method-call times, including internal preprocessing.}}
+\label{tab:exp2_dependent}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Method} &
+\textbf{SNR (dB)} &
+\(\boldsymbol{|r|}\) &
+\textbf{MSE} &
+\textbf{Amari index} &
+\textbf{Time (s)} \\
+\midrule
+Copula-CODINE BSS &
+\revisiontext{\(\mathbf{38.37\pm12.18}\)} &
+\revisiontext{\(0.999564\pm0.000484\)} &
+\(8.72\times 10^{-4}\pm9.66\times 10^{-4}\) &
+\revisiontext{\(0.024451\pm0.018276\)} &
+\revisiontext{\(27.16\pm1.83\)} \\
+
+Keziou 2014 &
+\revisiontext{\(33.78\pm2.69\)} &
+\revtwo{\(0.999750\pm0.000132\)} &
+\revtwo{\(4.99\times 10^{-4}\pm2.63\times 10^{-4}\)} &
+\revtwo{\(0.022325\pm0.006419\)} &
+\revtwo{\(5.63\pm0.09\)} \\
+
+\revisiontext{ANICA-linear} &
+\revisiontext{\(26.11\pm2.65\)} &
+\revisiontext{\(0.989574\pm0.001894\)} &
+\(2.06\times 10^{-2}\pm3.71\times 10^{-3}\) &
+\revisiontext{\(0.110173\pm0.008588\)} &
+\revtwo{\(163.99\pm23.15\)} \\
+
+DV-ICA &
+\revtwo{\(23.72\pm1.09\)} &
+\revtwo{\(0.989443\pm0.001343\)} &
+\revtwo{\(2.09\times 10^{-2}\pm2.63\times 10^{-3}\)} &
+\revtwo{\(0.114429\pm0.004675\)} &
+\revtwo{\(10.17\pm2.44\)} \\
+
+GB-ICA &
+\revisiontext{\(26.29\pm8.30\)} &
+\revisiontext{\(0.982217\pm0.004540\)} &
+\revisiontext{\(3.49\times 10^{-2}\pm8.75\times 10^{-3}\)} &
+\revisiontext{\(0.145154\pm0.008309\)} &
+\revtwo{\(117.82\pm1.80\)} \\
+
+RADICAL &
+\revisiontext{\(21.23\pm3.01\)} &
+\revisiontext{\(0.984643\pm0.001620\)} &
+\(3.03\times 10^{-2}\pm3.12\times 10^{-3}\) &
+\revisiontext{\(0.141870\pm0.005701\)} &
+\revtwo{\(0.1054\pm0.0033\)} \\
+
+\revisiontext{DDICA-linear} &
+\revisiontext{\(19.69\pm0.56\)} &
+\revisiontext{\(0.985649\pm0.001023\)} &
+\(2.83\times 10^{-2}\pm1.99\times 10^{-3}\) &
+\revisiontext{\(0.141864\pm0.005708\)} &
+\revtwo{\(47.22\pm1.71\)} \\
+
+FastICA &
+\revisiontext{\(18.12\pm0.62\)} &
+\revisiontext{\(0.987998\pm0.000773\)} &
+\(2.38\times 10^{-2}\pm1.52\times 10^{-3}\) &
+\revisiontext{\(0.141851\pm0.005703\)} &
+\revtwo{\(0.0099\pm0.0095\)} \\
+
+JADE &
+\revisiontext{\(18.11\pm1.29\)} &
+\revisiontext{\(0.988203\pm0.001916\)} &
+\(2.34\times 10^{-2}\pm3.72\times 10^{-3}\) &
+\revisiontext{\(0.141850\pm0.005703\)} &
+\revtwo{\(\mathbf{0.0098\pm0.0109}\)} \\
+
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(38.01\pm10.11\)} &
+\revtwo{\(\mathbf{0.999778\pm0.000158}\)} &
+\revtwo{\(\mathbf{4.45\times 10^{-4}\pm3.15\times 10^{-4}}\)} &
+\revtwo{\(\mathbf{0.019883\pm0.008925}\)} &
+\revtwo{\(51.04\pm0.79\)} \\
+
+
+\revtwo{ECOPICA} &
+\revtwo{\(17.92\pm0.82\)} &
+\revtwo{\(0.988409\pm0.000658\)} &
+\revtwo{\(2.30\times 10^{-2}\pm1.28\times 10^{-3}\)} &
+\revtwo{\(0.141848\pm0.005699\)} &
+\revtwo{\(0.4470\pm0.0043\)} \\
+
+\revtwo{CorInfoMax} &
+\revtwo{\(24.73\pm5.37\)} &
+\revtwo{\(0.886009\pm0.121563\)} &
+\revtwo{\(1.78\times 10^{-1}\pm1.58\times 10^{-1}\)} &
+\revtwo{\(0.192302\pm0.073028\)} &
+\revtwo{\(0.8605\pm0.0385\)} \\
+\bottomrule
+\end{tabular}}
+\end{table}

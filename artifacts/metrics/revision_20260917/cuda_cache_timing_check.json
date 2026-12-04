@@ -1,0 +1,11 @@
+{
+  "case_id": "f9a073692cbb04b8b0f9",
+  "previous_seconds": 387.8302461002022,
+  "cache_cleared_seconds": 91.09222130011767,
+  "metric_differences": {
+    "MSE": 0.0,
+    "SNR(dB)": 0.0,
+    "|r|": 0.0,
+    "Amari": 0.0
+  }
+}

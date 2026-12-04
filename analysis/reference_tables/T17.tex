@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+
+\centering\scriptsize
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.15}
+\caption{\revisiontext{Separate bandwidth and batch-size sweeps on the FGM benchmark (mean $\pm$ sample SD, five seeds). The two blocks use distinct bandwidth protocols.}}
+\label{tab:smoothing_sensitivity}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{rrrrrrr}
+\toprule
+$\alpha$ & $M$ & SNR (dB) & $10^4$ MSE & $10^2$ Amari & $10^4\mathcal D_C$ & Time (s) \\
+\midrule
+\multicolumn{7}{l}{\textit{Bandwidth sweep: adaptive rule at fixed $M=1024$}} \\
+0.5 & 1024 & \(41.24\pm9.90\) & \(2.97\pm3.00\) & \(1.46\pm0.94\) & \(0.058\pm0.018\) & \(26.88\pm1.97\) \\
+1 & 1024 & \(38.37\pm12.18\) & \(8.72\pm9.66\) & \(2.45\pm1.83\) & \(0.075\pm0.028\) & \(26.70\pm1.77\) \\
+2 & 1024 & \(28.44\pm6.92\) & \(38.20\pm35.53\) & \(5.51\pm3.02\) & \(0.171\pm0.057\) & \(25.64\pm1.55\) \\
+\midrule
+\multicolumn{7}{l}{\textit{Batch-size sweep: fixed $h_1^{\mathrm{ref}},h_2^{\mathrm{ref}}$ within each seed}} \\
+--- & 256 & \(37.92\pm11.08\) & \(9.18\pm13.67\) & \(2.47\pm2.08\) & \(0.089\pm0.047\) & \(19.31\pm0.80\) \\
+--- & 512 & \(37.73\pm5.05\) & \(2.93\pm2.01\) & \(1.60\pm0.69\) & \(0.075\pm0.036\) & \(19.23\pm1.13\) \\
+--- & 1024 & \(42.70\pm10.89\) & \(2.81\pm2.68\) & \(1.35\pm1.04\) & \(0.069\pm0.027\) & \(19.60\pm0.89\) \\
+--- & 2048 & \(37.09\pm5.33\) & \(4.48\pm3.34\) & \(1.85\pm0.77\) & \(0.083\pm0.057\) & \(22.28\pm1.34\) \\
+\bottomrule
+\end{tabular}}
+\end{table}

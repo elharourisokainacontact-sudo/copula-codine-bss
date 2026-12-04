@@ -1,0 +1,84 @@
+{
+  "description": "Frozen manuscript excerpts and anchor line numbers recorded with the original A7 campaign. They document the historical protocol; line numbers and table labels refer to that manuscript version, not the final article. No manuscript source file is required to read these records.",
+  "article_anchors": {
+    "sec:numerical_experiments": 785,
+    "par:common_optimizer_protocol": 1062,
+    "tab:r2_consolidated_protocol": 3285,
+    "app:checkpoint_mmd_common": 3538,
+    "app:sampling_fgm": 3581
+  },
+  "source_provenance": [
+    {
+      "first_line": 3294,
+      "last_line": 3294,
+      "purpose": "800 separator / 2400 critic; LR step 600; free separator; target pool 4096 at N=1000; plateau E100",
+      "text": "\\revtwo{3} & \\revtwo{1000, 2000, 5000, 7000} & \\revtwo{2} & \\revtwo{FGM\\newline\\(\\theta=0.9\\)} & \\revtwo{Free} & \\revtwo{800/2400} & \\revtwo{600} & \\revtwo{\\(P(\\mathcal E_{100})\\)} & \\revtwo{4096, 4096, 5000, 7000} & \\revtwo{\\(S\\)} \\\\"
+    },
+    {
+      "first_line": 3311,
+      "last_line": 3315,
+      "purpose": "E100={100,...,800}; pool sizes follow the order of N",
+      "text": "\\revtwo{\\(\\mathcal E_{100}=\\{100,200,\\ldots,800\\}\\),\n\\(\\mathcal E_{200}=\\{200,300,\\ldots,1000\\}\\);\n\\(a=\\{0,0.4\\}\\), \\(b=\\{0.8,0.95,1\\}\\).\nPool sizes in Exp.~3 follow the order of \\(N\\).\n\\(\\dagger\\) Separate pool for each family/profile/seed combination.}"
+    },
+    {
+      "first_line": 1045,
+      "last_line": 1059,
+      "purpose": "No labels in updates/selection; three ReLU hidden layers width128; 3 critic steps; LR=1e-3 and gamma0.1",
+      "text": "Whenever a paired comparison is feasible, all methods are evaluated\non the same generated sources and mixing matrices under the same random seeds.\n\\revisiontext{For Copula-CODINE, reference sources do not enter the parameter updates or target-MMD checkpoint selection. Recovery scores using the reference sources are logged at checkpoints for monitoring and recomputed for the selected result. These intermediate diagnostics are included in the reported training runtime.}\n\nThe CODINE critic is a fully connected network with three hidden ReLU layers of\nwidth 128. \\revisiontext{Main runs use 800 outer iterations, rather than full data sweeps, unless specified otherwise,} a nominal\nmini-batch size of 1024, and three\ncritic updates per separator update. \\revisiontext{The critic and separator\nlearning rates both start at \\(10^{-3}\\) and are reduced tenfold}\nafter \\revisiontext{outer iteration 300}. For the dependent two-dimensional runs in Exp.~2--Exp.~3 and\nthe strong-dependence settings \\(\\theta/\\theta_{\\max}\\geq 0.8\\) in Exp.~4,\nthis decay is delayed to \\revisiontext{outer iteration 600}. The delayed schedule is a stability measure:\nit avoids prematurely freezing the separator before the prescribed dependence\nstructure has been adequately matched. Experiment-specific deviations from this\nbase protocol are stated in the corresponding experimental subsections."
+    },
+    {
+      "first_line": 1061,
+      "last_line": 1074,
+      "purpose": "Identity; Adam betas(.9,.99); gradient EMA .9; clipping norm5; evaluation EMA .96; row normalization",
+      "text": "\\paragraph{\\texorpdfstring{\\revisiontext{Optimizer and separator settings}}{Optimizer and separator settings}}\n\\label{par:common_optimizer_protocol}\n\\revisiontext{In Exp.~1--6, Copula-CODINE is initialized at the identity\nin whitened coordinates and uses Adam with\n\\((\\beta_1,\\beta_2)=(0.9,0.99)\\) for both optimizers. The separator\ngradient is exponentially averaged with decay 0.9 before clipping;\nthe critic gradient is clipped to an \\(\\ell_2\\) norm of 5.\nExp.~1 and the zero-dependence setting of Exp.~4 use a two-dimensional\nrotation: the scalar angle gradient is clipped to an absolute value\nof 1, and an exponential average of the angle with decay 0.96 is\nused for checkpoint evaluation. All other settings in Exp.~1--6\nuse a free separator matrix, whose smoothed gradient is clipped\nto an \\(\\ell_2\\) norm of 5. The updated matrix and its evaluation\naverage, with decay 0.96, are row-normalized at every iteration."
+    },
+    {
+      "first_line": 857,
+      "last_line": 867,
+      "purpose": "Symmetric whitening, covariance divisor N and ridge1e-12",
+      "text": "\\revtwo{Copula-CODINE applies symmetric whitening to the centered,\nstandardized observations. Writing\n\\(X_c^\\top X_c/N=E\\Lambda E^\\top\\), the whitening matrix is\n\\(W=E\\operatorname{diag}((\\lambda_i+10^{-12})^{-1/2})E^\\top\\),\ngiving \\(X_{\\mathrm w}=X_cW^\\top\\). The external whitening routines\nfor ANICA-linear, DDICA-linear, GB-ICA and DV-ICA in Exp.~1--2, and for\nKeziou in Exp.~5, use the same symmetric construction, with covariance\ndivisor \\(N-1\\) and numerical ridge \\(10^{-14}\\). In Exp.~1--4,\nKeziou receives standardized observations and applies its own centering\nand scaling. The classical ICA methods use their internal whitening\nroutines. Table~\\ref{tab:r2_consolidated_protocol} summarizes the"
+    },
+    {
+      "first_line": 1080,
+      "last_line": 1099,
+      "purpose": "Gaussian CDF smoothing and adaptive bandwidth; numerical safeguards",
+      "text": "\n\\paragraph{\\texorpdfstring{\\revisiontext{Kernel and bandwidth implementation}}{Kernel and bandwidth implementation}}\n\\label{par:kernel_bandwidth_protocol}\n\\revisiontext{The cumulative kernel is the standard Gaussian CDF,\n\\(K(z)=\\Phi(z)=[1+\\operatorname{erf}(z/\\sqrt{2})]/2\\), with\n\\(\\kappa(z)=\\exp(-z^2/2)/\\sqrt{2\\pi}\\). For each recovered marginal,\nthe implemented bandwidth is\n\\[\nh_i=\\max\\!\\left\\{0.05,\\;\n0.9\\min\\!\\left(\\widehat\\sigma_i,\n\\frac{\\operatorname{IQR}_i}{1.34}+10^{-12}\\right)M^{-1/5}\\right\\}.\n\\]\nThe standard deviation uses denominator \\(M\\), and the interquartile range\nis computed from the current mini-batch. Bandwidths are recomputed for each\ncritic and separator update from the current recovered samples, then held\nconstant when differentiating that update. Exp.~8 explicitly varies this\nrule or freezes its numerical values.}\n\\revtwo{The marginal smoothing sums include self terms. The\npseudo-observation clipping, marginal-density floor and reference-exponent\ncap follow the numerical safeguards in"
+    },
+    {
+      "first_line": 3537,
+      "last_line": 3565,
+      "purpose": "Checkpoints every100; ranks; m=min(1024,N); seed7919+s; biased MMD; latest within 1.25 minimum; no source selection",
+      "text": "\\subsection{\\revtwo{Common MMD definition and retention rule}}\n\\label{app:checkpoint_mmd_common}\n\\label{app:exp6_checkpoint_selection}\n\n\\revtwo{Main-run checkpoints in Exp.~1--8 use this procedure;\nExp.~7 reuses retained outputs. Evaluation occurs every 100 outer steps,\nand training completes the budget in Table~\\ref{tab:r2_consolidated_protocol},\nwhich specifies final-iterate or plateau retention.}\n\n\\revtwo{Each full output column receives stable ordinal ranks\n\\(r=1,\\ldots,N\\), transformed to \\((r-1/2)/N\\). Outputs and the training\ntarget pool are each limited to \\(m=\\min(1024,N)\\) rows: use all rows\nif available size is at most \\(m\\), otherwise sample without replacement.\nAt each checkpoint, reset one generator to \\(7919+s\\), processing\noutputs before the target.}\n\n\\revtwo{The score \\(s_t\\) is biased MMD\\(^{2}\\), including diagonals,\nwith \\(k(u,v)=\\exp[-\\|u-v\\|^2/(2\\ell^2)]\\). Set \\(\\ell^2\\) to the\nmedian pooled squared distance exceeding \\(10^{-12}\\), or 1 if none;\nclip negative score roundoff to zero. This scale differs from the\ntraining bandwidth. For the eligible set \\(\\mathcal E\\) in\nTable~\\ref{tab:r2_consolidated_protocol}, retain}\n\\[\n\\revtwo{t_\\star=\\max\\{t\\in\\mathcal E:\ns_t\\leq1.25\\min_{j\\in\\mathcal E}s_j\\}.}\n\\]\n\\revtwo{This heuristic selects on training observations, without\nheld-out validation or reference-source scores; the latter serve only\nfor monitoring, as illustrated in Figure~\\ref{fig:d8_optimization}.}"
+    },
+    {
+      "first_line": 3956,
+      "last_line": 3963,
+      "purpose": "Independent target RNG100000+s; max(4096,N) pool",
+      "text": "\\paragraph{Target-reference sampling}\nFor each experimental seed \\(s\\), a separate random-number generator\ninitialized with seed \\(100000+s\\) generates the reference sample\nindependently of the source sample, using the same copula family and\ndependence parameter. The reference pool is generated once before\ntraining and contains \\(\\max(4096,N)\\) observations unless otherwise\nspecified. Training mini-batches are drawn according to the protocol\ndescribed in the corresponding experimental section."
+    },
+    {
+      "first_line": 1754,
+      "last_line": 1763,
+      "purpose": "Published Exp.3 is D=2, FGM theta=.9, G1/G2; freshly generated data",
+      "text": "\\subsection{Exp.~3: Sample-size scalability}\n\\label{subsec:exp3_sample_size}\n\nExp.~3 evaluates the effect of the sample size in a fixed dependent-source\nsetting. The source dimension is kept fixed at \\(D=2\\), and the same dependent\ntwo-source construction as in Exp.~2 is used. The marginal generators are\n\\(G_1\\) and \\(G_2\\), coupled by a bivariate \\revtwo{FGM}\ncopula with dependence parameter \\(\\theta=0.90\\). The sample size varies over\n\\(N\\in\\{1000,2000,5000,7000\\}\\). For each sample-size--seed pair, a separate dataset is generated, including new\nmarginal samples, copula ranks, and a mixing matrix. \\revtwo{Copula-CODINE BSS, CCCA and Keziou 2014 are evaluated on the same realization; the precision checks in \\ref{app:resource_memory_measurement} use the corresponding data and seeds.}"
+    },
+    {
+      "first_line": 1773,
+      "last_line": 1796,
+      "purpose": "Table9: published N=1000 SNR35.50 +/-10.01 over five seeds; nonpaired reference",
+      "text": "\\setlength{\\tabcolsep}{5pt}\n\\renewcommand{\\arraystretch}{1.15}\n\\caption{Sample-size scalability in the dependent two-source FGM benchmark.\nValues are reported as mean \\(\\pm\\) standard deviation over five random seeds.\nWithin each sample size, the best mean value for each metric is shown in bold. \\revisiontext{Comparator times use the synchronized, isolated-process protocol in \\ref{app:resource_timing_protocol}.}  }\n\\label{tab:exp3_scalability}\n\\resizebox{\\linewidth}{!}{%\n\\begin{tabular}{clccccc}\n\\toprule\n\\textbf{\\(N\\)} &\n\\textbf{Method} &\n\\textbf{SNR (dB)} &\n\\(\\boldsymbol{|r|}\\) &\n\\textbf{MSE} &\n\\textbf{Amari index} &\n\\textbf{Time (s)} \\\\\n\\midrule\n1000 &\nCopula-CODINE BSS &\n\\revisiontext{\\(\\mathbf{35.50\\pm10.01}\\)} &\n\\revtwo{\\(0.999181\\pm0.000394\\)} &\n\\revtwo{\\(1.64\\times 10^{-3}\\pm7.87\\times 10^{-4}\\)} &\n\\(\\mathbf{0.0346\\pm0.0114}\\) &\n\\revisiontext{\\(29.13\\pm2.56\\)} \\\\"
+    },
+    {
+      "first_line": 3300,
+      "last_line": 3300,
+      "purpose": "Preserved Exp.6 series:1000/3000,LR700,pool20000,E200",
+      "text": "\\revtwo{6} & \\revtwo{20000} & \\revtwo{2, 3, 5, 8, 10} & \\revtwo{Gumbel\\newline\\(\\tau=0.3\\)} & \\revtwo{Free} & \\revtwo{1000/3000} & \\revtwo{700} & \\revtwo{\\(P(\\mathcal E_{200})\\)} & \\revtwo{20000} & \\revtwo{\\(S\\)} \\\\"
+    },
+    {
+      "first_line": 3580,
+      "last_line": 3630,
+      "purpose": "Pairwise FGM sampler reused; no new sampler",
+      "text": "\\subsection{Pairwise FGM copula: rejection sampling}\n\\label{app:sampling_fgm}\n\nThe pairwise FGM copula used in the experiments has density\n\\[\nc_\\theta(\\mathbf u)\n=\n1+\\theta\\sum_{i<j}(1-2u_i)(1-2u_j),\n\\qquad\n\\mathbf u\\in[0,1]^D.\n\\]\n\nLet\n\\[\nK=\\frac{D(D-1)}{2}.\n\\]\nThe implementation restricts the dependence parameter to\n\\[\n|\\theta|<\\frac{1}{K},\n\\]\nwhich guarantees\n\\[\nc_\\theta(\\mathbf u)\\ge 1-K|\\theta|>0.\n\\]\nMoreover,\n\\[\nc_\\theta(\\mathbf u)\\le 1+K|\\theta|=:M_\\theta,\n\\]\nso \\(M_\\theta\\) provides a valid rejection envelope.\n\nAlgorithm~\\ref{alg:fgm_sampling} summarizes the sampling procedure.\n\n\\begin{algorithm}[!htbp]\n\n\\caption{\\revisiontext{Rejection sampling for the pairwise FGM copula}}\n\\label{alg:fgm_sampling}\n\\begin{algorithmic}[1]\n\\Require Sample count \\(N\\), dimension \\(D\\ge2\\),\n\\(|\\theta|<2/[D(D-1)]\\)\n\\Ensure \\(N\\) copula samples\n\\(\\mathbf U\\in[0,1]^{N\\times D}\\)\n\n\\State \\(M_\\theta \\gets 1+D(D-1)|\\theta|/2\\)\n\\State \\(r\\gets0\\)\n\n\\While{\\(r<N\\)}\n    \\State Draw \\(V_1,\\ldots,V_D\\overset{\\mathrm{iid}}{\\sim}\\mathcal U(0,1)\\)\n    \\State Draw \\(H\\sim\\mathcal U(0,M_\\theta)\\), independently of \\(\\mathbf V\\)\n    \\If{\n    \\(H\\le\n    1+\\theta\\sum_{i<j}(1-2V_i)(1-2V_j)\\)"
+    }
+  ]
+}

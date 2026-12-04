@@ -1,0 +1,408 @@
+{
+  "article_experiment": 5,
+  "folder": "experience_6",
+  "cases": [
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "laplace_tanh",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "laplace_tanh",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "laplace_tanh",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "laplace_tanh",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "laplace_tanh",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "student_bpsk",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "student_bpsk",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "student_bpsk",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "student_bpsk",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "student_bpsk",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "uniform_saw",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "uniform_saw",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "uniform_saw",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "uniform_saw",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "uniform_saw",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "logistic_bimodal",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "logistic_bimodal",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "logistic_bimodal",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "logistic_bimodal",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gaussian",
+      "source_profile": "logistic_bimodal",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "laplace_tanh",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "laplace_tanh",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "laplace_tanh",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "laplace_tanh",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "laplace_tanh",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "student_bpsk",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "student_bpsk",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "student_bpsk",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "student_bpsk",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "student_bpsk",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "uniform_saw",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "uniform_saw",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "uniform_saw",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "uniform_saw",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "uniform_saw",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "logistic_bimodal",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "logistic_bimodal",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "logistic_bimodal",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "logistic_bimodal",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "amh",
+      "source_profile": "logistic_bimodal",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "laplace_tanh",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "laplace_tanh",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "laplace_tanh",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "laplace_tanh",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "laplace_tanh",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "student_bpsk",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "student_bpsk",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "student_bpsk",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "student_bpsk",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "student_bpsk",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "uniform_saw",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "uniform_saw",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "uniform_saw",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "uniform_saw",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "uniform_saw",
+      "seed": 4,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "logistic_bimodal",
+      "seed": 0,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "logistic_bimodal",
+      "seed": 1,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "logistic_bimodal",
+      "seed": 2,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "logistic_bimodal",
+      "seed": 3,
+      "N_samples": 4000
+    },
+    {
+      "source_copula_family": "gumbel",
+      "source_profile": "logistic_bimodal",
+      "seed": 4,
+      "N_samples": 4000
+    }
+  ],
+  "config": {
+    "max_updates": 500,
+    "step": 0.01,
+    "tolerance": 1e-06,
+    "orientation": "paper_survival",
+    "bandwidth_gradient": "adaptive",
+    "block_size": 2048,
+    "device": "cuda"
+  },
+  "metric_version": "centered-reference-ls-v1",
+  "development": false,
+  "source_sha256": {
+    "comparators/methodes/ccca_article_bivariate.py": "ad28e47493993778f3f1e917668904cdec61f3c9cc91d795fc432af3fbbc2cab",
+    "comparators/methodes/ccca_blocked.py": "4e657ef0cbaecd2c30a93f7886f92e08d4493dacd05fe7bd5bd1a8c79cada8e0",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "comparators/methodes/ccca_fgm_method.py": "8d223d9f3b1f9c5f99f3dc17f6b37f3796dead969e44e432375faf769a475b16",
+    "comparators/methodes/_utils.py": "914a31da75b48345d73e8653b31ca5b25e87563b7f8d5e0655dc65235fc1b98c",
+    "comparators/ccca_benchmark_adapter.py": "e2102118f34eeb7c6a275966084d60b9059792e4d796d6d7ddef574abed8fd9d",
+    "src/bss_metrics.py": "cacacc31fdbd9fba85a3b0c6b84bf9abc31054372f8b891da79fc6edf9244c21",
+    "src/copula_target_samplers.py": "4d233ef33c53ed0a4cac5ceeb0cde36836ba864c34ea509c65a6da0aed6aa9d5",
+    "comparators/methodes/_copula_utils.py": "82ce31f62a20c1da5cc6444a76991b48ad72b1421370db6185006060b49aa66a",
+    "experiments/exp3/run_exp3_scalability.py": "ab9e28fd0094a51a177459ca116173e80a185e0419dd76d47c416fff9ca7864a",
+    "experiments/exp3/benchmark_utils.py": "5dc178e60d772211c8812e302b0c83bc8a159d432f678b264fc61000bcebb0d4",
+    "experiments/exp4/run_exp5_theta_sensitivity.py": "1bf3038dd43d0c7c9e7c6e409b3ccee16480036831fb2a4d2f7f96f8d4e377b0",
+    "experiments/exp4/benchmark_utils.py": "5dc178e60d772211c8812e302b0c83bc8a159d432f678b264fc61000bcebb0d4",
+    "experiments/exp5/run_exp6_multi_copula.py": "16b423d6b39fabca899b938b6d73828e45f8ab131667e05e47d0ceb7b12cbe72",
+    "experiments/exp5/benchmark_utils.py": "4a75c670d3c1d0ba6910ebc64e1849b39f52617dfc412466d0fc80b440239f1a"
+  },
+  "baseline_sha256": "8f90335992e23abdc4810d0f0693ab1897da3c186dbacbae8cb8ff5aadc8b69e",
+  "baseline_path": "artifacts/metrics/revision_20260917/experience_6/outputs/exp6_multi_copula_runs.csv",
+  "calibration_sha256": {
+    "fgm": "44c485642b36d54ae933c5d91d761a0d57023e710b972a9e1f1aa1b9aa36798c",
+    "gaussian": "d25d4e62eaf378fba62ed33f6483b216f30e57a79bb398a133594ed1957a0020",
+    "gumbel": "d25d4e62eaf378fba62ed33f6483b216f30e57a79bb398a133594ed1957a0020",
+    "amh": "ed673540a661197edd1785217bbcbed8e0681200b42b29d109306fbb6d084a03"
+  },
+  "timing": "synchronized solver call including calibration loading and tensor allocation; independent untimed warmup",
+  "device_name": "NVIDIA GeForce RTX 2060",
+  "torch_version": "2.5.1+cu118",
+  "parameter_known_to_solver": false,
+  "selection": "last iterate; no reference-based selection",
+  "original_ccca_fidelity_certified": false
+}

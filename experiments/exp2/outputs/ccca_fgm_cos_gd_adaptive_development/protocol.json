@@ -1,0 +1,42 @@
+{
+  "config": {
+    "target_mode": "estimated",
+    "step": 0.01,
+    "max_updates": 500,
+    "tolerance": 1e-06,
+    "orientation": "paper_survival",
+    "bandwidth_gradient": "adaptive",
+    "device": "cuda"
+  },
+  "seeds": [
+    2001,
+    2002,
+    2003
+  ],
+  "N_samples": 1000,
+  "D": 2,
+  "cond_max": 15.0,
+  "source_theta": 0.9,
+  "method": "CCCA direct-KDE extension, positive FGM, quadratic CoS calibration, fixed-step GD",
+  "metric_version": "centered-reference-ls-v1",
+  "development": true,
+  "baseline_path": "artifacts/metrics/revision_20260917/experience_2/outputs/exp2_dependent_runs.csv",
+  "baseline_sha256": "3db84171984260269dfbf655931c55e7865169c3d5eccfe984231391fd7ad70c",
+  "source_sha256": {
+    "comparators/methodes/ccca_fgm_method.py": "8d223d9f3b1f9c5f99f3dc17f6b37f3796dead969e44e432375faf769a475b16",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "comparators/methodes/ccca_fgm_article.py": "dd8a0cf11ab8c76f5a9b85596670260f40992e69eb556c218f1bda007d7f4f35",
+    "comparators/methodes/_utils.py": "914a31da75b48345d73e8653b31ca5b25e87563b7f8d5e0655dc65235fc1b98c",
+    "src/bss_metrics.py": "cacacc31fdbd9fba85a3b0c6b84bf9abc31054372f8b891da79fc6edf9244c21",
+    "experiments/exp2/benchmark_utils.py": "dd43d6bd696baec5a3d5ff9c1a92524169e9724452580a92aa36d87ae7eaba71"
+  },
+  "notebook_sha256": "83d8d61ae9c5793ec8db3ec2b1c43999f048167123b7b3bf8525816333772c65",
+  "calibration_path": "experiments/exp2/outputs/ccca_fgm_cos_calibration/calibration.json",
+  "calibration_sha256": "44c485642b36d54ae933c5d91d761a0d57023e710b972a9e1f1aa1b9aa36798c",
+  "prior_information": "CCCA: positive FGM family, unknown theta; comparators: true theta supplied",
+  "original_ccca_fidelity_certified": false,
+  "tolerance_source": "Declared epsilon=1e-6; article specifies symbolic epsilon",
+  "step_and_cap_source": "Public bss2d.m: mu1=0.01, maxIter=500; exact cap here 500",
+  "device_name": "NVIDIA GeForce RTX 2060",
+  "torch_version": "2.5.1+cu118"
+}

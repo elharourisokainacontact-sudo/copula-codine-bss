@@ -1,0 +1,17 @@
+{
+  "family": "fgm",
+  "target_mode": "known_parameter",
+  "step": 0.01,
+  "max_updates": 500,
+  "tolerance": 1e-06,
+  "orientation": "cdf",
+  "bandwidth_gradient": "adaptive",
+  "block_size": 2048,
+  "stop_reason": "update_cap",
+  "attempted_updates": 500,
+  "last_parameter": 0.9,
+  "torch_dtype": "float64",
+  "device": "cuda",
+  "original_ccca_fidelity_certified": false,
+  "selection": "last iterate"
+}

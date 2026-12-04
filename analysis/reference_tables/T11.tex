@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\caption{\revtwo{Mean SNR (dB) at fixed training-time budgets over five
+seeds. Every cell includes all five runs; completed runs retain their last
+iterate. The final published Copula-CODINE BSS checkpoint is a separate output.
+Both CCCA variants use the known target parameter.}}
+\label{tab:r2_budgets}
+\begin{tabular}{rlrrrr}
+\toprule
+\revtwo{\(N\)} & \revtwo{Method} & \revtwo{2 s} & \revtwo{10 s} & \revtwo{30 s} & \revtwo{120 s} \\
+\midrule
+\revtwo{2000} & \revtwo{Copula-CODINE BSS} & \revtwo{21.81} & \revtwo{33.96} & \revtwo{41.06} & \revtwo{41.06} \\
+\revtwo{2000} & \revtwo{CCCA float64} & \revtwo{26.97} & \revtwo{36.00} & \revtwo{36.98} & \revtwo{36.98} \\
+\revtwo{2000} & \revtwo{CCCA float32} & \revtwo{34.47} & \revtwo{36.98} & \revtwo{36.98} & \revtwo{36.98} \\
+\revtwo{2000} & \revtwo{Keziou float64} & \revtwo{32.90} & \revtwo{32.76} & \revtwo{32.76} & \revtwo{32.76} \\
+\revtwo{2000} & \revtwo{Keziou float32} & \revtwo{32.76} & \revtwo{32.76} & \revtwo{32.76} & \revtwo{32.76} \\
+\midrule
+\revtwo{4000} & \revtwo{Copula-CODINE BSS} & \revtwo{20.22} & \revtwo{34.09} & \revtwo{32.47} & \revtwo{32.47} \\
+\revtwo{4000} & \revtwo{CCCA float64} & \revtwo{18.33} & \revtwo{33.76} & \revtwo{38.24} & \revtwo{38.01} \\
+\revtwo{4000} & \revtwo{CCCA float32} & \revtwo{24.08} & \revtwo{37.80} & \revtwo{38.01} & \revtwo{38.01} \\
+\revtwo{4000} & \revtwo{Keziou float64} & \revtwo{36.62} & \revtwo{36.96} & \revtwo{33.80} & \revtwo{33.80} \\
+\revtwo{4000} & \revtwo{Keziou float32} & \revtwo{33.75} & \revtwo{33.85} & \revtwo{33.80} & \revtwo{33.80} \\
+\midrule
+\revtwo{7000} & \revtwo{Copula-CODINE BSS} & \revtwo{22.01} & \revtwo{42.17} & \revtwo{38.28} & \revtwo{38.28} \\
+\revtwo{7000} & \revtwo{CCCA float64} & \revtwo{17.02} & \revtwo{18.44} & \revtwo{26.64} & \revtwo{46.19} \\
+\revtwo{7000} & \revtwo{CCCA float32} & \revtwo{17.26} & \revtwo{26.10} & \revtwo{45.08} & \revtwo{43.37} \\
+\revtwo{7000} & \revtwo{Keziou float64} & \revtwo{17.43} & \revtwo{19.07} & \revtwo{33.14} & \revtwo{38.16} \\
+\revtwo{7000} & \revtwo{Keziou float32} & \revtwo{32.66} & \revtwo{39.50} & \revtwo{38.80} & \revtwo{38.79} \\
+\bottomrule
+\end{tabular}
+\end{table}

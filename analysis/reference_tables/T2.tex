@@ -1,0 +1,24 @@
+\begin{table}[p]
+\centering
+\fontsize{9}{9}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.00}
+\caption{\revtwo{Methodological comparison of copula-based formulations.
+This table contains no experimental performance results.}}
+\label{tab:r2_methodology}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.10\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.14\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}>{\raggedright\arraybackslash}p{0.13\linewidth}@{}}
+\toprule
+\revtwo{Method} & \revtwo{Objective} & \revtwo{Dependence target} & \revtwo{Copula estimation} & \revtwo{Separator and update} & \revtwo{Pairwise work per update} & \revtwo{Evaluated here} \\
+\midrule
+\revtwo{Keziou et al.\ (2014)~\cite{keziou2014new}} & \revtwo{Plug-in copula KL (KLm notation in the paper).} & \revtwo{Independence, known target, or estimated parameter within candidate families.} & \revtwo{KDE of the copula; smoothed marginal CDFs.} & \revtwo{Free linear \(B\); gradient descent; joint parameter updates when unknown.} & \revtwo{All-sample kernel sums for marginal transforms, density and derivatives.} & \revtwo{Yes: direct copula criterion with the prescribed target in the paired benchmarks.} \\
+\addlinespace[4pt]
+\addlinespace[4pt]
+\revtwo{CCCA (2024)~\cite{algikar2023quantifying}} & \revtwo{Plug-in KL discrepancy to a copula model.} & \revtwo{Specified family; parameter estimated from CoS by quadratic regression; independence is included.} & \revtwo{KDE of the copula; smoothed marginal CDFs.} & \revtwo{Free linear \(W\); gradient descent with CoS-based parameter refresh (Algorithm 2).} & \revtwo{All-sample KDE sums; empirical copula comparisons for CoS.} & \revtwo{Yes: local known-parameter implementation; our Gumbel extension at \(D=3\).} \\
+\addlinespace[4pt]
+\revtwo{CODINE (Letizia et al., 2025)~\cite{letizia2025copula}} & \revtwo{Variational \(f\)-divergence for copula density estimation.} & \revtwo{Unknown observed copula estimated against a uniform reference; no separation target.} & \revtwo{Neural density, equivalently a ratio to the uniform density, after PIT.} & \revtwo{No separator; neural estimator trained by back-propagation and Adam.} & \revtwo{No all-pairs KDE in the critic loss; PIT is a separate preprocessing step.} & \revtwo{No standalone BSS baseline: the paper supplies a density-estimation component.} \\
+\addlinespace[4pt]
+\addlinespace[4pt]
+\revtwo{Copula-CODINE BSS (this work)} & \revtwo{Fenchel KL saddle between recovered and prescribed copulas.} & \revtwo{Fixed target supplied through samples; independence is a special case.} & \revtwo{Neural ratio to the target; smoothed marginal pseudo-observations.} & \revtwo{Linear separator; alternating critic and explicit separator gradients with Adam.} & \revtwo{Mini-batch marginal kernel pairs and \(\mathsf K_iX_b\) contractions.} & \revtwo{Yes: the proposed method is evaluated under the declared target and checkpoint rules.} \\
+\bottomrule
+\end{tabular}
+\end{table}

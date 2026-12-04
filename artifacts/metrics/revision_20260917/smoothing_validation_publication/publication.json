@@ -1,0 +1,16 @@
+{
+  "tex_sha256": "3eda2ce558eb055eab2f3275eba07bd7fee9e3fcdf32788e34d00cea22c4b76c",
+  "pdf_sha256": "2175c51f2b2d10c7b4fbf73ccb63b60ba5377943baa71a347f8de2cbfd394002",
+  "sensitivity_runs": 30,
+  "reused_outputs": 45,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "changes_in_red": true,
+  "existing_recovery_tables_preserved": true,
+  "existing_appendices_preserved": true
+}

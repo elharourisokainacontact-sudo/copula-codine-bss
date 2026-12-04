@@ -1,0 +1,30 @@
+{
+  "verified_seeds": 5,
+  "max_metric_recalculation_error": 0.0,
+  "baseline_sources_verified": true,
+  "stop_reasons": {
+    "update_cap": 5
+  },
+  "original_ccca_fidelity_certified": false,
+  "snapshot_hashes_verified": true,
+  "calibration_trace_verified": true,
+  "true_theta_not_supplied": true,
+  "stopping_rules_verified": true,
+  "independent_calibration_validation": {
+    "training_draws": 153,
+    "validation_draws": 30,
+    "validation_rmse": 0.05059348479417599,
+    "validation_max_abs_error": 0.12530911944782158,
+    "validation_projection_count": 1,
+    "independent_of_benchmark": true,
+    "coefficients": [
+      -0.8096397134081471,
+      3.1704088422290826,
+      -0.1167351658577167
+    ],
+    "original_ccca_fidelity_certified": false
+  },
+  "parameter_projection_count": 1329,
+  "attempted_updates": 2500,
+  "final_parameter_at_upper_bound_seeds": 4
+}

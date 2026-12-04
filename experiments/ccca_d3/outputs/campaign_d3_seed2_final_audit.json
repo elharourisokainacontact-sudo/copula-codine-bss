@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "seed": 2,
+  "completed_seeds": [
+    0,
+    1,
+    2
+  ],
+  "unexecuted_seeds": [
+    3,
+    4
+  ],
+  "protected_files_unchanged": 10,
+  "protected_file_sha256": {
+    "experiments/ccca_d3/ccca_blocked_nd.py": "4a292ad6718d98e6e8e11fe0775ae9f678870d137b75d411f79c78ba8480dacd",
+    "experiments/ccca_d3/gumbel_density_nd.py": "fd6f1bbf2c843932034bbdefce754d8f1ca2bcf9d53f641e4f3c57ea464984da",
+    "experiments/ccca_d3/run_campaign_d3.py": "28d81cf6155f595c5f8641b9b236f8cc26e7d6cf815ed9ea5fa418f699985846",
+    "experiments/ccca_d3/validation_plan.json": "686203e1509764ec2a17cfb95793eef9a7858fad9221fc16c62e2fb6d4e7b1c8",
+    "experiments/ccca_d3/outputs/d3_ccca_seed0.json": "2753724f0420be4b1128eb7bcd8f95973374f29e6c5cc5056306fadc96f9ba8b",
+    "experiments/ccca_d3/outputs/d3_ccca_seed1.json": "3f3bec4d00aba09b6cad062614b0987c59a7193f5d411ad57b73403aa85d44ed"
+  },
+  "validated_implementation_unchanged": true,
+  "seeds_0_1_unchanged": true,
+  "pairing_gaps": {
+    "empirical_tau_mean": 0.0,
+    "mixing_condition_number": 0.0
+  },
+  "restart_data_hashes_identical": true,
+  "cpu_metric_reevaluation_gaps": {
+    "SNR(dB)": 0.0,
+    "|r|": 0.0,
+    "MSE": 0.0,
+    "Amari": 0.0
+  },
+  "all_per_source_fields_exactly_reproduced": true,
+  "metric_version": "centered-reference-ls-v1",
+  "original_csv_columns_preserved": true,
+  "gpu_attempts": 1,
+  "block_size": 2048,
+  "result_json_sha256": "16dc6e03e9ee67a4da0cc260918a340b49f854d93294e179fdf3fe734acadc9f",
+  "runs_csv_sha256": "26ffff9d08df02db8e6296553587a3884c2ab11bf76ba63dbe5544d055019d22",
+  "report_sha256": "b35047ac00841dc4026e98032cbe4a2ba298a184aee6351d30d51d8bc92ea702"
+}

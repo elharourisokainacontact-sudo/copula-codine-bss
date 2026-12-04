@@ -1,0 +1,5970 @@
+{
+  "method": "ccca",
+  "dtype": "float64",
+  "mode": "without_flops",
+  "pid": 4804,
+  "N": 4000,
+  "D": 2,
+  "seed": 0,
+  "theta": 0.9,
+  "status": "ok",
+  "input_hashes": {
+    "X": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "19a89e8f7a8cb7160aa6c932805e6995bb4801ec6ebc2a9f34515a29dc1bc105"
+    },
+    "S": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "f4acfb3bfc117d8f8f6f3e640e63c6215bd4a1b85fffaf97afd9887b69667b07"
+    },
+    "A_eff": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "07d78fee730bceaebe7e43d36890061ba1cdcd15bd345bc3c1ee7e8778502f74"
+    }
+  },
+  "driver_free_bytes_before": 5322571776,
+  "driver_total_bytes_before": 6442123264,
+  "time_total_s": 112.08760620001704,
+  "peak_cuda_allocated_bytes": 655143936,
+  "peak_cuda_reserved_bytes": 880803840,
+  "post_call_profiler_finish_s": 1.1628551000030711,
+  "profile": {
+    "profiler_kind": "ProfilerState.KINETO_GPU_FALLBACK",
+    "with_flops": false,
+    "record_shapes": true,
+    "profile_memory": false,
+    "with_stack": false,
+    "requested_activities": [
+      "CPU",
+      "CUDA"
+    ],
+    "supported_activities": [
+      "ProfilerActivity.CPU"
+    ],
+    "full_coverage_verified": true,
+    "updates": 500,
+    "total_flops": 0,
+    "flops_per_update": 0.0,
+    "operators": {
+      "aten::lift_fresh": {
+        "calls": 1,
+        "flops": 0,
+        "self_device_time_us": 3.0,
+        "device_time_us": 3.0,
+        "self_cpu_time_us": 14.900000000000091,
+        "cpu_time_us": 14.900000000000091
+      },
+      "aten::to": {
+        "calls": 7003,
+        "flops": 0,
+        "self_device_time_us": 47691.0,
+        "device_time_us": 180842.0,
+        "self_cpu_time_us": 39737.79999999859,
+        "cpu_time_us": 203663.9999999991
+      },
+      "aten::_to_copy": {
+        "calls": 1502,
+        "flops": 0,
+        "self_device_time_us": 50882.0,
+        "device_time_us": 133151.0,
+        "self_cpu_time_us": 67640.50000000409,
+        "cpu_time_us": 163926.20000000045
+      },
+      "aten::empty_strided": {
+        "calls": 4002,
+        "flops": 0,
+        "self_device_time_us": 63447.0,
+        "device_time_us": 63447.0,
+        "self_cpu_time_us": 26197.899999998823,
+        "cpu_time_us": 26197.899999998823
+      },
+      "aten::copy_": {
+        "calls": 10502,
+        "flops": 0,
+        "self_device_time_us": 273014.0,
+        "device_time_us": 273014.0,
+        "self_cpu_time_us": 241907.19999999888,
+        "cpu_time_us": 241907.19999999888
+      },
+      "aten::detach_": {
+        "calls": 1,
+        "flops": 0,
+        "self_device_time_us": 6.0,
+        "device_time_us": 26.0,
+        "self_cpu_time_us": 15.5,
+        "cpu_time_us": 21.5
+      },
+      "aten::eye": {
+        "calls": 2,
+        "flops": 0,
+        "self_device_time_us": 101.0,
+        "device_time_us": 3673.0,
+        "self_cpu_time_us": 159.89999999999986,
+        "cpu_time_us": 3696.2000000000003
+      },
+      "aten::empty": {
+        "calls": 5501,
+        "flops": 0,
+        "self_device_time_us": 51680.0,
+        "device_time_us": 51680.0,
+        "self_cpu_time_us": 30403.599999994232,
+        "cpu_time_us": 30403.599999994232
+      },
+      "aten::resize_": {
+        "calls": 2001,
+        "flops": 0,
+        "self_device_time_us": 27117.0,
+        "device_time_us": 27117.0,
+        "self_cpu_time_us": 13002.300000000456,
+        "cpu_time_us": 13002.300000000456
+      },
+      "aten::zero_": {
+        "calls": 1001,
+        "flops": 0,
+        "self_device_time_us": 37764.0,
+        "device_time_us": 76066.0,
+        "self_cpu_time_us": 31234.10000000141,
+        "cpu_time_us": 60232.500000001935
+      },
+      "aten::fill_": {
+        "calls": 1502,
+        "flops": 0,
+        "self_device_time_us": 44479.0,
+        "device_time_us": 44479.0,
+        "self_cpu_time_us": 35925.40000000047,
+        "cpu_time_us": 35925.40000000047
+      },
+      "aten::as_strided": {
+        "calls": 107501,
+        "flops": 0,
+        "self_device_time_us": 708452.0,
+        "device_time_us": 708452.0,
+        "self_cpu_time_us": 157661.99999999453,
+        "cpu_time_us": 157661.99999999453
+      },
+      "aten::numpy_T": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 26555.0,
+        "device_time_us": 69253.0,
+        "self_cpu_time_us": 24052.70000000275,
+        "cpu_time_us": 61773.60000000126
+      },
+      "aten::permute": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 32767.0,
+        "device_time_us": 42698.0,
+        "self_cpu_time_us": 35157.59999999696,
+        "cpu_time_us": 37720.899999998524
+      },
+      "aten::matmul": {
+        "calls": 3000,
+        "flops": 0,
+        "self_device_time_us": 25434.0,
+        "device_time_us": 834788.0,
+        "self_cpu_time_us": 56034.29999999665,
+        "cpu_time_us": 308205.89999999903
+      },
+      "aten::mm": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 205463.0,
+        "device_time_us": 205463.0,
+        "self_cpu_time_us": 90351.69999999869,
+        "cpu_time_us": 90351.69999999869
+      },
+      "aten::std": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 100755.0,
+        "device_time_us": 133173.0,
+        "self_cpu_time_us": 103376.99999999971,
+        "cpu_time_us": 117267.4000000013
+      },
+      "aten::mul": {
+        "calls": 38500,
+        "flops": 0,
+        "self_device_time_us": 12399356.0,
+        "device_time_us": 12399356.0,
+        "self_cpu_time_us": 832935.0999999946,
+        "cpu_time_us": 832935.0999999946
+      },
+      "aten::le": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 25712.0,
+        "device_time_us": 25712.0,
+        "self_cpu_time_us": 21875.59999999916,
+        "cpu_time_us": 21875.59999999916
+      },
+      "aten::any": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 85743.0,
+        "device_time_us": 199033.0,
+        "self_cpu_time_us": 86883.00000000061,
+        "cpu_time_us": 184944.1000000007
+      },
+      "aten::is_nonzero": {
+        "calls": 1500,
+        "flops": 0,
+        "self_device_time_us": 35755.0,
+        "device_time_us": 207094.0,
+        "self_cpu_time_us": 37701.300000002826,
+        "cpu_time_us": 10263041.399999999
+      },
+      "aten::item": {
+        "calls": 4500,
+        "flops": 0,
+        "self_device_time_us": 110953.0,
+        "device_time_us": 449971.0,
+        "self_cpu_time_us": 149776.19999999643,
+        "cpu_time_us": 40954425.00000005
+      },
+      "aten::_local_scalar_dense": {
+        "calls": 4500,
+        "flops": 0,
+        "self_device_time_us": 339018.0,
+        "device_time_us": 339018.0,
+        "self_cpu_time_us": 40804648.799999975,
+        "cpu_time_us": 40804648.799999975
+      },
+      "aten::empty_like": {
+        "calls": 3000,
+        "flops": 0,
+        "self_device_time_us": 92628.0,
+        "device_time_us": 147901.0,
+        "self_cpu_time_us": 96835.4999999995,
+        "cpu_time_us": 119389.49999999905
+      },
+      "aten::slice": {
+        "calls": 36000,
+        "flops": 0,
+        "self_device_time_us": 563046.0,
+        "device_time_us": 753388.0,
+        "self_cpu_time_us": 753444.0999999859,
+        "cpu_time_us": 806865.2999999899
+      },
+      "aten::select": {
+        "calls": 30000,
+        "flops": 0,
+        "self_device_time_us": 474269.0,
+        "device_time_us": 708327.0,
+        "self_cpu_time_us": 615570.3999999953,
+        "cpu_time_us": 655940.6999999948
+      },
+      "aten::unsqueeze": {
+        "calls": 18000,
+        "flops": 0,
+        "self_device_time_us": 270233.0,
+        "device_time_us": 443308.0,
+        "self_cpu_time_us": 333584.9000000048,
+        "cpu_time_us": 356782.60000000376
+      },
+      "aten::sub": {
+        "calls": 12000,
+        "flops": 0,
+        "self_device_time_us": 2335719.0,
+        "device_time_us": 2335719.0,
+        "self_cpu_time_us": 290893.00000000955,
+        "cpu_time_us": 290893.00000000955
+      },
+      "aten::div": {
+        "calls": 18000,
+        "flops": 0,
+        "self_device_time_us": 7334509.0,
+        "device_time_us": 7334509.0,
+        "self_cpu_time_us": 396051.5999999953,
+        "cpu_time_us": 396051.5999999953
+      },
+      "aten::special_ndtr": {
+        "calls": 2000,
+        "flops": 0,
+        "self_device_time_us": 72617.0,
+        "device_time_us": 11440724.0,
+        "self_cpu_time_us": 101238.99999999955,
+        "cpu_time_us": 323023.9999999993
+      },
+      "aten::erf": {
+        "calls": 2000,
+        "flops": 0,
+        "self_device_time_us": 7944249.0,
+        "device_time_us": 7944249.0,
+        "self_cpu_time_us": 34814.0,
+        "cpu_time_us": 34814.0
+      },
+      "aten::add": {
+        "calls": 3500,
+        "flops": 0,
+        "self_device_time_us": 1434417.0,
+        "device_time_us": 1434417.0,
+        "self_cpu_time_us": 106361.2999999999,
+        "cpu_time_us": 106361.2999999999
+      },
+      "aten::mean": {
+        "calls": 4000,
+        "flops": 0,
+        "self_device_time_us": 678955.0,
+        "device_time_us": 694342.0,
+        "self_cpu_time_us": 198210.39999999697,
+        "cpu_time_us": 205491.6999999988
+      },
+      "aten::square": {
+        "calls": 5000,
+        "flops": 0,
+        "self_device_time_us": 50698.0,
+        "device_time_us": 3580327.0,
+        "self_cpu_time_us": 78931.09999999018,
+        "cpu_time_us": 383045.29999999556
+      },
+      "aten::pow": {
+        "calls": 5000,
+        "flops": 0,
+        "self_device_time_us": 3499808.0,
+        "device_time_us": 3529629.0,
+        "self_cpu_time_us": 297727.70000000426,
+        "cpu_time_us": 304114.20000000595
+      },
+      "aten::result_type": {
+        "calls": 5000,
+        "flops": 0,
+        "self_device_time_us": 14214.0,
+        "device_time_us": 14214.0,
+        "self_cpu_time_us": 3291.6000000038857,
+        "cpu_time_us": 3291.6000000038857
+      },
+      "aten::sum": {
+        "calls": 14000,
+        "flops": 0,
+        "self_device_time_us": 5946075.0,
+        "device_time_us": 6023544.0,
+        "self_cpu_time_us": 602349.3999999943,
+        "cpu_time_us": 656591.0999999931
+      },
+      "aten::exp": {
+        "calls": 4000,
+        "flops": 0,
+        "self_device_time_us": 5526030.0,
+        "device_time_us": 5526030.0,
+        "self_cpu_time_us": 80229.7999999977,
+        "cpu_time_us": 80229.7999999977
+      },
+      "aten::log": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 39608.0,
+        "device_time_us": 39608.0,
+        "self_cpu_time_us": 32476.80000000118,
+        "cpu_time_us": 32476.80000000118
+      },
+      "aten::reciprocal": {
+        "calls": 2500,
+        "flops": 0,
+        "self_device_time_us": 22612.0,
+        "device_time_us": 22612.0,
+        "self_cpu_time_us": 59149.0999999991,
+        "cpu_time_us": 59149.0999999991
+      },
+      "aten::neg": {
+        "calls": 1500,
+        "flops": 0,
+        "self_device_time_us": 27849.0,
+        "device_time_us": 27849.0,
+        "self_cpu_time_us": 46970.00000000013,
+        "cpu_time_us": 46970.00000000013
+      },
+      "aten::add_": {
+        "calls": 2000,
+        "flops": 0,
+        "self_device_time_us": 31138.0,
+        "device_time_us": 31138.0,
+        "self_cpu_time_us": 38390.79999999998,
+        "cpu_time_us": 38390.79999999998
+      },
+      "aten::detach": {
+        "calls": 1001,
+        "flops": 0,
+        "self_device_time_us": 13466.0,
+        "device_time_us": 26951.0,
+        "self_cpu_time_us": 19993.400000000565,
+        "cpu_time_us": 28909.6999999986
+      },
+      "aten::rsub": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 2969.0,
+        "device_time_us": 22511.0,
+        "self_cpu_time_us": 11126.1999999989,
+        "cpu_time_us": 20655.699999999368
+      },
+      "aten::prod": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 11772.0,
+        "device_time_us": 12850.0,
+        "self_cpu_time_us": 21475.2000000002,
+        "cpu_time_us": 22281.20000000002
+      },
+      "aten::log1p": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 14782.0,
+        "device_time_us": 14782.0,
+        "self_cpu_time_us": 11043.899999999881,
+        "cpu_time_us": 11043.899999999881
+      },
+      "aten::ones_like": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 17200.0,
+        "device_time_us": 31784.0,
+        "self_cpu_time_us": 14750.20000000122,
+        "cpu_time_us": 32853.900000000576
+      },
+      "aten::expand": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 7205.0,
+        "device_time_us": 12917.0,
+        "self_cpu_time_us": 10969.29999999977,
+        "cpu_time_us": 12013.49999999971
+      },
+      "aten::eq": {
+        "calls": 1500,
+        "flops": 0,
+        "self_device_time_us": 31347.0,
+        "device_time_us": 31347.0,
+        "self_cpu_time_us": 45748.59999999951,
+        "cpu_time_us": 45748.59999999951
+      },
+      "aten::sub_": {
+        "calls": 3000,
+        "flops": 0,
+        "self_device_time_us": 128206.0,
+        "device_time_us": 128206.0,
+        "self_cpu_time_us": 65195.60000000101,
+        "cpu_time_us": 65195.60000000101
+      },
+      "aten::zeros_like": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 18881.0,
+        "device_time_us": 82662.0,
+        "self_cpu_time_us": 26018.499999998254,
+        "cpu_time_us": 78852.60000000003
+      },
+      "aten::mv": {
+        "calls": 2000,
+        "flops": 0,
+        "self_device_time_us": 18739.0,
+        "device_time_us": 603891.0,
+        "self_cpu_time_us": 64687.100000009144,
+        "cpu_time_us": 161819.9000000034
+      },
+      "aten::addmv_": {
+        "calls": 2000,
+        "flops": 0,
+        "self_device_time_us": 576842.0,
+        "device_time_us": 576842.0,
+        "self_cpu_time_us": 86780.79999999767,
+        "cpu_time_us": 86780.79999999767
+      },
+      "aten::isfinite": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 69663.0,
+        "device_time_us": 282126.0,
+        "self_cpu_time_us": 97288.30000000176,
+        "cpu_time_us": 308914.30000000034
+      },
+      "aten::abs": {
+        "calls": 2000,
+        "flops": 0,
+        "self_device_time_us": 88496.0,
+        "device_time_us": 179933.0,
+        "self_cpu_time_us": 114375.70000000377,
+        "cpu_time_us": 191961.3999999986
+      },
+      "aten::ne": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 48022.0,
+        "device_time_us": 48022.0,
+        "self_cpu_time_us": 32116.999999999767,
+        "cpu_time_us": 32116.999999999767
+      },
+      "aten::all": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 16943.0,
+        "device_time_us": 19610.0,
+        "self_cpu_time_us": 18818.300000000017,
+        "cpu_time_us": 19620.100000000646
+      },
+      "aten::linalg_cond": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 64327.0,
+        "device_time_us": 857275.0,
+        "self_cpu_time_us": 77194.5000000007,
+        "cpu_time_us": 848931.8999999994
+      },
+      "aten::linalg_svdvals": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 18030.0,
+        "device_time_us": 662383.0,
+        "self_cpu_time_us": 18871.799999998126,
+        "cpu_time_us": 657824.699999998
+      },
+      "aten::_linalg_svd": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 144093.0,
+        "device_time_us": 644353.0,
+        "self_cpu_time_us": 133405.1999999994,
+        "cpu_time_us": 638952.9000000001
+      },
+      "aten::zeros": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 24178.0,
+        "device_time_us": 71429.0,
+        "self_cpu_time_us": 35343.89999999927,
+        "cpu_time_us": 66703.29999999967
+      },
+      "aten::mT": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 13395.0,
+        "device_time_us": 39303.0,
+        "self_cpu_time_us": 14390.000000000859,
+        "cpu_time_us": 32027.100000001272
+      },
+      "aten::transpose": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 21875.0,
+        "device_time_us": 25908.0,
+        "self_cpu_time_us": 16212.500000000218,
+        "cpu_time_us": 17637.100000000413
+      },
+      "aten::clone": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 25313.0,
+        "device_time_us": 82075.0,
+        "self_cpu_time_us": 25249.099999999467,
+        "cpu_time_us": 67322.69999999959
+      },
+      "aten::transpose_": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 19177.0,
+        "device_time_us": 26486.0,
+        "self_cpu_time_us": 17503.79999999859,
+        "cpu_time_us": 20038.6999999994
+      },
+      "aten::as_strided_": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 7309.0,
+        "device_time_us": 7309.0,
+        "self_cpu_time_us": 2534.900000000809,
+        "cpu_time_us": 2534.900000000809
+      },
+      "aten::_linalg_check_errors": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 24498.0,
+        "device_time_us": 223482.0,
+        "self_cpu_time_us": 29866.10000000111,
+        "cpu_time_us": 218751.50000000073
+      },
+      "aten::view_as": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 12965.0,
+        "device_time_us": 21994.0,
+        "self_cpu_time_us": 16024.300000000847,
+        "cpu_time_us": 18712.200000000652
+      },
+      "aten::view": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 9029.0,
+        "device_time_us": 9029.0,
+        "self_cpu_time_us": 2687.899999999805,
+        "cpu_time_us": 2687.899999999805
+      },
+      "aten::narrow": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 28053.0,
+        "device_time_us": 83045.0,
+        "self_cpu_time_us": 31209.800000000047,
+        "cpu_time_us": 74946.20000000155
+      },
+      "aten::squeeze": {
+        "calls": 500,
+        "flops": 0,
+        "self_device_time_us": 16858.0,
+        "device_time_us": 24450.0,
+        "self_cpu_time_us": 18631.700000000375,
+        "cpu_time_us": 20961.399999999165
+      },
+      "aten::linalg_vector_norm": {
+        "calls": 1000,
+        "flops": 0,
+        "self_device_time_us": 82417.0,
+        "device_time_us": 89820.0,
+        "self_cpu_time_us": 77713.39999999804,
+        "cpu_time_us": 79472.89999999914
+      },
+      "aten::resolve_conj": {
+        "calls": 1,
+        "flops": 0,
+        "self_device_time_us": 5.0,
+        "device_time_us": 5.0,
+        "self_cpu_time_us": 0.6000000000931323,
+        "cpu_time_us": 0.6000000000931323
+      },
+      "aten::resolve_neg": {
+        "calls": 1,
+        "flops": 0,
+        "self_device_time_us": 4.0,
+        "device_time_us": 4.0,
+        "self_cpu_time_us": 0.30000000004656613,
+        "cpu_time_us": 0.30000000004656613
+      }
+    },
+    "operators_by_shape": [
+      {
+        "component": "separator_update",
+        "name": "aten::lift_fresh",
+        "shapes": [
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::to",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::_to_copy",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 501,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::empty_strided",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1502,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 501,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::detach_",
+        "shapes": [
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::eye",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::empty",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2001,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::eye",
+        "shapes": [
+          [],
+          [],
+          [
+            0
+          ]
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::resize_",
+        "shapes": [
+          [
+            0
+          ],
+          [],
+          []
+        ],
+        "calls": 1001,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::zero_",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::fill_",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 501,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::fill_",
+        "shapes": [
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separation",
+        "name": "aten::numpy_T",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separation",
+        "name": "aten::permute",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separation",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separation",
+        "name": "aten::matmul",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separation",
+        "name": "aten::mm",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "bandwidths",
+        "name": "aten::std",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "bandwidths",
+        "name": "aten::empty",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "bandwidths",
+        "name": "aten::resize_",
+        "shapes": [
+          [
+            0
+          ],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "bandwidths",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "bandwidths",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::le",
+        "shapes": [
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::any",
+        "shapes": [
+          [
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::is_nonzero",
+        "shapes": [
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::item",
+        "shapes": [
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::_local_scalar_dense",
+        "shapes": [
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::empty_like",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::empty_strided",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 6000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 12000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::select",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 6000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            1,
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 8000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1,
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 12000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::select",
+        "shapes": [
+          [
+            1,
+            4000,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 4000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            2048,
+            1
+          ],
+          [
+            1,
+            4000
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::select",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 4000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 4000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::div",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::special_ndtr",
+        "shapes": [
+          [
+            2048,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::erf",
+        "shapes": [
+          [
+            2048,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::add",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::mean",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::select",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            2048
+          ],
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::select",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            1952,
+            1
+          ],
+          [
+            1,
+            4000
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::div",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::special_ndtr",
+        "shapes": [
+          [
+            1952,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::erf",
+        "shapes": [
+          [
+            1952,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::add",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::mean",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::select",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            1952
+          ],
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::empty",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2500,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            2048,
+            1,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048,
+            1,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            2048,
+            1,
+            2
+          ],
+          [
+            1,
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::div",
+        "shapes": [
+          [
+            2048,
+            4000,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::square",
+        "shapes": [
+          [
+            2048,
+            4000,
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::pow",
+        "shapes": [
+          [
+            2048,
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::result_type",
+        "shapes": [
+          [
+            2048,
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::to",
+        "shapes": [
+          [
+            2048,
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            2048,
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::exp",
+        "shapes": [
+          [
+            2048,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            4000
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            2048
+          ],
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            1952,
+            1,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952,
+            1,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            1952,
+            1,
+            2
+          ],
+          [
+            1,
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "pairwise_differences",
+        "name": "aten::div",
+        "shapes": [
+          [
+            1952,
+            4000,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::square",
+        "shapes": [
+          [
+            1952,
+            4000,
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::pow",
+        "shapes": [
+          [
+            1952,
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::result_type",
+        "shapes": [
+          [
+            1952,
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::to",
+        "shapes": [
+          [
+            1952,
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            1952,
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::exp",
+        "shapes": [
+          [
+            1952,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            1952
+          ],
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::log",
+        "shapes": [
+          [
+            4000
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::mean",
+        "shapes": [
+          [
+            4000
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::as_strided",
+        "shapes": [
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::sub",
+        "shapes": [
+          [],
+          [],
+          []
+        ],
+        "calls": 1500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::log",
+        "shapes": [
+          [
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "copula_density",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::reciprocal",
+        "shapes": [
+          [
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 2500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            4000
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::reciprocal",
+        "shapes": [
+          [
+            2048,
+            1
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048,
+            1
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            1,
+            4000
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::reciprocal",
+        "shapes": [
+          [
+            1,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::add",
+        "shapes": [
+          [
+            2048,
+            1
+          ],
+          [
+            1,
+            4000
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [
+            2048,
+            4000
+          ]
+        ],
+        "calls": 1500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048,
+            4000,
+            1
+          ],
+          [
+            2048,
+            4000,
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            2048,
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::neg",
+        "shapes": [
+          [
+            2048,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 9000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 11500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [
+            2048,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [
+            2048,
+            1
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 11000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::add_",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::reciprocal",
+        "shapes": [
+          [
+            1952,
+            1
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952,
+            1
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::add",
+        "shapes": [
+          [
+            1952,
+            1
+          ],
+          [
+            1,
+            4000
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [
+            1952,
+            4000
+          ]
+        ],
+        "calls": 1500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952,
+            4000,
+            1
+          ],
+          [
+            1952,
+            4000,
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            1952,
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 3500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::neg",
+        "shapes": [
+          [
+            1952,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [
+            1952,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [
+            1952,
+            1
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::detach",
+        "shapes": [
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::rsub",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::sub",
+        "shapes": [
+          [],
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::prod",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            4000
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::log1p",
+        "shapes": [
+          [
+            4000
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            4000
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::as_strided",
+        "shapes": [
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::ones_like",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::empty_like",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::empty_strided",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::fill_",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::expand",
+        "shapes": [
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::as_strided",
+        "shapes": [
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::add",
+        "shapes": [
+          [
+            4000
+          ],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::div",
+        "shapes": [
+          [
+            4000
+          ],
+          [
+            4000
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            4000
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::to",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::unsqueeze",
+        "shapes": [
+          [
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::eq",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            4000,
+            1
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::item",
+        "shapes": [
+          []
+        ],
+        "calls": 4000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::_local_scalar_dense",
+        "shapes": [
+          []
+        ],
+        "calls": 4000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::div",
+        "shapes": [
+          [
+            4000,
+            1
+          ],
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            4000,
+            1
+          ],
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::neg",
+        "shapes": [
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::detach",
+        "shapes": [
+          [
+            4000
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::mean",
+        "shapes": [
+          [
+            4000
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::sub_",
+        "shapes": [
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::div",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "target_density_score",
+        "name": "aten::sub_",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mean",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2
+          ],
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::square",
+        "shapes": [
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::pow",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::result_type",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::to",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::add_",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::zeros_like",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::empty_like",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::zero_",
+        "shapes": [
+          [
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::fill_",
+        "shapes": [
+          [
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::square",
+        "shapes": [
+          [
+            2048,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::pow",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::result_type",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::to",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::exp",
+        "shapes": [
+          [
+            2048,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::div",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::select",
+        "shapes": [
+          [
+            2048,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048
+          ],
+          [
+            2048
+          ]
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::select",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::matmul",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mv",
+        "shapes": [
+          [
+            2048,
+            4000
+          ],
+          [
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::addmv_",
+        "shapes": [
+          [
+            2048
+          ],
+          [
+            2048,
+            4000
+          ],
+          [
+            4000
+          ],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            2048
+          ],
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::select",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 8000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 4000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            2048
+          ],
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            2048
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sub_",
+        "shapes": [
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::copy_",
+        "shapes": [
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::square",
+        "shapes": [
+          [
+            1952,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::pow",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::result_type",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::to",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::exp",
+        "shapes": [
+          [
+            1952,
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "marginal_smoothing",
+        "name": "aten::div",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::select",
+        "shapes": [
+          [
+            1952,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 3000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952
+          ],
+          [
+            1952
+          ]
+        ],
+        "calls": 2000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::matmul",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mv",
+        "shapes": [
+          [
+            1952,
+            4000
+          ],
+          [
+            4000
+          ]
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::addmv_",
+        "shapes": [
+          [
+            1952
+          ],
+          [
+            1952,
+            4000
+          ],
+          [
+            4000
+          ],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            1952
+          ],
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::div",
+        "shapes": [
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            1952
+          ],
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::sum",
+        "shapes": [
+          [
+            1952
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::numpy_T",
+        "shapes": [
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::permute",
+        "shapes": [
+          [
+            4000,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::matmul",
+        "shapes": [
+          [
+            2,
+            4000
+          ],
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "gradient_contractions",
+        "name": "aten::mm",
+        "shapes": [
+          [
+            2,
+            4000
+          ],
+          [
+            4000,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::sub",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::isfinite",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::abs",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::abs",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            0
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::ne",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::eq",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::mul",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::all",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::is_nonzero",
+        "shapes": [
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::isfinite",
+        "shapes": [
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::abs",
+        "shapes": [
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::abs",
+        "shapes": [
+          [],
+          [
+            0
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::ne",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::eq",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::mul",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::linalg_cond",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::linalg_svdvals",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::_linalg_svd",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::zeros",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::zero_",
+        "shapes": [
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::fill_",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::mT",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::transpose",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::clone",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::empty_like",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::copy_",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          []
+        ],
+        "calls": 501,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::transpose_",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::as_strided_",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::to",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::_to_copy",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::copy_",
+        "shapes": [
+          [],
+          [],
+          []
+        ],
+        "calls": 1500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::_linalg_check_errors",
+        "shapes": [
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::any",
+        "shapes": [
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::view_as",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::view",
+        "shapes": [
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::to",
+        "shapes": [
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::narrow",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::slice",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            2
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::div",
+        "shapes": [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::squeeze",
+        "shapes": [
+          [
+            1
+          ],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::as_strided",
+        "shapes": [
+          [
+            1
+          ],
+          [],
+          [],
+          []
+        ],
+        "calls": 500,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::linalg_vector_norm",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1000,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::to",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 2,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::_to_copy",
+        "shapes": [
+          [
+            2,
+            2
+          ],
+          [],
+          [],
+          [],
+          [],
+          [],
+          []
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::detach",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::resolve_conj",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 1,
+        "flops": 0
+      },
+      {
+        "component": "separator_update",
+        "name": "aten::resolve_neg",
+        "shapes": [
+          [
+            2,
+            2
+          ]
+        ],
+        "calls": 1,
+        "flops": 0
+      }
+    ],
+    "components": {
+      "separator_update": 0,
+      "separation": 0,
+      "bandwidths": 0,
+      "gradient_contractions": 0,
+      "pairwise_differences": 0,
+      "marginal_smoothing": 0,
+      "copula_density": 0,
+      "target_density_score": 0
+    },
+    "transcendental_tensor_calls": {
+      "aten::special_ndtr": {
+        "calls": 2000,
+        "elements": 16000000000,
+        "flops": 0
+      },
+      "aten::erf": {
+        "calls": 2000,
+        "elements": 16000000000,
+        "flops": 0
+      },
+      "aten::exp": {
+        "calls": 4000,
+        "elements": 32000000000,
+        "flops": 0
+      },
+      "aten::log": {
+        "calls": 1000,
+        "elements": 2001000,
+        "flops": 0
+      },
+      "aten::log1p": {
+        "calls": 500,
+        "elements": 2000000,
+        "flops": 0
+      }
+    },
+    "chunks": [
+      {
+        "chunk": 1,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_001.json",
+        "updates": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "event_count": 8725,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9382377999718301,
+        "bytes": 3421631
+      },
+      {
+        "chunk": 2,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_002.json",
+        "updates": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9607951999641955,
+        "bytes": 3424624
+      },
+      {
+        "chunk": 3,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_003.json",
+        "updates": [
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.01826780004194,
+        "bytes": 3425777
+      },
+      {
+        "chunk": 4,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_004.json",
+        "updates": [
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.007943200005684,
+        "bytes": 3426007
+      },
+      {
+        "chunk": 5,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_005.json",
+        "updates": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9414671999984421,
+        "bytes": 3425740
+      },
+      {
+        "chunk": 6,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_006.json",
+        "updates": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9183493999880739,
+        "bytes": 3425760
+      },
+      {
+        "chunk": 7,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_007.json",
+        "updates": [
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68,
+          69,
+          70
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0189975000103004,
+        "bytes": 3425725
+      },
+      {
+        "chunk": 8,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_008.json",
+        "updates": [
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79,
+          80
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9460925000021234,
+        "bytes": 3425956
+      },
+      {
+        "chunk": 9,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_009.json",
+        "updates": [
+          81,
+          82,
+          83,
+          84,
+          85,
+          86,
+          87,
+          88,
+          89,
+          90
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0270605999976397,
+        "bytes": 3425805
+      },
+      {
+        "chunk": 10,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_010.json",
+        "updates": [
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          97,
+          98,
+          99,
+          100
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9948005999904126,
+        "bytes": 3425728
+      },
+      {
+        "chunk": 11,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_011.json",
+        "updates": [
+          101,
+          102,
+          103,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9863429000251926,
+        "bytes": 3427075
+      },
+      {
+        "chunk": 12,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_012.json",
+        "updates": [
+          111,
+          112,
+          113,
+          114,
+          115,
+          116,
+          117,
+          118,
+          119,
+          120
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9792374000535347,
+        "bytes": 3434975
+      },
+      {
+        "chunk": 13,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_013.json",
+        "updates": [
+          121,
+          122,
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9788877999526449,
+        "bytes": 3434973
+      },
+      {
+        "chunk": 14,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_014.json",
+        "updates": [
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9592249999986961,
+        "bytes": 3434670
+      },
+      {
+        "chunk": 15,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_015.json",
+        "updates": [
+          141,
+          142,
+          143,
+          144,
+          145,
+          146,
+          147,
+          148,
+          149,
+          150
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.022054200002458,
+        "bytes": 3434665
+      },
+      {
+        "chunk": 16,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_016.json",
+        "updates": [
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9648292000056244,
+        "bytes": 3434905
+      },
+      {
+        "chunk": 17,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_017.json",
+        "updates": [
+          161,
+          162,
+          163,
+          164,
+          165,
+          166,
+          167,
+          168,
+          169,
+          170
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9592223000363447,
+        "bytes": 3435005
+      },
+      {
+        "chunk": 18,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_018.json",
+        "updates": [
+          171,
+          172,
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9583923000027426,
+        "bytes": 3435324
+      },
+      {
+        "chunk": 19,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_019.json",
+        "updates": [
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          187,
+          188,
+          189,
+          190
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9446826999774203,
+        "bytes": 3435217
+      },
+      {
+        "chunk": 20,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_020.json",
+        "updates": [
+          191,
+          192,
+          193,
+          194,
+          195,
+          196,
+          197,
+          198,
+          199,
+          200
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.052811500034295,
+        "bytes": 3435454
+      },
+      {
+        "chunk": 21,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_021.json",
+        "updates": [
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208,
+          209,
+          210
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9585757000022568,
+        "bytes": 3435240
+      },
+      {
+        "chunk": 22,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_022.json",
+        "updates": [
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9953831000020728,
+        "bytes": 3435222
+      },
+      {
+        "chunk": 23,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_023.json",
+        "updates": [
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.983489100006409,
+        "bytes": 3435174
+      },
+      {
+        "chunk": 24,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_024.json",
+        "updates": [
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9507828000350855,
+        "bytes": 3435458
+      },
+      {
+        "chunk": 25,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_025.json",
+        "updates": [
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0381132999900728,
+        "bytes": 3435288
+      },
+      {
+        "chunk": 26,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_026.json",
+        "updates": [
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9865920000011101,
+        "bytes": 3435195
+      },
+      {
+        "chunk": 27,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_027.json",
+        "updates": [
+          261,
+          262,
+          263,
+          264,
+          265,
+          266,
+          267,
+          268,
+          269,
+          270
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9581505000242032,
+        "bytes": 3435208
+      },
+      {
+        "chunk": 28,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_028.json",
+        "updates": [
+          271,
+          272,
+          273,
+          274,
+          275,
+          276,
+          277,
+          278,
+          279,
+          280
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9430786000448279,
+        "bytes": 3435367
+      },
+      {
+        "chunk": 29,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_029.json",
+        "updates": [
+          281,
+          282,
+          283,
+          284,
+          285,
+          286,
+          287,
+          288,
+          289,
+          290
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0360727999941446,
+        "bytes": 3435457
+      },
+      {
+        "chunk": 30,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_030.json",
+        "updates": [
+          291,
+          292,
+          293,
+          294,
+          295,
+          296,
+          297,
+          298,
+          299,
+          300
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0496086000348441,
+        "bytes": 3435325
+      },
+      {
+        "chunk": 31,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_031.json",
+        "updates": [
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9834340999950655,
+        "bytes": 3435184
+      },
+      {
+        "chunk": 32,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_032.json",
+        "updates": [
+          311,
+          312,
+          313,
+          314,
+          315,
+          316,
+          317,
+          318,
+          319,
+          320
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9447443000390194,
+        "bytes": 3435247
+      },
+      {
+        "chunk": 33,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_033.json",
+        "updates": [
+          321,
+          322,
+          323,
+          324,
+          325,
+          326,
+          327,
+          328,
+          329,
+          330
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9933655000058934,
+        "bytes": 3435250
+      },
+      {
+        "chunk": 34,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_034.json",
+        "updates": [
+          331,
+          332,
+          333,
+          334,
+          335,
+          336,
+          337,
+          338,
+          339,
+          340
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9737913999706507,
+        "bytes": 3435224
+      },
+      {
+        "chunk": 35,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_035.json",
+        "updates": [
+          341,
+          342,
+          343,
+          344,
+          345,
+          346,
+          347,
+          348,
+          349,
+          350
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0115301000187173,
+        "bytes": 3435252
+      },
+      {
+        "chunk": 36,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_036.json",
+        "updates": [
+          351,
+          352,
+          353,
+          354,
+          355,
+          356,
+          357,
+          358,
+          359,
+          360
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9543613999849185,
+        "bytes": 3435201
+      },
+      {
+        "chunk": 37,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_037.json",
+        "updates": [
+          361,
+          362,
+          363,
+          364,
+          365,
+          366,
+          367,
+          368,
+          369,
+          370
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9737989999703132,
+        "bytes": 3435421
+      },
+      {
+        "chunk": 38,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_038.json",
+        "updates": [
+          371,
+          372,
+          373,
+          374,
+          375,
+          376,
+          377,
+          378,
+          379,
+          380
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9915000000037253,
+        "bytes": 3435303
+      },
+      {
+        "chunk": 39,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_039.json",
+        "updates": [
+          381,
+          382,
+          383,
+          384,
+          385,
+          386,
+          387,
+          388,
+          389,
+          390
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9553619000362232,
+        "bytes": 3435203
+      },
+      {
+        "chunk": 40,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_040.json",
+        "updates": [
+          391,
+          392,
+          393,
+          394,
+          395,
+          396,
+          397,
+          398,
+          399,
+          400
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0268944000126794,
+        "bytes": 3435214
+      },
+      {
+        "chunk": 41,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_041.json",
+        "updates": [
+          401,
+          402,
+          403,
+          404,
+          405,
+          406,
+          407,
+          408,
+          409,
+          410
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9499360999907367,
+        "bytes": 3435237
+      },
+      {
+        "chunk": 42,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_042.json",
+        "updates": [
+          411,
+          412,
+          413,
+          414,
+          415,
+          416,
+          417,
+          418,
+          419,
+          420
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0122076999978162,
+        "bytes": 3435236
+      },
+      {
+        "chunk": 43,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_043.json",
+        "updates": [
+          421,
+          422,
+          423,
+          424,
+          425,
+          426,
+          427,
+          428,
+          429,
+          430
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 1.011965500016231,
+        "bytes": 3435239
+      },
+      {
+        "chunk": 44,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_044.json",
+        "updates": [
+          431,
+          432,
+          433,
+          434,
+          435,
+          436,
+          437,
+          438,
+          439,
+          440
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9573384000104852,
+        "bytes": 3435206
+      },
+      {
+        "chunk": 45,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_045.json",
+        "updates": [
+          441,
+          442,
+          443,
+          444,
+          445,
+          446,
+          447,
+          448,
+          449,
+          450
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9961073999875225,
+        "bytes": 3435441
+      },
+      {
+        "chunk": 46,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_046.json",
+        "updates": [
+          451,
+          452,
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          459,
+          460
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9704531999886967,
+        "bytes": 3435489
+      },
+      {
+        "chunk": 47,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_047.json",
+        "updates": [
+          461,
+          462,
+          463,
+          464,
+          465,
+          466,
+          467,
+          468,
+          469,
+          470
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9856070000096224,
+        "bytes": 3435201
+      },
+      {
+        "chunk": 48,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_048.json",
+        "updates": [
+          471,
+          472,
+          473,
+          474,
+          475,
+          476,
+          477,
+          478,
+          479,
+          480
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9828013000078499,
+        "bytes": 3435190
+      },
+      {
+        "chunk": 49,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_049.json",
+        "updates": [
+          481,
+          482,
+          483,
+          484,
+          485,
+          486,
+          487,
+          488,
+          489,
+          490
+        ],
+        "event_count": 8710,
+        "flops": 0,
+        "export_and_aggregation_s": 0.9780958999763243,
+        "bytes": 3435306
+      },
+      {
+        "chunk": 50,
+        "path": "results\\flops\\ccca_float64\\without_flops\\trace_050.json",
+        "updates": [
+          491,
+          492,
+          493,
+          494,
+          495,
+          496,
+          497,
+          498,
+          499,
+          500
+        ],
+        "event_count": 8719,
+        "flops": 0,
+        "export_and_aggregation_s": 1.0212983000092208,
+        "bytes": 3439204
+      }
+    ],
+    "trace_categories": {
+      "cpu_op": 410525,
+      "user_annotation": 36000,
+      "fwdbwd": 6000,
+      "": 450,
+      "Trace": 50
+    },
+    "kernel_statistics_available": false,
+    "trace_export_and_aggregation_s": 49.152136500226334
+  },
+  "updates": 500,
+  "stop_reason": "update_cap",
+  "output_hashes": {
+    "Y": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "85080e690f5eb8f42e8be7b0c7951a91b0e8141b1bfdaccf9e822695ac1eb0d8"
+    },
+    "W": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "0e169661e4053257c5718db166cea3c356318f056df6aae9e60f9644a38caeea"
+    }
+  },
+  "solver_metadata": {
+    "family": "fgm",
+    "target_mode": "known_parameter",
+    "step": 0.01,
+    "max_updates": 500,
+    "tolerance": 1e-06,
+    "orientation": "cdf",
+    "bandwidth_gradient": "adaptive",
+    "block_size": 2048,
+    "stop_reason": "update_cap",
+    "attempted_updates": 500,
+    "last_parameter": 0.9,
+    "torch_dtype": "float64",
+    "device": "cuda",
+    "original_ccca_fidelity_certified": false,
+    "selection": "last iterate"
+  },
+  "time_core_s": 112.0843409000081,
+  "metrics": {
+    "Method": "ccca float64",
+    "SNR(dB)": 33.18867306881978,
+    "|r|": 0.9997558006689247,
+    "MSE": 0.0004883369808003379,
+    "Amari": 0.02287940315229603,
+    "perm": "[0, 1]",
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999861,
+    "source_1.mse": 0.0005788253606212177,
+    "source_1.abs_corr": 0.9997105454277146,
+    "source_1.snr_db": 32.37452448982562,
+    "source_1.beta": 0.9795884256412443,
+    "source_1.mse_identity": 0.0005788253606212521,
+    "source_1.estimate_variance": 1.041504753489539,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999657,
+    "source_2.mse": 0.000397848600979458,
+    "source_2.abs_corr": 0.9998010559101348,
+    "source_2.snr_db": 34.00282164781395,
+    "source_2.beta": 1.002182118033103,
+    "source_2.mse_identity": 0.0003978486009794532,
+    "source_2.estimate_variance": 0.9952538894398163,
+    "source_2.estimated_column": 1,
+    "max_identity_gap": 3.436920886779049e-17
+  },
+  "bit_identical_to_baseline": true
+}

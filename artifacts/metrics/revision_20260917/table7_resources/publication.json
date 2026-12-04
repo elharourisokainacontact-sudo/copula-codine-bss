@@ -1,0 +1,9 @@
+{
+  "tex_sha256": "226cbc5ed93f1ee3cecf2eea0ecf9c6f4a61834ea25753f1df760a622230ff73",
+  "pdf_sha256": "25218644c1e30c9c9d7319eda615556d751cc4ba3200891dfb12aa80d6444074",
+  "runs": 40,
+  "control_runs": 6,
+  "appendix": "app:computational_audit",
+  "new_tables": 4,
+  "changes_in_red": true
+}

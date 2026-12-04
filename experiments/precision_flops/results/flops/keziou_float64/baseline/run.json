@@ -1,0 +1,103 @@
+{
+  "method": "keziou",
+  "dtype": "float64",
+  "mode": "baseline",
+  "pid": 34280,
+  "N": 4000,
+  "D": 2,
+  "seed": 0,
+  "theta": 0.9,
+  "status": "ok",
+  "input_hashes": {
+    "X": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "19a89e8f7a8cb7160aa6c932805e6995bb4801ec6ebc2a9f34515a29dc1bc105"
+    },
+    "S": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "f4acfb3bfc117d8f8f6f3e640e63c6215bd4a1b85fffaf97afd9887b69667b07"
+    },
+    "A_eff": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "07d78fee730bceaebe7e43d36890061ba1cdcd15bd345bc3c1ee7e8778502f74"
+    }
+  },
+  "driver_free_bytes_before": 5322571776,
+  "driver_total_bytes_before": 6442123264,
+  "time_total_s": 5.437158200016711,
+  "peak_cuda_allocated_bytes": 1801392640,
+  "peak_cuda_reserved_bytes": 1835008000,
+  "updates": 30,
+  "stop_reason": "fixed_30_updates",
+  "output_hashes": {
+    "Y": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "c872ed37ad22057657cc13dcec271cd625fddd67d0d39d64fb308c07e636eaf3"
+    },
+    "W": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "ba9feffb8848991beffd9e7072ed5cabc6291c77382ba849cd792909a620cc14"
+    }
+  },
+  "solver_metadata": {
+    "theta_pair": 0.9,
+    "copula_family": "fgm",
+    "copula_param": 0.9,
+    "copula_kendall_tau": 0.19999999999999998,
+    "num_epochs": 30,
+    "learning_rate": 1.0,
+    "schedule_power": 0.8,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2060",
+    "backend": "torch",
+    "marginal_cdf_convention": "increasing-gaussian-cdf-v1",
+    "torch_dtype": "float64"
+  },
+  "time_core_s": 5.40180789999431,
+  "metrics": {
+    "Method": "keziou float64",
+    "SNR(dB)": 32.161283955787965,
+    "|r|": 0.9996950026000557,
+    "MSE": 0.0006099011836425522,
+    "Amari": 0.025625926673678516,
+    "perm": "[0, 1]",
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999861,
+    "source_1.mse": 0.0006585826245570603,
+    "source_1.abs_corr": 0.9996706544534771,
+    "source_1.snr_db": 31.81389731502229,
+    "source_1.beta": 0.8609429989404807,
+    "source_1.mse_identity": 0.0006585826245567492,
+    "source_1.estimate_variance": 1.348233423791011,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999657,
+    "source_2.mse": 0.0005612197427280441,
+    "source_2.abs_corr": 0.9997193507466344,
+    "source_2.snr_db": 32.508670596553635,
+    "source_2.beta": 0.8045172680652999,
+    "source_2.mse_identity": 0.0005612197427276951,
+    "source_2.estimate_variance": 1.5441356741258219,
+    "source_2.estimated_column": 1,
+    "max_identity_gap": 3.490046793230839e-16
+  }
+}

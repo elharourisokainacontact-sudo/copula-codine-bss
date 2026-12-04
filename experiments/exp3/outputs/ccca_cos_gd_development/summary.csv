@@ -1,0 +1,2 @@
+N_samples,n_expected,n_ok,n_converged,SNR(dB)_mean,SNR(dB)_std,|r|_mean,|r|_std,MSE_mean,MSE_std,Amari_mean,Amari_std,time_total(s)_mean,time_total(s)_std
+256,1,1,0,19.46943426342834,,0.9920131814332641,,0.015878234602077927,,0.12118890488927968,,6.929501400329173,

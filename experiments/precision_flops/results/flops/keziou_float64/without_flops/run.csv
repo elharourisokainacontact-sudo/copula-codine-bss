@@ -1,0 +1,2 @@
+method,dtype,mode,pid,N,D,seed,theta,status,driver_free_bytes_before,driver_total_bytes_before,time_total_s,peak_cuda_allocated_bytes,peak_cuda_reserved_bytes,post_call_profiler_finish_s,updates,stop_reason,time_core_s,bit_identical_to_baseline
+keziou,float64,without_flops,28964,4000,2,0,0.9,ok,5322571776,6442123264,7.268259600037709,1801392640,1835008000,0.7855943999602459,30,fixed_30_updates,7.2442301999544725,True

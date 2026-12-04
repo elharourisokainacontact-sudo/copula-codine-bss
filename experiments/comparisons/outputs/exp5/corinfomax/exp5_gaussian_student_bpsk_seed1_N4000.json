@@ -1,0 +1,22 @@
+{
+  "experiment": 5,
+  "family": "gaussian",
+  "profile": "student_bpsk",
+  "seed": 1,
+  "N": 4000,
+  "case_id": "exp5_gaussian_student_bpsk_seed1_N4000",
+  "method_key": "corinfomax",
+  "Method": "CorInfoMax 2023 (antisparse domain prior)",
+  "status": "failure",
+  "error": "LinAlgError('Array must not contain infs or NaNs.')",
+  "device": "cpu",
+  "threads": 6,
+  "time_total(s)": 2.0713659999892116,
+  "pairing": "{\"status\": \"ok\", \"rows_checked\": 2, \"artifacts_missing\": 0, \"max_abs_diff_S\": 0.0, \"max_abs_diff_A\": 0.0}",
+  "peak_rss_bytes": 488935424,
+  "protocol_param": 0.45399049973954675,
+  "known_parameter_given": false,
+  "metric_version": "centered-reference-ls-v1",
+  "torch_version": "2.5.1+cu118",
+  "python": "3.10.4"
+}

@@ -1,0 +1,20 @@
+{
+  "chunk": 33,
+  "path": "results\\flops\\ccca_float64\\with_flops\\trace_033.json",
+  "updates": [
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330
+  ],
+  "event_count": 8710,
+  "flops": 3041360390,
+  "export_and_aggregation_s": 0.9530394999892451,
+  "bytes": 3435853
+}

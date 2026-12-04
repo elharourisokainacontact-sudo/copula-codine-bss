@@ -1,0 +1,50 @@
+method,operation,calls,elements_per_run,origin
+Copula-CODINE float32 (archive A9),aten::erf,6400.0,6710886400,archived_profiler
+Copula-CODINE float32 (archive A9),aten::exp,10400.0,8391065600,archived_profiler
+keziou_float64,exp,nan,3840000000,normal_path_model_and_observed_shapes
+keziou_float64,erf,nan,1920000000,normal_path_model_and_observed_shapes
+keziou_float64,log,nan,0,normal_path_model_and_observed_shapes
+keziou_float64,log1p,nan,0,normal_path_model_and_observed_shapes
+keziou_float64,Phi,nan,0,normal_path_model_and_observed_shapes
+keziou_float64,sqrt,nan,122,normal_path_model_and_observed_shapes
+keziou_float64,pow_other,nan,0,normal_path_model_and_observed_shapes
+keziou_float64,opaque_svd,nan,0,normal_path_model_and_observed_shapes
+keziou_float32,exp,nan,3840000000,normal_path_model_and_observed_shapes
+keziou_float32,erf,nan,1920000000,normal_path_model_and_observed_shapes
+keziou_float32,log,nan,0,normal_path_model_and_observed_shapes
+keziou_float32,log1p,nan,0,normal_path_model_and_observed_shapes
+keziou_float32,Phi,nan,0,normal_path_model_and_observed_shapes
+keziou_float32,sqrt,nan,122,normal_path_model_and_observed_shapes
+keziou_float32,pow_other,nan,0,normal_path_model_and_observed_shapes
+keziou_float32,opaque_svd,nan,0,normal_path_model_and_observed_shapes
+ccca_float64,exp,nan,32000000000,normal_path_model_and_observed_shapes
+ccca_float64,erf,nan,16000000000,normal_path_model_and_observed_shapes
+ccca_float64,log,nan,2001000,normal_path_model_and_observed_shapes
+ccca_float64,log1p,nan,2000000,normal_path_model_and_observed_shapes
+ccca_float64,Phi,nan,0,normal_path_model_and_observed_shapes
+ccca_float64,sqrt,nan,3000,normal_path_model_and_observed_shapes
+ccca_float64,pow_other,nan,0,normal_path_model_and_observed_shapes
+ccca_float64,opaque_svd,nan,500,normal_path_model_and_observed_shapes
+ccca_float32,exp,nan,32000000000,normal_path_model_and_observed_shapes
+ccca_float32,erf,nan,16000000000,normal_path_model_and_observed_shapes
+ccca_float32,log,nan,2001000,normal_path_model_and_observed_shapes
+ccca_float32,log1p,nan,2000000,normal_path_model_and_observed_shapes
+ccca_float32,Phi,nan,0,normal_path_model_and_observed_shapes
+ccca_float32,sqrt,nan,3000,normal_path_model_and_observed_shapes
+ccca_float32,pow_other,nan,0,normal_path_model_and_observed_shapes
+ccca_float32,opaque_svd,nan,500,normal_path_model_and_observed_shapes
+keziou_float64,Phi_equivalent_to_erf,,1920000000,Same marginal CDF evaluations as erf; do not sum twice.
+keziou_float64,cpu_math.sqrt,,300,Python scalar calls from actual fixed loop bounds; separate from tensor/std roots.
+keziou_float64,cpu_pow_noninteger,,120,Source/bytecode: three dynamic bandwidth powers per update; Keziou adds one learning-rate power. Constants folded by Python excluded.
+keziou_float32,Phi_equivalent_to_erf,,1920000000,Same marginal CDF evaluations as erf; do not sum twice.
+keziou_float32,cpu_math.sqrt,,300,Python scalar calls from actual fixed loop bounds; separate from tensor/std roots.
+keziou_float32,cpu_pow_noninteger,,120,Source/bytecode: three dynamic bandwidth powers per update; Keziou adds one learning-rate power. Constants folded by Python excluded.
+ccca_float64,Phi_equivalent_to_erf,,16000000000,Same marginal CDF evaluations as erf; do not sum twice.
+ccca_float64,cpu_math.sqrt,,2000,Python scalar calls from actual fixed loop bounds; separate from tensor/std roots.
+ccca_float64,cpu_math.log,,1000,Two normalisation logarithms per actual update.
+ccca_float64,cpu_pow_noninteger,,1500,Source/bytecode: three dynamic bandwidth powers per update; Keziou adds one learning-rate power. Constants folded by Python excluded.
+ccca_float32,Phi_equivalent_to_erf,,16000000000,Same marginal CDF evaluations as erf; do not sum twice.
+ccca_float32,cpu_math.sqrt,,2000,Python scalar calls from actual fixed loop bounds; separate from tensor/std roots.
+ccca_float32,cpu_math.log,,1000,Two normalisation logarithms per actual update.
+ccca_float32,cpu_pow_noninteger,,1500,Source/bytecode: three dynamic bandwidth powers per update; Keziou adds one learning-rate power. Constants folded by Python excluded.
+Copula-CODINE float32 (archive A9),aten::_foreach_sqrt,3200,,Archived call count only; scalar element count is not provided.

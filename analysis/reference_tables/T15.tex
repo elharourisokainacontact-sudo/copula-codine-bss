@@ -1,0 +1,114 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Recovery and runtime across dimensions
+under Gumbel dependence (\(N=20000\), \(\tau=0.30\)).
+Bold entries mark the best mean recovery scores and shortest
+mean runtimes within each paired dimension, based on
+unrounded values.}}
+\label{tab:exp6_gumbel_fixed_tau}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{clcccccc}
+\toprule
+\textbf{\(D\)} &
+\revtwo{\textbf{Method}} &
+\textbf{Empirical \(\tau\)} &
+\textbf{SNR (dB)} &
+\(\boldsymbol{|r|}\) &
+\textbf{MSE} &
+\textbf{Amari index} &
+\textbf{Time (s)} \\
+\midrule
+2 &
+\revtwo{Copula-CODINE BSS} &
+\(0.3045\pm0.0034\) &
+\revtwo{\(\mathbf{35.32\pm6.08}\)} &
+\revtwo{\(\mathbf{0.999484\pm0.000597}\)} &
+\revtwo{\(\mathbf{0.0010\pm0.0012}\)} &
+\revtwo{\(\mathbf{0.0274\pm0.0167}\)} &
+\revtwo{\(\mathbf{31.26\pm2.91}\)} \\
+
+\revtwo{2} &
+\revtwo{CCCA float64 (known \(\theta\))} &
+\revtwo{\(0.3045\pm0.0034\)} &
+\revtwo{\(24.54\pm0.49\)} &
+\revtwo{\(0.997897\pm0.000142\)} &
+\revtwo{\(0.0042\pm0.0003\)} &
+\revtwo{\(0.0700\pm0.0026\)} &
+\revtwo{\(1261.16\pm254.89\)} \\
+
+\revtwo{2} &
+\revtwo{CCCA float32 (known \(\theta\))} &
+\revtwo{\(0.3045\pm0.0034\)} &
+\revtwo{\(24.54\pm0.49\)} &
+\revtwo{\(0.997897\pm0.000142\)} &
+\revtwo{\(0.0042\pm0.0003\)} &
+\revtwo{\(0.0700\pm0.0026\)} &
+\revtwo{\(452.05\pm38.03\)} \\
+
+\midrule
+
+3 &
+\revtwo{Copula-CODINE BSS} &
+\(0.2995\pm0.0028\) &
+\revtwo{\(\mathbf{28.69\pm2.36}\)} &
+\revtwo{\(\mathbf{0.999178\pm0.000398}\)} &
+\revtwo{\(\mathbf{0.0016\pm0.0008}\)} &
+\revtwo{\(\mathbf{0.0284\pm0.0087}\)} &
+\revtwo{\(\mathbf{39.87\pm3.71}\)} \\
+
+\revtwo{3} &
+\revtwo{CCCA float64 (known \(\theta\))} &
+\revtwo{\(0.2995\pm0.0028\)} &
+\revtwo{\(22.08\pm3.27\)} &
+\revtwo{\(0.995690\pm0.002258\)} &
+\revtwo{\(0.0086\pm0.0045\)} &
+\revtwo{\(0.0650\pm0.0170\)} &
+\revtwo{\(3579.28\pm556.58\)} \\
+
+\revtwo{3} &
+\revtwo{CCCA float32 (known \(\theta\))} &
+\revtwo{\(0.2995\pm0.0028\)} &
+\revtwo{\(22.08\pm3.27\)} &
+\revtwo{\(0.995690\pm0.002258\)} &
+\revtwo{\(0.0086\pm0.0045\)} &
+\revtwo{\(0.0650\pm0.0170\)} &
+\revtwo{\(582.00\pm4.69\)} \\
+
+\midrule
+
+5 &
+\revtwo{Copula-CODINE BSS} &
+\(0.2993\pm0.0029\) &
+\revisiontext{\(29.84\pm3.08\)} &
+\revisiontext{\(0.998849\pm0.000907\)} &
+\(0.0023\pm0.0018\) &
+\(0.0210\pm0.0078\) &
+\revisiontext{\(53.70\pm0.27\)} \\
+
+\midrule
+
+8 &
+\revtwo{Copula-CODINE BSS} &
+\(0.2996\pm0.0007\) &
+\revisiontext{\(19.19\pm7.40\)} &
+\revisiontext{\(0.953392\pm0.059018\)} &
+\(0.0795\pm0.0992\) &
+\(0.0828\pm0.0738\) &
+\revisiontext{\(76.05\pm0.83\)} \\
+
+\midrule
+
+10 &
+\revtwo{Copula-CODINE BSS} &
+\(0.3015\pm0.0017\) &
+\revisiontext{\(21.39\pm0.74\)} &
+\revisiontext{\(0.993179\pm0.001729\)} &
+\(0.0136\pm0.0034\) &
+\(0.0365\pm0.0043\) &
+\revisiontext{\(91.74\pm1.84\)} \\
+\bottomrule
+\end{tabular}}
+\end{table}

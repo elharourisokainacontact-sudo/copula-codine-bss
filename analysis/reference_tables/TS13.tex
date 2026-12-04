@@ -1,0 +1,33 @@
+\begin{table}[H]
+\centering\small
+\caption{\revtwo{Paired recovery differences (Copula-CODINE BSS minus CCCA float32).}}
+\label{tab:exp6_paired}
+\revtwo{\begin{tabular}{llrrc}
+\toprule
+Cell & Metric & Mean difference & 95\% bootstrap interval & Wins/5 \\
+\midrule
+C1 & SNR (dB) & \(10.78\) & \([5.82,15.74]\) & 5/5 \\
+C2 & SNR (dB) & \(6.61\) & \([4.72,8.46]\) & 5/5 \\
+C3 & SNR (dB) & \(-2.35\) & \([-6.01,0.83]\) & 1/5 \\
+C4 & SNR (dB) & \(3.54\) & \([-1.43,7.76]\) & 4/5 \\
+\midrule
+C1 & Amari & \(-0.0426\) & \([-0.0558,-0.0293]\) & 5/5 \\
+C2 & Amari & \(-0.0366\) & \([-0.0452,-0.0269]\) & 5/5 \\
+C3 & Amari & \(0.0101\) & \([0.0013,0.0248]\) & 1/5 \\
+C4 & Amari & \(-0.0001\) & \([-0.0061,0.0070]\) & 3/5 \\
+\midrule
+C1 & MSE (\(\times10^{3}\)) & \(-3.17\) & \([-4.04,-2.14]\) & 5/5 \\
+C2 & MSE (\(\times10^{3}\)) & \(-6.95\) & \([-10.17,-3.73]\) & 5/5 \\
+C3 & MSE (\(\times10^{3}\)) & \(0.77\) & \([0.05,2.09]\) & 1/5 \\
+C4 & MSE (\(\times10^{3}\)) & \(0.09\) & \([-0.12,0.30]\) & 3/5 \\
+\midrule
+C1 & \(|r|\) (\(\times10^{3}\)) & \(1.59\) & \([1.07,2.02]\) & 5/5 \\
+C2 & \(|r|\) (\(\times10^{3}\)) & \(3.49\) & \([1.87,5.10]\) & 5/5 \\
+C3 & \(|r|\) (\(\times10^{3}\)) & \(-0.38\) & \([-1.05,-0.02]\) & 1/5 \\
+C4 & \(|r|\) (\(\times10^{3}\)) & \(-0.05\) & \([-0.15,0.06]\) & 3/5 \\
+\bottomrule
+\end{tabular}}
+\par\smallskip
+\revtwo{\footnotesize MSE and \(|r|\) differences and interval endpoints
+are multiplied by \(10^3\) for display.}
+\end{table}

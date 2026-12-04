@@ -1,0 +1,17 @@
+\begin{table}[!htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{\revtwo{CCCA precision in Exp.~6 (mean \(\pm\) sample SD, five seeds).
+The archived float64 results and the float32 measurements belong to
+separate sessions. The same-session comparison with Copula-CODINE BSS
+is reported in Table~\ref{tab:exp6_same_session}. Allocation is in
+binary GiB; Table~\ref{tab:exp6_same_session} reports decimal GB.}}
+\label{tab:ccca_precision_exp6}
+\revtwo{%
+\begin{tabular}{@{}rlrrrc@{}}\toprule
+\(D\) & Precision & Time (s) & SNR (dB) & Alloc. (GiB) & Cap / tol. \\\midrule
+2 & float64 (archived) & \(1261.16\pm254.89\) & \(24.54\pm0.49\) & --- & 3/2 \\
+2 & float32 & \(441.72\pm34.73\) & \(24.54\pm0.49\) & 1.53 & 3/2 \\
+3 & float64 (archived) & \(3579.28\pm556.58\) & \(22.08\pm3.27\) & --- & 5/0 \\
+3 & float32 & \(585.29\pm7.93\) & \(22.08\pm3.27\) & 1.84 & 5/0 \\\bottomrule
+\end{tabular}}
+\end{table}

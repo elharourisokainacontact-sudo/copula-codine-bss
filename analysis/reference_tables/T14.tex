@@ -1,0 +1,43 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Paired SNR differences (Copula-CODINE BSS minus each
+comparator), summarized by their mean and sample standard deviation in dB.
+Positive pairs count differences above zero among the five seeds.}}
+\label{tab:exp5_paired_snr}
+\begin{tabular}{@{}llrrcrrc@{}}
+\toprule
+ & & \multicolumn{3}{c}{\revtwo{Keziou 2014}} &
+\multicolumn{3}{c}{\revtwo{CCCA (known \(\theta\))}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}
+\textbf{Copula} & \textbf{Marginal profile} &
+\(\boldsymbol{\bar{\Delta}}\) & \(\boldsymbol{s_{\Delta}}\) & \makecell{\textbf{Positive}\\\textbf{pairs}} &
+\revtwo{\(\boldsymbol{\bar{\Delta}}\)} & \revtwo{\(\boldsymbol{s_{\Delta}}\)} & \revtwo{\makecell{\textbf{Positive}\\\textbf{pairs}}} \\
+\midrule
+Gaussian & \((G_1,G_2)\) & \(15.44\) & \(13.12\) & 4/5 & \revtwo{\(15.10\)} & \revtwo{\(14.60\)} & \revtwo{4/5} \\
+Gaussian & \((G_3,G_5)\) & \(19.01\) & \(10.54\) & 5/5 & \revtwo{\(8.05\)} & \revtwo{\(8.87\)} & \revtwo{5/5} \\
+Gaussian & \((G_4,G_9)\) & \(-5.86\) & \(7.79\) & 1/5 & \revtwo{\(-5.55\)} & \revtwo{\(11.53\)} & \revtwo{1/5} \\
+Gaussian & \((G_7,G_8)\) & \(16.82\) & \(15.63\) & 4/5 & \revtwo{\(6.03\)} & \revtwo{\(6.41\)} & \revtwo{4/5} \\
+\midrule
+AMH & \((G_1,G_2)\) & \(8.11\) & \(8.10\) & 5/5 & \revtwo{\(7.00\)} & \revtwo{\(8.14\)} & \revtwo{4/5} \\
+AMH & \((G_3,G_5)\) & \(19.69\) & \(14.68\) & 4/5 & \revtwo{\(9.47\)} & \revtwo{\(11.78\)} & \revtwo{3/5} \\
+AMH & \((G_4,G_9)\) & \(-7.93\) & \(2.57\) & 0/5 & \revtwo{\(-8.74\)} & \revtwo{\(3.72\)} & \revtwo{0/5} \\
+AMH & \((G_7,G_8)\) & \(22.01\) & \(14.80\) & 5/5 & \revtwo{\(9.39\)} & \revtwo{\(10.92\)} & \revtwo{3/5} \\
+\midrule
+Gumbel & \((G_1,G_2)\) & \(10.71\) & \(11.86\) & 4/5 & \revtwo{\(10.49\)} & \revtwo{\(11.61\)} & \revtwo{4/5} \\
+Gumbel & \((G_3,G_5)\) & \(22.74\) & \(4.75\) & 5/5 & \revtwo{\(5.96\)} & \revtwo{\(5.66\)} & \revtwo{4/5} \\
+Gumbel & \((G_4,G_9)\) & \(-4.69\) & \(15.01\) & 3/5 & \revtwo{\(-4.21\)} & \revtwo{\(14.42\)} & \revtwo{3/5} \\
+Gumbel & \((G_7,G_8)\) & \(12.03\) & \(4.75\) & 5/5 & \revtwo{\(-0.90\)} & \revtwo{\(3.13\)} & \revtwo{2/5} \\
+
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+\footnotesize
+\revtwo{For Keziou under Gumbel dependence, the standard deviations for
+\((G_3,G_5)\) and \((G_7,G_8)\) are 4.746936 and 4.750489~dB,
+respectively; both round to 4.75~dB.}
+\end{minipage}
+\end{table}

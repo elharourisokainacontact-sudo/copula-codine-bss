@@ -1,0 +1,21 @@
+{
+  "pid": 29864,
+  "active_workers": [
+    {
+      "name": "python.exe",
+      "cmdline": [
+        "~\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        ".\\article_bss_R2\\A7_precision_flops\\launch.py",
+        "run_precision_isolated.py",
+        "--n",
+        "1000",
+        "--seed",
+        "4",
+        "--dtype",
+        "float64"
+      ],
+      "pid": 29864
+    }
+  ]
+}

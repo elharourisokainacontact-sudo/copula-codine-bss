@@ -1,0 +1,40 @@
+{
+  "config": {
+    "max_updates": 500,
+    "tolerance": 1e-06,
+    "device": "cuda"
+  },
+  "seeds": [
+    5001,
+    5002,
+    5003
+  ],
+  "theta_ratio_grid": [
+    0.0,
+    0.8,
+    1.0
+  ],
+  "N_samples": 1000,
+  "D": 2,
+  "cond_max": 15.0,
+  "endpoint_eps": 0.001,
+  "method": "CCCA direct-KDE extension, known FGM theta, L-BFGS",
+  "metric_version": "centered-reference-ls-v1",
+  "development": true,
+  "baseline_path": "artifacts/metrics/revision_20260917/experience_5/outputs/exp5_theta_sensitivity_runs.csv",
+  "baseline_sha256": "c447666acbefea8dda1ad5f36671d185c3708b1554a27a40a9787ae91a40adee",
+  "baseline_ratios": [
+    0.0,
+    0.4,
+    0.8,
+    0.95,
+    1.0
+  ],
+  "source_sha256": {
+    "comparators/methodes/ccca_fgm_method.py": "8d223d9f3b1f9c5f99f3dc17f6b37f3796dead969e44e432375faf769a475b16",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "experiments/exp4/benchmark_utils.py": "5dc178e60d772211c8812e302b0c83bc8a159d432f678b264fc61000bcebb0d4",
+    "experiments/exp4/run_exp5_theta_sensitivity.py": "1bf3038dd43d0c7c9e7c6e409b3ccee16480036831fb2a4d2f7f96f8d4e377b0"
+  },
+  "notebook_sha256": "e2d4dd67d987ac5b93930b4c9bb405c8881c3dabcd1dfe6f42b6ad5af2d9e2a1"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "retained_runs": 5,
+  "weaker_seeds": [
+    1,
+    4
+  ],
+  "original_checkpoint_records": 50,
+  "all_selected_at": 1000,
+  "conditioning_scope": "Selected separator only; historical time series of matrices and gradients were not retained.",
+  "log_precision": "Values parsed at their original printed precision.",
+  "csv_sha256": "bf77b31a5a0efb23281b7967898517edb41b057a04f43b0ce2e9f17cd18332f9",
+  "log_sha256": "a77eced190969996fb7aa2b12a8fc4fb640194c87df2d0cd2891f8f862967d54"
+}

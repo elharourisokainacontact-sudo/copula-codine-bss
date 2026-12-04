@@ -1,0 +1,12 @@
+{
+  "stopped": true,
+  "runs": [
+    {
+      "N": 1000,
+      "seed": 0,
+      "dtype": "float64",
+      "status": "process_failed",
+      "returncode": 4294967295
+    }
+  ]
+}

@@ -1,0 +1,336 @@
+{
+  "T1": {
+    "number": "1",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:operation_counts",
+    "reference": "analysis/reference_tables/T1.tex"
+  },
+  "T2": {
+    "number": "2",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:r2_methodology",
+    "reference": "analysis/reference_tables/T2.tex"
+  },
+  "T3": {
+    "number": "3",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:numerical_design",
+    "reference": "analysis/reference_tables/T3.tex"
+  },
+  "T4": {
+    "number": "4",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:source_library",
+    "reference": "analysis/reference_tables/T4.tex"
+  },
+  "T5": {
+    "number": "5",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:baseline_hyperparameters",
+    "reference": "analysis/reference_tables/T5.tex"
+  },
+  "T6": {
+    "number": "6",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:r2_consolidated_protocol",
+    "reference": "analysis/reference_tables/T6.tex"
+  },
+  "T7": {
+    "number": "7",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp0_gradient",
+    "reference": "analysis/reference_tables/T7.tex"
+  },
+  "T8": {
+    "number": "8",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp1_independent",
+    "reference": "analysis/reference_tables/T8.tex"
+  },
+  "T9": {
+    "number": "9",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp2_dependent",
+    "reference": "analysis/reference_tables/T9.tex"
+  },
+  "F1": {
+    "number": "1",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:runtime_diagnostics"
+  },
+  "T10": {
+    "number": "10",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp3_scalability",
+    "reference": "analysis/reference_tables/T10.tex"
+  },
+  "F2": {
+    "number": "2",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:r2_anytime"
+  },
+  "T11": {
+    "number": "11",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:r2_budgets",
+    "reference": "analysis/reference_tables/T11.tex"
+  },
+  "F3": {
+    "number": "3",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:c7_scaling"
+  },
+  "T12": {
+    "number": "12",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp4_theta",
+    "reference": "analysis/reference_tables/T12.tex"
+  },
+  "F4": {
+    "number": "4",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:exp4_dependence_snr"
+  },
+  "T13": {
+    "number": "13",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp5_multicopula",
+    "reference": "analysis/reference_tables/T13.tex"
+  },
+  "T14": {
+    "number": "14",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp5_paired_snr",
+    "reference": "analysis/reference_tables/T14.tex"
+  },
+  "F5": {
+    "number": "5",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:exp5_multicopula"
+  },
+  "T15": {
+    "number": "15",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:exp6_gumbel_fixed_tau",
+    "reference": "analysis/reference_tables/T15.tex"
+  },
+  "F6": {
+    "number": "6",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:exp6_dimension_resources"
+  },
+  "F7": {
+    "number": "7",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:d8_optimization"
+  },
+  "T16": {
+    "number": "16",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:external_copula_validation",
+    "reference": "analysis/reference_tables/T16.tex"
+  },
+  "F8": {
+    "number": "8",
+    "kind": "figure",
+    "scope": "main",
+    "label": "fig:copula_diagnostics"
+  },
+  "T17": {
+    "number": "17",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:smoothing_sensitivity",
+    "reference": "analysis/reference_tables/T17.tex"
+  },
+  "T18": {
+    "number": "18",
+    "kind": "table",
+    "scope": "main",
+    "label": "tab:r2_failure_rates",
+    "reference": "analysis/reference_tables/T18.tex"
+  },
+  "TS1": {
+    "number": "S1",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:amari_seed_values",
+    "reference": "analysis/reference_tables/TS1.tex"
+  },
+  "TS2": {
+    "number": "S2",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:mse_seed_values",
+    "reference": "analysis/reference_tables/TS2.tex"
+  },
+  "TS3": {
+    "number": "S3",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:resource_work",
+    "reference": "analysis/reference_tables/TS3.tex"
+  },
+  "TS4": {
+    "number": "S4",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:resource_timing",
+    "reference": "analysis/reference_tables/TS4.tex"
+  },
+  "TS5": {
+    "number": "S5",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:resource_memory",
+    "reference": "analysis/reference_tables/TS5.tex"
+  },
+  "TS6": {
+    "number": "S6",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:keziou_precision_resources",
+    "reference": "analysis/reference_tables/TS6.tex"
+  },
+  "TS7": {
+    "number": "S7",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:codine_precision_control",
+    "reference": "analysis/reference_tables/TS7.tex"
+  },
+  "TS8": {
+    "number": "S8",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:ccca_precision",
+    "reference": "analysis/reference_tables/TS8.tex"
+  },
+  "TS9": {
+    "number": "S9",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:ccca_precision_exp6",
+    "reference": "analysis/reference_tables/TS9.tex"
+  },
+  "TS10": {
+    "number": "S10",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:ccca_budget",
+    "reference": "analysis/reference_tables/TS10.tex"
+  },
+  "TS11": {
+    "number": "S11",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:exp6_gumbel_validation",
+    "reference": "analysis/reference_tables/TS11.tex"
+  },
+  "TS12": {
+    "number": "S12",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:exp6_same_session",
+    "reference": "analysis/reference_tables/TS12.tex"
+  },
+  "TS13": {
+    "number": "S13",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:exp6_paired",
+    "reference": "analysis/reference_tables/TS13.tex"
+  },
+  "TS14": {
+    "number": "S14",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:exp6_budget",
+    "reference": "analysis/reference_tables/TS14.tex"
+  },
+  "TS15": {
+    "number": "S15",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:r2_profile",
+    "reference": "analysis/reference_tables/TS15.tex"
+  },
+  "TS16": {
+    "number": "S16",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:instrumented_flops",
+    "reference": "analysis/reference_tables/TS16.tex"
+  },
+  "TS17": {
+    "number": "S17",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:instrumented_operator_times",
+    "reference": "analysis/reference_tables/TS17.tex"
+  },
+  "TS18": {
+    "number": "S18",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:comparator_flops",
+    "reference": "analysis/reference_tables/TS18.tex"
+  },
+  "TS19": {
+    "number": "S19",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:r2_raw_aligned",
+    "reference": "analysis/reference_tables/TS19.tex"
+  },
+  "TS20": {
+    "number": "S20",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:r2_scaling",
+    "reference": "analysis/reference_tables/TS20.tex"
+  },
+  "TS21": {
+    "number": "S21",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:sup_stationarity",
+    "reference": "analysis/reference_tables/TS21.tex"
+  },
+  "FS1": {
+    "number": "S1",
+    "kind": "figure",
+    "scope": "supplement",
+    "label": "fig:sup_stationarity"
+  },
+  "TS22": {
+    "number": "S22",
+    "kind": "table",
+    "scope": "supplement",
+    "label": "tab:exp5_profiles",
+    "reference": "analysis/reference_tables/TS22.tex"
+  }
+}

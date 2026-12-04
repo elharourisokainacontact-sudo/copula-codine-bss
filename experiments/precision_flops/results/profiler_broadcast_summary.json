@@ -1,0 +1,26 @@
+[
+  {
+    "method": "keziou_float64",
+    "shape_groups_with_difference": 1,
+    "arithmetic_not_attributed_within_add_mul": 240000,
+    "all_match_first_input_size": true
+  },
+  {
+    "method": "keziou_float32",
+    "shape_groups_with_difference": 1,
+    "arithmetic_not_attributed_within_add_mul": 240000,
+    "all_match_first_input_size": true
+  },
+  {
+    "method": "ccca_float64",
+    "shape_groups_with_difference": 6,
+    "arithmetic_not_attributed_within_add_mul": 24007998000,
+    "all_match_first_input_size": true
+  },
+  {
+    "method": "ccca_float32",
+    "shape_groups_with_difference": 6,
+    "arithmetic_not_attributed_within_add_mul": 24007998000,
+    "all_match_first_input_size": true
+  }
+]

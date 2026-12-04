@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Keziou precision comparison over five paired seeds:
+total-call time (mean \(\pm\) SD), peak CUDA tensor allocation
+(maximum across runs, decimal GB), and maximum absolute paired SNR difference.}}
+\label{tab:keziou_precision_resources}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{rrrrrr}
+\toprule
+\(N\) & \multicolumn{2}{c}{Total time (s)} &
+\multicolumn{2}{c}{Peak CUDA memory (GB)} &
+\(\max_s|\Delta\mathrm{SNR}_s|\) (dB) \\
+& float64 (article) & float32 & float64 & float32 & \\
+\midrule
+1000 & \(0.555\pm0.094\) & \(0.232\pm0.015\) & 0.122 & 0.067 & \(6.31\times10^{-6}\) \\
+2000 & \(1.531\pm0.066\) & \(0.589\pm0.008\) & 0.461 & 0.238 & \(5.87\times10^{-6}\) \\
+5000 & \(8.893\pm0.062\) & \(3.289\pm0.138\) & 2.812 & 1.413 & \(1.39\times10^{-5}\) \\
+7000 & \(56.307\pm25.408\) & \(6.305\pm0.006\) & 5.500 & 2.754 & \(1.81\times10^{-5}\) \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Timing decomposition (seconds, mean and
+sample standard deviation over five paired seeds).
+Total time is used in Table~10 of the main article.
+Internal loop times include method-specific diagnostics
+and do not represent isolated GPU kernel execution time.}
+\label{tab:resource_timing}
+\begin{tabular}{rlrr}
+\toprule
+\(N\) & Method & Total & Internal loop \\
+\midrule
+1000 & Copula-CODINE BSS & \(29.133\pm2.565\) & \(27.693\pm2.483\) \\
+1000 & Keziou & \(0.555\pm0.094\) & \(0.514\pm0.061\) \\
+\revtwo{1000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{\(5.352\pm0.252\)} & \revtwo{\(4.455\pm0.236\)} \\
+2000 & Copula-CODINE BSS & \(29.095\pm1.593\) & \(27.737\pm1.502\) \\
+2000 & Keziou & \(1.531\pm0.066\) & \(1.509\pm0.065\) \\
+\revtwo{2000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{\(14.510\pm0.473\)} & \revtwo{\(13.554\pm0.359\)} \\
+5000 & Copula-CODINE BSS & \(30.143\pm1.292\) & \(28.780\pm1.390\) \\
+5000 & Keziou & \(8.893\pm0.062\) & \(8.866\pm0.059\) \\
+\revtwo{5000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{\(76.306\pm0.415\)} & \revtwo{\(75.409\pm0.452\)} \\
+7000 & Copula-CODINE BSS & \(30.522\pm0.758\) & \(29.055\pm0.820\) \\
+7000 & Keziou & \(56.307\pm25.408\) & \(56.282\pm25.408\) \\
+\revtwo{7000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{\(147.578\pm1.109\)} & \revtwo{\(146.742\pm1.111\)} \\
+\bottomrule
+\end{tabular}
+\end{table}

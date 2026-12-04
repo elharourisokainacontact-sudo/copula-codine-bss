@@ -1,0 +1,312 @@
+{
+  "case_id": "exp6_d2_n20000_seed1",
+  "experiment": 6,
+  "D": 2,
+  "N": 20000,
+  "seed": 1,
+  "precision": 64,
+  "Method": "Copula-CODINE float64",
+  "status": "completed",
+  "pid": 12960,
+  "metric_version": "centered-reference-ls-v1",
+  "config": {
+    "n_samples": 20000,
+    "batch_size": 1024,
+    "num_epochs": 1000,
+    "lr_t": 0.001,
+    "lr_b": 0.001,
+    "milestones": [
+      700
+    ],
+    "lr_gamma": 0.1,
+    "hidden_dim": 128,
+    "eval_every": 100,
+    "seed": 1,
+    "use_whitening": true,
+    "orthogonalize_b": false,
+    "use_rotation_parameterization": false,
+    "t_steps_per_epoch": 3,
+    "b_grad_ema_decay": 0.9,
+    "b_eval_ema_decay": 0.96,
+    "plot_smoothing_alpha": 0.2,
+    "checkpoint_selection": "target_mmd_plateau",
+    "checkpoint_min_epoch": 200,
+    "checkpoint_mmd_max_samples": 1024,
+    "checkpoint_mmd_rel_tolerance": 0.25,
+    "initial_demixing": "identity",
+    "fastica_algorithm": "parallel",
+    "fastica_fun": "logcosh",
+    "fastica_max_iter": 5000,
+    "fastica_tol": 0.0001
+  },
+  "pairing": {
+    "status": "verified",
+    "archived_S_bitwise": true,
+    "archived_A_bitwise": true,
+    "original_X_not_retained": true,
+    "X_from_original_generator": true,
+    "published_metadata_gaps": {
+      "empirical_tau_mean": 0.0,
+      "mixing_condition_number": 0.0
+    },
+    "metadata_tolerance": 1e-09,
+    "ccca_D2_check": "A6 metadata pairing; no archived X hash"
+  },
+  "input_sha256": "ba0d27db2804f5a788212ed8d40d19ea3ca771c11491d9b1461317d21b3730fd",
+  "cuda_baseline": {
+    "allocated": 8519680,
+    "reserved": 20971520,
+    "driver_free": 4638900224,
+    "driver_total": 6442123264
+  },
+  "environment": {
+    "python": "3.10.4",
+    "torch": "2.5.1+cu118",
+    "numpy": "1.23.5",
+    "cuda": "11.8",
+    "gpu": "NVIDIA GeForce RTX 2060",
+    "threads": 6,
+    "allow_tf32": false
+  },
+  "target_size": 20000,
+  "target_family": "gumbel",
+  "target_param": 1.4285714285714286,
+  "time_total(s)": 40.466837999993004,
+  "peak_cuda_allocated_bytes": 60842496,
+  "peak_cuda_reserved_bytes": 98566144,
+  "dtype_audit": {
+    "training_or_target_data": "torch.float64",
+    "pseudo_observations": "torch.float64",
+    "target_batch": "torch.float64",
+    "critic_parameters": "torch.float64",
+    "objective": "torch.float64",
+    "critic_updates_gradient": "torch.float64",
+    "critic_updates_step": "torch.float32",
+    "critic_updates_exp_avg": "torch.float64",
+    "critic_updates_exp_avg_sq": "torch.float64",
+    "separator": "torch.float64",
+    "explicit_gradient": "torch.float64",
+    "separator_updates_gradient": "torch.float64",
+    "separator_updates_step": "torch.float32",
+    "separator_updates_exp_avg": "torch.float64",
+    "separator_updates_exp_avg_sq": "torch.float64"
+  },
+  "counts": {
+    "batch_calls": 7000,
+    "critic_updates": 3000,
+    "separator_updates": 1000
+  },
+  "initial_weights_sha256": "f00fe78818248745b7b10cf4dee1c7f3ecf4ac56a1b0a9b54b606f77079af172",
+  "SNR(dB)": 32.86957464748678,
+  "|r|": 0.9996498952435133,
+  "MSE": 0.000700031074173527,
+  "Amari": 0.027196737514706776,
+  "perm": [
+    0,
+    1
+  ],
+  "per_source": [
+    {
+      "variance": 0.999999999999986,
+      "mse": 0.0011725830758197392,
+      "abs_corr": 0.9994135364923672,
+      "snr_db": 29.308563783851742,
+      "beta": 0.9994135364929371,
+      "mse_identity": 0.0011725830758197832,
+      "estimate_variance": 0.9999999999988457
+    },
+    {
+      "variance": 0.9999999999999656,
+      "mse": 0.00022747907252731466,
+      "abs_corr": 0.9998862539946594,
+      "snr_db": 36.43058551112182,
+      "beta": 0.9998862539951106,
+      "mse_identity": 0.0002274790725275066,
+      "estimate_variance": 0.9999999999990636
+    }
+  ],
+  "signs": [
+    1,
+    1
+  ],
+  "time_core(s)": 38.71349160000682,
+  "selected_epoch": 1000,
+  "selected_target_mmd2": 0.0029841528046472554,
+  "selection_rule": "latest checkpoint on target-copula MMD plateau",
+  "stop_reason": "fixed_update_budget",
+  "target_pool_sha256": "6bc08467d290ec5b02f07e624b983c3feab81f9068c36a13a78276d0a5605544",
+  "source_copula_family": "gumbel",
+  "source_copula_param_name": "theta",
+  "source_copula_param": 1.4285714285714286,
+  "source_copula_kendall_tau": 0.30000000000000004,
+  "mixing_condition_number": 1.2255864891045705,
+  "empirical_tau_mean": 0.30435092754637727,
+  "empirical_tau_std_pairs": 0.0,
+  "empirical_tau_min": 0.30435092754637727,
+  "empirical_tau_max": 0.30435092754637727,
+  "meta.metric_version": "centered-reference-ls-v1",
+  "source_1.variance": 0.999999999999986,
+  "source_1.mse": 0.0011725830758197392,
+  "source_1.abs_corr": 0.9994135364923672,
+  "source_1.snr_db": 29.308563783851742,
+  "source_1.beta": 0.9994135364929371,
+  "source_1.mse_identity": 0.0011725830758197832,
+  "source_1.estimate_variance": 0.9999999999988457,
+  "source_1.estimated_column": 0,
+  "source_2.variance": 0.9999999999999656,
+  "source_2.mse": 0.00022747907252731466,
+  "source_2.abs_corr": 0.9998862539946594,
+  "source_2.snr_db": 36.43058551112182,
+  "source_2.beta": 0.9998862539951106,
+  "source_2.mse_identity": 0.0002274790725275066,
+  "source_2.estimate_variance": 0.9999999999990636,
+  "source_2.estimated_column": 1,
+  "process_returncode": 0,
+  "process_wall_seconds": 48.417320699983975,
+  "pairing_details": {
+    "status": "verified",
+    "X_origin": "Regenerated with historical make_scenario, frozen locally, then loaded from that new NPZ for training; not read from a historical X archive.",
+    "generator": "@repo/experiments/exp6/run_exp4_gumbel_tau_dimensionality.py",
+    "generator_sha256": "eea2ceefd021dcf77a347d0a6a5f7fd938403dee54811f82f2bfb14adbdd55ac",
+    "fresh_regeneration_matches_frozen_arrays_bitwise": true,
+    "X_max_abs_difference_fresh_vs_frozen": 0.0,
+    "published_S_bitwise": true,
+    "published_A_bitwise": true,
+    "published_metadata_gaps": {
+      "empirical_tau_mean": 0.0,
+      "mixing_condition_number": 0.0
+    },
+    "published_metadata_tolerance": 1e-09,
+    "published_evaluation_artifact_contains_X": false,
+    "X_archived_comparison_available": false,
+    "X_archive_comparisons": [],
+    "X_archive_gap_explanation": "Not measurable: no matching historical X array found in the inspected project NPZ archives. A zero fresh-versus-frozen gap is not evidence of a zero gap against unretained historical X.",
+    "inventory_file": "validation/archive_x_inventory.json",
+    "inventory_npz_scanned": 3298
+  },
+  "published_float32_same_seed": {
+    "D": 2,
+    "seed": 1,
+    "N": 20000,
+    "source_csv": "@repo/artifacts/metrics/revision_20260917/experience_4/outputs/exp4_gumbel_tau030_runs.csv",
+    "source_sha256": "bf77b31a5a0efb23281b7967898517edb41b057a04f43b0ce2e9f17cd18332f9",
+    "SNR(dB)": 36.00381705892189,
+    "|r|": 0.9997707928408464,
+    "MSE": 0.0004583249963038291,
+    "Amari": 0.020757455213137016,
+    "time_total(s)": 31.747828599996865
+  },
+  "checkpoint_selection_details": {
+    "rule": "latest checkpoint on target-copula MMD plateau",
+    "eligible_epoch_min": 200,
+    "eligible_epochs": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "minimum_eligible_mmd2": 0.002901267011271136,
+    "minimum_mmd2_epochs": [
+      200
+    ],
+    "plateau_multiplier": 1.25,
+    "plateau_threshold_mmd2": 0.00362658376408892,
+    "admissible_epochs": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "selected_epoch": 1000,
+    "selected_mmd2": 0.0029841528046472554,
+    "earlier_admissible": true,
+    "earlier_admissible_epochs": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "selection_uses_reference_sources": false,
+    "reason": "Epoch 1000 is the latest eligible checkpoint with target MMD2 <= 0.0036265837640889198 (1.25 times the eligible minimum 0.0029012670112711358). Earlier admissible epochs: [200, 300, 400, 500, 600, 700, 800, 900]. The rule chooses the latest admissible epoch, not the smallest MMD2 or the highest SNR.",
+    "checkpoints": [
+      {
+        "epoch": 100,
+        "mmd2": 0.004764497591869699,
+        "eligible": false,
+        "within_plateau": false
+      },
+      {
+        "epoch": 200,
+        "mmd2": 0.002901267011271136,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 300,
+        "mmd2": 0.002906509494444043,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 400,
+        "mmd2": 0.0030427743999859036,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 500,
+        "mmd2": 0.0029694775468915857,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 600,
+        "mmd2": 0.0029321423764745447,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 700,
+        "mmd2": 0.002966604282176988,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 800,
+        "mmd2": 0.0029261969659095666,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 900,
+        "mmd2": 0.0029660596419296414,
+        "eligible": true,
+        "within_plateau": true
+      },
+      {
+        "epoch": 1000,
+        "mmd2": 0.0029841528046472554,
+        "eligible": true,
+        "within_plateau": true
+      }
+    ]
+  },
+  "paired_float64_minus_float32_snr_db": -3.1342424114351104,
+  "paired_time_ratio_float64_over_float32": 1.2746332516106944,
+  "paired_time_ratio_note": "Float32 time is historical, measured in another session; no precision-effect inference.",
+  "time_total_s": 40.466837999993004
+}

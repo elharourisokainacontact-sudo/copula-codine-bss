@@ -1,0 +1,12 @@
+{
+  "unit_tests_passed": 17,
+  "historical_csv_hashes_unchanged": 79,
+  "numerical_runs_validated": 325,
+  "source_evaluations_validated": 740,
+  "pdf_pages": 23,
+  "pdf_visual_review": "passed",
+  "latex_overfull_boxes": 0,
+  "undefined_references": 0,
+  "pdf_sha256": "84b17e9ea83f203c4f6096a7168776a1c6187ecff294b08fcd0f0be589a7eb81",
+  "tex_sha256": "e45bd434e75624664b0578a05b111e24dc3ee862fbcae8c82cebc68b97ef8a04"
+}

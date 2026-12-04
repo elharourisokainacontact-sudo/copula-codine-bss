@@ -1,0 +1,134 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Sample-size scalability in the dependent two-source FGM benchmark.
+Values are reported as mean \(\pm\) standard deviation over five random seeds.
+Within each sample size, the best mean value for each metric is shown in bold. \revisiontext{Comparator times use the synchronized, isolated-process protocol in \revtwo{Supplementary Section~S2.2}.} \revtwo{The reported CCCA runtimes also include approximately
+1~s of overhead associated with module loading, as documented
+in Supplementary Section~S2.2.} }
+\label{tab:exp3_scalability}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{clccccc}
+\toprule
+\textbf{\(N\)} &
+\textbf{Method} &
+\textbf{SNR (dB)} &
+\(\boldsymbol{|r|}\) &
+\textbf{MSE} &
+\textbf{Amari index} &
+\textbf{Time (s)} \\
+\midrule
+1000 &
+Copula-CODINE BSS &
+\revisiontext{\(\mathbf{35.50\pm10.01}\)} &
+\revtwo{\(0.999181\pm0.000394\)} &
+\revtwo{\(1.64\times 10^{-3}\pm7.87\times 10^{-4}\)} &
+\(\mathbf{0.0346\pm0.0114}\) &
+\revisiontext{\(29.13\pm2.56\)} \\
+
+1000 &
+Keziou 2014 &
+\revisiontext{\(25.27\pm1.98\)} &
+\revisiontext{\(0.998125\pm0.000528\)} &
+\revisiontext{\(3.75\times 10^{-3}\pm1.05\times 10^{-3}\)} &
+\(0.0617\pm0.0093\) &
+\revisiontext{\(\mathbf{0.555\pm0.094}\)} \\
+
+\revtwo{1000} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(30.07\pm1.76\)} &
+\revtwo{\(\mathbf{0.999222\pm0.000238}\)} &
+\revtwo{\(\mathbf{1.56\times 10^{-3}\pm4.75\times 10^{-4}}\)} &
+\revtwo{\(0.038064\pm0.005432\)} &
+\revtwo{\(5.35\pm0.25\)} \\
+
+
+
+\midrule
+
+2000 &
+Copula-CODINE BSS &
+\revisiontext{\(\mathbf{41.78\pm10.72}\)} &
+\revtwo{\(0.999691\pm0.000446\)} &
+\revtwo{\(6.18\times 10^{-4}\pm8.91\times 10^{-4}\)} &
+\(\mathbf{0.0179\pm0.0181}\) &
+\revisiontext{\(29.09\pm1.59\)} \\
+
+2000 &
+Keziou 2014 &
+\(33.10\pm6.09\) &
+\revisiontext{\(0.999494\pm0.000309\)} &
+\revisiontext{\(1.01\times 10^{-3}\pm6.17\times 10^{-4}\)} &
+\(0.0305\pm0.0110\) &
+\revtwo{\(\mathbf{1.53\pm0.07}\)} \\
+
+\revtwo{2000} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(36.98\pm7.08\)} &
+\revtwo{\(\mathbf{0.999735\pm0.000303}\)} &
+\revtwo{\(\mathbf{5.30\times 10^{-4}\pm6.05\times 10^{-4}}\)} &
+\revtwo{\(0.020337\pm0.012897\)} &
+\revtwo{\(14.51\pm0.47\)} \\
+
+
+
+\midrule
+
+5000 &
+Copula-CODINE BSS &
+\revtwo{\(40.73\pm5.92\)} &
+\revisiontext{\(\mathbf{0.999901\pm0.000135}\)} &
+\(\mathbf{1.99\times 10^{-4}\pm2.71\times 10^{-4}}\) &
+\(\mathbf{0.0120\pm0.0089}\) &
+\revisiontext{\(30.14\pm1.29\)} \\
+
+5000 &
+Keziou 2014 &
+\(37.30\pm7.65\) &
+\revisiontext{\(0.999790\pm0.000176\)} &
+\revisiontext{\(4.20\times 10^{-4}\pm3.51\times 10^{-4}\)} &
+\(0.0188\pm0.0110\) &
+\revisiontext{\(\mathbf{8.89\pm0.06}\)} \\
+
+\revtwo{5000} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(\mathbf{42.54\pm13.09}\)} &
+\revtwo{\(0.999852\pm0.000147\)} &
+\revtwo{\(2.97\times 10^{-4}\pm2.93\times 10^{-4}\)} &
+\revtwo{\(0.014471\pm0.011467\)} &
+\revtwo{\(76.31\pm0.41\)} \\
+
+
+
+\midrule
+
+7000 &
+Copula-CODINE BSS &
+\revisiontext{\(36.02\pm11.83\)} &
+\revisiontext{\(0.999270\pm0.000920\)} &
+\(1.46\times 10^{-3}\pm1.84\times 10^{-3}\) &
+\(0.0306\pm0.0279\) &
+\revtwo{\(\mathbf{30.52\pm0.76}\)} \\
+
+7000 &
+Keziou 2014 &
+\revtwo{\(39.90\pm5.56\)} &
+\revtwo{\(0.999887\pm0.000104\)} &
+\revtwo{\(2.27\times 10^{-4}\pm2.08\times 10^{-4}\)} &
+\revtwo{\(0.0134\pm0.0078\)} &
+\revisiontext{\(56.31\pm25.41\)} \\
+
+\revtwo{7000} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(\mathbf{43.37\pm4.85}\)} &
+\revtwo{\(\mathbf{0.999941\pm0.000044}\)} &
+\revtwo{\(\mathbf{1.18\times 10^{-4}\pm8.73\times 10^{-5}}\)} &
+\revtwo{\(\mathbf{0.009551\pm0.004205}\)} &
+\revtwo{\(147.58\pm1.11\)} \\
+
+
+\bottomrule
+\end{tabular}}
+\end{table}

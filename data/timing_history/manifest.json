@@ -1,0 +1,32 @@
+{
+  "purpose": "Historical Exp. 5 timing provenance for response R3.2; not replacements for current comparator results.",
+  "files": [
+    {
+      "file": "exp5_original_runs.csv",
+      "original_project_path": "experience_6/outputs/exp6_multi_copula_runs.csv",
+      "sha256": "7c070a8545c60245b74df607d15c3c5122241f65728051f136aa793baf8364f8",
+      "bytes": 112254,
+      "total_rows": 180,
+      "selected_method": "Copula-CODINE BSS",
+      "selected_rows": 60,
+      "mean_time_total_s": 31.95540576333151
+    },
+    {
+      "file": "exp5_rerun_20260917.csv",
+      "original_project_path": "audit_metrics/revision_20260917/experience_6/outputs/exp6_multi_copula_runs.csv",
+      "sha256": "8f90335992e23abdc4810d0f0693ab1897da3c186dbacbae8cb8ff5aadc8b69e",
+      "bytes": 185353,
+      "total_rows": 120,
+      "selected_method": "Copula-CODINE BSS",
+      "selected_rows": 60,
+      "mean_time_total_s": 26.2052236350098
+    }
+  ],
+  "pairing_keys": [
+    "source_copula_family",
+    "source_profile",
+    "seed"
+  ],
+  "paired_runs": 60,
+  "paired_timing_sha256": "66bab1d5605c3667c150b995c70f5c60357513a4043f55ff81448aecac5705e1"
+}

@@ -1,0 +1,151 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Sensitivity to the FGM dependence strength. Values are reported as
+mean \(\pm\) standard deviation over five random seeds for each dependence
+level. Within each dependence level, the best mean value for each metric is
+shown in bold. }
+\label{tab:exp4_theta}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{clccccc}
+\toprule
+\(\boldsymbol{\theta/\theta_{\max}}\) &
+\textbf{Method} &
+\textbf{SNR (dB)} &
+\(\boldsymbol{|r|}\) &
+\textbf{MSE} &
+\textbf{Amari index} &
+\textbf{Time (s)} \\
+\midrule
+0.00 &
+Copula-CODINE BSS &
+\(37.97\pm4.79\) &
+\revisiontext{\(0.999787\pm0.000145\)} &
+\(4.26\times 10^{-4}\pm2.89\times 10^{-4}\) &
+\(0.0173\pm0.0074\) &
+\revisiontext{\(29.15\pm1.49\)} \\
+
+0.00 &
+Keziou 2014 &
+\revtwo{\(42.17\pm8.32\)} &
+\revtwo{\(0.999923\pm0.000049\)} &
+\revtwo{\(1.54\times 10^{-4}\pm9.83\times 10^{-5}\)} &
+\revtwo{\(0.0108\pm0.0053\)} &
+\revisiontext{\(\mathbf{5.64\pm0.02}\)} \\
+
+\revtwo{0.00} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(\mathbf{42.22\pm4.62}\)} &
+\revtwo{\(\mathbf{0.999946\pm0.000030}\)} &
+\revtwo{\(\mathbf{1.08\times 10^{-4}\pm6.10\times 10^{-5}}\)} &
+\revtwo{\(\mathbf{0.009313\pm0.003065}\)} &
+\revtwo{\(49.92\pm0.08\)} \\
+
+\midrule
+
+0.40 &
+Copula-CODINE BSS &
+\revisiontext{\(40.57\pm6.37\)} &
+\revisiontext{\(0.999832\pm0.000135\)} &
+\(3.36\times 10^{-4}\pm2.70\times 10^{-4}\) &
+\(0.0147\pm0.0069\) &
+\revisiontext{\(28.55\pm1.28\)} \\
+
+0.40 &
+Keziou 2014 &
+\revtwo{\(41.41\pm7.22\)} &
+\revtwo{\(0.999893\pm0.000108\)} &
+\revtwo{\(2.14\times 10^{-4}\pm2.15\times 10^{-4}\)} &
+\revtwo{\(0.0118\pm0.0077\)} &
+\revisiontext{\(\mathbf{5.65\pm0.03}\)} \\
+
+\revtwo{0.40} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(\mathbf{47.88\pm8.54}\)} &
+\revtwo{\(\mathbf{0.999960\pm0.000057}\)} &
+\revtwo{\(\mathbf{8.10\times 10^{-5}\pm1.13\times 10^{-4}}\)} &
+\revtwo{\(\mathbf{0.006694\pm0.005492}\)} &
+\revtwo{\(50.04\pm0.03\)} \\
+
+\midrule
+
+0.80 &
+Copula-CODINE BSS &
+\revtwo{\(37.87\pm6.49\)} &
+\revtwo{\(0.999805\pm0.000193\)} &
+\revtwo{\(3.90\times 10^{-4}\pm3.86\times 10^{-4}\)} &
+\revtwo{\(0.0171\pm0.0105\)} &
+\revisiontext{\(26.34\pm1.66\)} \\
+
+0.80 &
+Keziou 2014 &
+\revisiontext{\(37.81\pm6.77\)} &
+\revisiontext{\(0.999787\pm0.000255\)} &
+\revisiontext{\(4.25\times 10^{-4}\pm5.10\times 10^{-4}\)} &
+\(0.0175\pm0.0128\) &
+\revisiontext{\(\mathbf{5.61\pm0.01}\)} \\
+
+\revtwo{0.80} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(\mathbf{40.17\pm5.26}\)} &
+\revtwo{\(\mathbf{0.999905\pm0.000081}\)} &
+\revtwo{\(\mathbf{1.89\times 10^{-4}\pm1.63\times 10^{-4}}\)} &
+\revtwo{\(\mathbf{0.012512\pm0.006502}\)} &
+\revtwo{\(50.12\pm0.03\)} \\
+
+\midrule
+
+0.95 &
+Copula-CODINE BSS &
+\(\mathbf{42.64\pm7.98}\) &
+\revisiontext{\(\mathbf{0.999852\pm0.000152}\)} &
+\(\mathbf{2.96\times 10^{-4}\pm3.04\times 10^{-4}}\) &
+\(\mathbf{0.0137\pm0.0089}\) &
+\revisiontext{\(28.87\pm1.54\)} \\
+
+0.95 &
+Keziou 2014 &
+\revisiontext{\(30.53\pm5.77\)} &
+\revisiontext{\(0.999137\pm0.001003\)} &
+\revisiontext{\(1.72\times 10^{-3}\pm2.00\times 10^{-3}\)} &
+\(0.0376\pm0.0238\) &
+\revisiontext{\(\mathbf{5.65\pm0.04}\)} \\
+
+\revtwo{0.95} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(34.01\pm6.42\)} &
+\revtwo{\(0.999602\pm0.000358\)} &
+\revtwo{\(7.96\times 10^{-4}\pm7.15\times 10^{-4}\)} &
+\revtwo{\(0.025773\pm0.014654\)} &
+\revtwo{\(50.17\pm0.07\)} \\
+
+\midrule
+
+1.00 &
+Copula-CODINE BSS &
+\(\mathbf{41.74\pm9.90}\) &
+\revisiontext{\(\mathbf{0.999873\pm0.000111}\)} &
+\(\mathbf{2.54\times 10^{-4}\pm2.23\times 10^{-4}}\) &
+\(\mathbf{0.0136\pm0.0091}\) &
+\revisiontext{\(27.89\pm1.64\)} \\
+
+1.00 &
+Keziou 2014 &
+\revisiontext{\(32.44\pm7.47\)} &
+\revisiontext{\(0.999135\pm0.001310\)} &
+\revisiontext{\(1.73\times 10^{-3}\pm2.62\times 10^{-3}\)} &
+\(0.0356\pm0.0283\) &
+\revisiontext{\(\mathbf{5.63\pm0.01}\)} \\
+
+\revtwo{1.00} &
+\revtwo{CCCA (known \(\theta\))} &
+\revtwo{\(36.87\pm4.12\)} &
+\revtwo{\(0.999813\pm0.000125\)} &
+\revtwo{\(3.73\times 10^{-4}\pm2.51\times 10^{-4}\)} &
+\revtwo{\(0.018522\pm0.007170\)} &
+\revtwo{\(50.20\pm0.05\)} \\
+\bottomrule
+\end{tabular}}
+\end{table}

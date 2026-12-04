@@ -1,0 +1,168 @@
+{
+  "passed": true,
+  "grid_results": [
+    {
+      "D": 2,
+      "theta": 1,
+      "n": 121,
+      "density": {
+        "max_abs": 0.0,
+        "max_rel": 0.0,
+        "passed": true,
+        "max_scaled": 0.0
+      }
+    },
+    {
+      "D": 3,
+      "theta": 1,
+      "n": 1331,
+      "density": {
+        "max_abs": 0.0,
+        "max_rel": 0.0,
+        "passed": true,
+        "max_scaled": 0.0
+      },
+      "score": {
+        "max_abs": 4.96375493445025e-47,
+        "max_rel": 1.0,
+        "passed": true,
+        "max_scaled": 4.9637549344502496e-39
+      }
+    },
+    {
+      "D": 2,
+      "theta": 1.4285714285714286,
+      "n": 121,
+      "density": {
+        "max_abs": 0.0003662109375,
+        "max_rel": 1.3802883824365542e-14,
+        "passed": true,
+        "max_scaled": 1.313886215517558e-05
+      }
+    },
+    {
+      "D": 3,
+      "theta": 1.4285714285714286,
+      "n": 1331,
+      "density": {
+        "max_abs": 369098752.0,
+        "max_rel": 2.3283650109306667e-14,
+        "passed": true,
+        "max_scaled": 2.210841198911695e-05
+      },
+      "score": {
+        "max_abs": 0.00060272216796875,
+        "max_rel": 8.840675927831582e-13,
+        "passed": true,
+        "max_scaled": 4.420222883432199e-05
+      }
+    },
+    {
+      "D": 2,
+      "theta": 2,
+      "n": 121,
+      "density": {
+        "max_abs": 0.00115966796875,
+        "max_rel": 1.5697636282323762e-14,
+        "passed": true,
+        "max_scaled": 1.5697627553687485e-05
+      }
+    },
+    {
+      "D": 3,
+      "theta": 2,
+      "n": 1331,
+      "density": {
+        "max_abs": 1342177280.0,
+        "max_rel": 2.9734465128951224e-14,
+        "passed": true,
+        "max_scaled": 2.0165400292407522e-05
+      },
+      "score": {
+        "max_abs": 0.000732421875,
+        "max_rel": 2.4151923479891883e-13,
+        "passed": true,
+        "max_scaled": 1.207596173122054e-05
+      }
+    },
+    {
+      "D": 2,
+      "theta": 5,
+      "n": 121,
+      "density": {
+        "max_abs": 0.003173828125,
+        "max_rel": 2.9371389013414953e-14,
+        "passed": true,
+        "max_scaled": 9.256564854714264e-06
+      }
+    },
+    {
+      "D": 3,
+      "theta": 5,
+      "n": 1331,
+      "density": {
+        "max_abs": 18253611008.0,
+        "max_rel": 6.072477543428291e-14,
+        "passed": true,
+        "max_scaled": 2.0955709872462334e-05
+      },
+      "score": {
+        "max_abs": 0.0006866455078125,
+        "max_rel": 1.795292095392356e-14,
+        "passed": true,
+        "max_scaled": 8.976460476844431e-07
+      }
+    }
+  ],
+  "normalization": {
+    "scramble_means": [
+      0.999948176091177,
+      0.9999436166794022,
+      0.9999697795354763,
+      1.0000691746016785,
+      1.000019777688118,
+      0.9999339696660929,
+      0.9999790685291823,
+      0.9999788840268304
+    ],
+    "mean": 0.9999803058522447,
+    "standard_error": 1.5865222214313775e-05,
+    "abs_error": 1.969414775526701e-05,
+    "passed": true
+  },
+  "elapsed_seconds": 7.262440204620361,
+  "tolerances": {
+    "theta": [
+      1,
+      1.4285714285714286,
+      2,
+      5
+    ],
+    "grid": [
+      1e-12,
+      1e-08,
+      0.0001,
+      0.01,
+      0.1,
+      0.5,
+      0.9,
+      0.99,
+      0.9999,
+      0.99999999,
+      0.999999999999
+    ],
+    "reference": "symbolic mixed differentiation of exp(-sum((-log(u))**theta)**(1/theta)), mpmath 80-digit evaluation; D2 independent closed form",
+    "density_tolerance": {
+      "atol": 1e-10,
+      "rtol": 1e-09
+    },
+    "score_tolerance": {
+      "atol": 1e-08,
+      "rtol": 2e-08
+    },
+    "normalization": "8 scrambled Sobol integrations, 2^17 points each, seeds 31000..31007, theta10/7; change of variables radial exponential and uniform simplex, exact Jacobian; SE across scrambles",
+    "normalization_accept": "abs(mean-1)<=max(.002,6*SE), SE<=.002",
+    "failure": "real error stops all training and is reported"
+  },
+  "script_sha256": "9413260526814dfbc9f70502526e7639ebe44cb1154a77ca4e90e5fc94424a9a"
+}

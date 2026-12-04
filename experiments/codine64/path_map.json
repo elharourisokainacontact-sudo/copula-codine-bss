@@ -1,0 +1,36 @@
+{
+  "exact": {
+    "copula_codine_bss_demo.py": "src/copula_codine_bss_demo.py",
+    "codine_experiment_utils.py": "src/codine_experiment_utils.py",
+    "copula_target_samplers.py": "src/copula_target_samplers.py",
+    "bss_metrics.py": "src/bss_metrics.py",
+    "experience_4/benchmark_utils.py": "experiments/exp6/benchmark_utils.py",
+    "experience_4/run_exp4_gumbel_tau_dimensionality.py": "experiments/exp6/run_exp4_gumbel_tau_dimensionality.py",
+    "A6/run_a6.py": "experiments/ccca_d2/run_a6.py",
+    "A8/run_campaign_d3.py": "experiments/ccca_d3/run_campaign_d3.py",
+    "A6/outputs/seed0.json": "experiments/ccca_d2/outputs/seed0.json",
+    "A6/outputs/seed1.json": "experiments/ccca_d2/outputs/seed1.json",
+    "A6/outputs/seed2.json": "experiments/ccca_d2/outputs/seed2.json",
+    "A6/outputs/seed3.json": "experiments/ccca_d2/outputs/seed3.json",
+    "A6/outputs/seed4.json": "experiments/ccca_d2/outputs/seed4.json",
+    "A8/outputs/d3_ccca_seed0.json": "experiments/ccca_d3/outputs/d3_ccca_seed0.json",
+    "A8/outputs/d3_ccca_seed1.json": "experiments/ccca_d3/outputs/d3_ccca_seed1.json",
+    "A8/outputs/d3_ccca_seed2.json": "experiments/ccca_d3/outputs/d3_ccca_seed2.json",
+    "A8/outputs/d3_ccca_seed3.json": "experiments/ccca_d3/outputs/d3_ccca_seed3.json",
+    "A8/outputs/d3_ccca_seed4.json": "experiments/ccca_d3/outputs/d3_ccca_seed4.json",
+    "audit_metrics/revision_20260917/experience_1/outputs/exp1_independent_runs.csv": "artifacts/metrics/revision_20260917/experience_1/outputs/exp1_independent_runs.csv",
+    "audit_metrics/revision_20260917/experience_2/outputs/exp2_dependent_runs.csv": "artifacts/metrics/revision_20260917/experience_2/outputs/exp2_dependent_runs.csv",
+    "audit_metrics/revision_20260917/experience_3/outputs/exp3_scalability_runs.csv": "artifacts/metrics/revision_20260917/experience_3/outputs/exp3_scalability_runs.csv",
+    "audit_metrics/revision_20260917/experience_4/outputs/exp4_gumbel_tau030_runs.csv": "artifacts/metrics/revision_20260917/experience_4/outputs/exp4_gumbel_tau030_runs.csv"
+  },
+  "prefixes": {
+    "article_bss_R2/A7_precision_flops": "experiments/precision_flops",
+    "article_bss_R2/EXP6_FAIRNESS": "experiments/exp6_fairness",
+    "article_bss_R2/supplementary_R2": "data",
+    "audit_metrics": "artifacts/metrics",
+    "A1": "experiments/comparisons",
+    "A6": "experiments/ccca_d2",
+    "A8": "experiments/ccca_d3",
+    "experience_4": "experiments/exp6"
+  }
+}

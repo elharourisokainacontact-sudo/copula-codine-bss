@@ -1,0 +1,19 @@
+{
+  "family": "fgm_positive",
+  "coordinate": "unsigned_cos",
+  "coefficients": [
+    -0.8096397134081471,
+    3.1704088422290826,
+    -0.1167351658577167
+  ],
+  "bounds": [
+    0.0,
+    0.99
+  ],
+  "training_cos_range": [
+    0.03758942764251715,
+    0.3830894061444889
+  ],
+  "protocol_sha256": "1a3594d13d4204877debc46e189c74ae28d74c8d3b94b091f61f7ecf35b7352e",
+  "original_ccca_fidelity_certified": false
+}

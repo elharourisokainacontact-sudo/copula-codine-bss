@@ -1,0 +1,203 @@
+{
+  "row": {
+    "Method": "CCCA 2023 (indep., reconstruction Python)",
+    "SNR(dB)": 45.94548137280127,
+    "|r|": 0.9999616301169234,
+    "MSE": 7.673698341352468e-05,
+    "Amari": 0.0073157106089671116,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999861,
+    "source_1.mse": 0.00014913563982765933,
+    "source_1.abs_corr": 0.9999254293996991,
+    "source_1.snr_db": 38.264185582177916,
+    "source_1.beta": 1.1741280383549944,
+    "source_1.mse_identity": 0.00014913563982743366,
+    "source_1.estimate_variance": 0.7252776724695047,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999655,
+    "source_2.mse": 4.3383269993900145e-06,
+    "source_2.abs_corr": 0.9999978308341477,
+    "source_2.snr_db": 53.62677716342462,
+    "source_2.beta": 1.2511666530901333,
+    "source_2.mse_identity": 4.338326999308989e-06,
+    "source_2.estimate_variance": 0.6388042462974796,
+    "source_2.estimated_column": 1,
+    "meta.evaluation_artifact": "audit_metrics\\retained_outputs\\52f0aabbbb7b5f23da736050eb8aa86e470f438593307c48c72e8c36bd6daa04.npz",
+    "seed": 3,
+    "time(s)": 1.3262374997138977,
+    "scenario": "independent",
+    "preprocess": "standardized",
+    "meta.max_updates": 500,
+    "meta.tolerance": 1e-06,
+    "meta.orientation": "cdf",
+    "meta.bandwidth_gradient": "adaptive",
+    "meta.signed_gaussian": true,
+    "meta.device": "cuda",
+    "meta.family": "gaussian",
+    "meta.target_mode": "independence",
+    "meta.optimizer": "lbfgs",
+    "meta.optimizer_ftol": 1e-12,
+    "meta.optimizer_maxls": 30,
+    "meta.optimizer_maxfun": 5000,
+    "meta.initialization": "identity",
+    "meta.implementation": "ccca_paper_equation_reconstruction",
+    "meta.original_ccca_fidelity_certified": false,
+    "meta.stop_reason": "gradient_tolerance",
+    "meta.attempted_updates": 7,
+    "meta.last_target_parameter": 0.0,
+    "meta.objective_calls": 10,
+    "meta.final_objective": -0.09995356867819921,
+    "meta.final_gradient_norm": 4.52889876336694e-08,
+    "meta.optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+    "N_samples": 4000,
+    "D": 2,
+    "initial_SNR_dB": 9.75056949279027
+  },
+  "history": [
+    {
+      "update": 1,
+      "objective": -0.09214918066143332,
+      "parameter": 0.0,
+      "gradient_norm": 0.17660330799872906,
+      "condition": 1.8789949600790958,
+      "h": [
+        0.16930845473332365,
+        0.17203447724160215
+      ],
+      "H": [
+        0.0711542171029287,
+        0.0717516299063687
+      ],
+      "objective_calls": 3
+    },
+    {
+      "update": 2,
+      "objective": -0.09834371843257765,
+      "parameter": 0.0,
+      "gradient_norm": 0.06276690082960697,
+      "condition": 2.063505077133303,
+      "h": [
+        0.16672531456887646,
+        0.16467048712053037
+      ],
+      "H": [
+        0.07116153078401542,
+        0.07174432754140819
+      ],
+      "objective_calls": 5
+    },
+    {
+      "update": 3,
+      "objective": -0.09947785862717248,
+      "parameter": 0.0,
+      "gradient_norm": 0.04049804390415435,
+      "condition": 2.0654349341695073,
+      "h": [
+        0.16882551753856104,
+        0.16222964082107846
+      ],
+      "H": [
+        0.07115453849296864,
+        0.07174341883437088
+      ],
+      "objective_calls": 6
+    },
+    {
+      "update": 4,
+      "objective": -0.09995318513421092,
+      "parameter": 0.0,
+      "gradient_norm": 0.0017215190003217907,
+      "condition": 2.026358005711351,
+      "h": [
+        0.17179191513055292,
+        0.16121823624082207
+      ],
+      "H": [
+        0.07114908358152955,
+        0.07174345161902347
+      ],
+      "objective_calls": 7
+    },
+    {
+      "update": 5,
+      "objective": -0.09995356151744256,
+      "parameter": 0.0,
+      "gradient_norm": 0.00020668180718356606,
+      "condition": 2.0280442230571767,
+      "h": [
+        0.1717473220099381,
+        0.16117149426004468
+      ],
+      "H": [
+        0.07114912906448255,
+        0.07174345898307494
+      ],
+      "objective_calls": 8
+    },
+    {
+      "update": 6,
+      "objective": -0.09995356867477233,
+      "parameter": 0.0,
+      "gradient_norm": 2.926815529037101e-06,
+      "condition": 2.0279258025482463,
+      "h": [
+        0.17174402467230274,
+        0.16118120699978322
+      ],
+      "H": [
+        0.07114913292633078,
+        0.07174345721964323
+      ],
+      "objective_calls": 9
+    },
+    {
+      "update": 7,
+      "objective": -0.09995356867819921,
+      "parameter": 0.0,
+      "gradient_norm": 4.52889876336694e-08,
+      "condition": 2.0279248491609665,
+      "h": [
+        0.17174424638654978,
+        0.16118103486005908
+      ],
+      "H": [
+        0.07114913268264157,
+        0.07174345725304816
+      ],
+      "objective_calls": 10
+    }
+  ],
+  "initial_metrics": {
+    "Method": "Input mixture",
+    "SNR(dB)": 9.75056949279027,
+    "|r|": 0.9438591113718551,
+    "MSE": 0.10894695544869504,
+    "Amari": 0.34702285281606343,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999861,
+    "source_1.mse": 0.08340881160711083,
+    "source_1.abs_corr": 0.9573876897019766,
+    "source_1.snr_db": 10.787880665061685,
+    "source_1.beta": 0.9573876897019775,
+    "source_1.mse_identity": 0.08340881160711051,
+    "source_1.estimate_variance": 0.9999999999999845,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999655,
+    "source_2.mse": 0.13448509929027924,
+    "source_2.abs_corr": 0.9303305330417335,
+    "source_2.snr_db": 8.713258320518852,
+    "source_2.beta": 0.9303305330417255,
+    "source_2.mse_identity": 0.13448509929027933,
+    "source_2.estimate_variance": 0.9999999999999828,
+    "source_2.estimated_column": 1,
+    "meta.evaluation_artifact": "audit_metrics\\retained_outputs\\197add0b3b0f69f06d7fa7861a144fcac4d42f350e9674f74be322bbc86a9332.npz"
+  }
+}

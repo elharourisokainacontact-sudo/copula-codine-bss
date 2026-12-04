@@ -1,0 +1,9 @@
+{
+  "grid_source": ".\\article_bss_R2\\audit_etape3\\figure_anytime_values.csv",
+  "sha256": "f6cd479d92ff9093ef8eb5d7471162f553e92387d34540e3770f9d0d1bf4588d",
+  "all_five_required": true,
+  "carry_forward_after_stopping": true,
+  "score": "last recorded iterate, no interpolation or recovery-based selection",
+  "existing_columns_regenerated": false,
+  "new_curve_rows": 1800
+}

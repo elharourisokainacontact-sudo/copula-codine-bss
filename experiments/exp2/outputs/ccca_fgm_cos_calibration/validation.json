@@ -1,0 +1,14 @@
+{
+  "training_draws": 153,
+  "validation_draws": 30,
+  "validation_rmse": 0.05059348479417599,
+  "validation_max_abs_error": 0.12530911944782158,
+  "validation_projection_count": 1,
+  "independent_of_benchmark": true,
+  "coefficients": [
+    -0.8096397134081471,
+    3.1704088422290826,
+    -0.1167351658577167
+  ],
+  "original_ccca_fidelity_certified": false
+}

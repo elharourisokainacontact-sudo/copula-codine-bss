@@ -1,0 +1,42 @@
+{
+  "W": {
+    "identical": true,
+    "max_abs_difference": 0.0,
+    "left": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "8d6d9950e29eaf8452e14b3eec3d6a3529fecdd48431657683222c78c8238b0b"
+    },
+    "right": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "8d6d9950e29eaf8452e14b3eec3d6a3529fecdd48431657683222c78c8238b0b"
+    }
+  },
+  "Y": {
+    "identical": true,
+    "max_abs_difference": 0.0,
+    "left": {
+      "shape": [
+        1000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "6424ab95b669efd15783513246517900e5421bb51855b2cc70bc8f7b8649ca1f"
+    },
+    "right": {
+      "shape": [
+        1000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "6424ab95b669efd15783513246517900e5421bb51855b2cc70bc8f7b8649ca1f"
+    }
+  }
+}

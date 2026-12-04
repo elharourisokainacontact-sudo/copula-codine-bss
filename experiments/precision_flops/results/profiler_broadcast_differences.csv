@@ -1,0 +1,15 @@
+method,component,operator,input_shapes,output_broadcast_shape,calls,arithmetic_from_output_size,profiler_flops,difference,first_input_size_times_calls,reported_equals_first_input
+keziou_float64,target_density_score,aten::mul,"[[4000, 2, 1], [4000, 2, 2]]","[4000, 2, 2]",30,480000,240000,240000,240000,True
+keziou_float32,target_density_score,aten::mul,"[[4000, 2, 1], [4000, 2, 2]]","[4000, 2, 2]",30,480000,240000,240000,240000,True
+ccca_float64,gradient_contractions,aten::add,"[[2048, 1], [1, 4000], []]","[2048, 4000]",500,4096000000,1024000,4094976000,1024000,True
+ccca_float64,gradient_contractions,aten::mul,"[[2048, 4000, 1], [2048, 4000, 2]]","[2048, 4000, 2]",1000,16384000000,8192000000,8192000000,8192000000,True
+ccca_float64,gradient_contractions,aten::add,"[[1952, 1], [1, 4000], []]","[1952, 4000]",500,3904000000,976000,3903024000,976000,True
+ccca_float64,gradient_contractions,aten::mul,"[[1952, 4000, 1], [1952, 4000, 2]]","[1952, 4000, 2]",1000,15616000000,7808000000,7808000000,7808000000,True
+ccca_float64,separator_update,aten::mul,"[[4000, 1], [4000, 2]]","[4000, 2]",500,4000000,2000000,2000000,2000000,True
+ccca_float64,gradient_contractions,aten::mul,"[[2], [4000, 2]]","[4000, 2]",1000,8000000,2000,7998000,2000,True
+ccca_float32,gradient_contractions,aten::add,"[[2048, 1], [1, 4000], []]","[2048, 4000]",500,4096000000,1024000,4094976000,1024000,True
+ccca_float32,gradient_contractions,aten::mul,"[[2048, 4000, 1], [2048, 4000, 2]]","[2048, 4000, 2]",1000,16384000000,8192000000,8192000000,8192000000,True
+ccca_float32,gradient_contractions,aten::add,"[[1952, 1], [1, 4000], []]","[1952, 4000]",500,3904000000,976000,3903024000,976000,True
+ccca_float32,gradient_contractions,aten::mul,"[[1952, 4000, 1], [1952, 4000, 2]]","[1952, 4000, 2]",1000,15616000000,7808000000,7808000000,7808000000,True
+ccca_float32,separator_update,aten::mul,"[[4000, 1], [4000, 2]]","[4000, 2]",500,4000000,2000000,2000000,2000000,True
+ccca_float32,gradient_contractions,aten::mul,"[[2], [4000, 2]]","[4000, 2]",1000,8000000,2000,7998000,2000,True

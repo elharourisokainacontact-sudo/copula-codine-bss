@@ -1,0 +1,15 @@
+{
+  "family": "amh_positive",
+  "coordinate": "unsigned_cos",
+  "bounds": [
+    0.0,
+    0.99
+  ],
+  "coefficients": [
+    -1.7270560078578179,
+    3.0028930456193885,
+    -0.1065642525001543
+  ],
+  "protocol_sha256": "870373f1cc5d51b8b8a6b44ab7dff7834dcb85f08586e7974947ee6862c99958",
+  "original_ccca_fidelity_certified": false
+}

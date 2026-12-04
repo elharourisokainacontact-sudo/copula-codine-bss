@@ -1,0 +1,8 @@
+{
+  "archive": ".\\article_bss_R2\\A7_precision_flops\\results\\precision_validated\\N7000\\float32\\seed1",
+  "new_updates": 500,
+  "archived_updates": 500,
+  "bit_identical_W": true,
+  "max_abs_W": 0.0,
+  "SNR_abs_difference": 0.0
+}

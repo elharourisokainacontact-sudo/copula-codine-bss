@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "converged": true,
+    "stop_reason": "gradient_tolerance",
+    "attempted_updates": 9,
+    "objective_calls": 11,
+    "final_objective": -0.11629232431963779,
+    "final_gradient_norm": 1.13867962303385e-10,
+    "final_gradient_max_abs": 1.0407037146116516e-10,
+    "separator_condition": 1.200485972789032,
+    "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+    "original_ccca_fidelity_certified": false
+  },
+  "history": [
+    {
+      "update": 1,
+      "objective": -0.09572812772827377,
+      "gradient_norm": 0.09177015004819204
+    },
+    {
+      "update": 2,
+      "objective": -0.10104950767924217,
+      "gradient_norm": 0.09423990013816608
+    },
+    {
+      "update": 3,
+      "objective": -0.10708058517091734,
+      "gradient_norm": 0.18492810294489612
+    },
+    {
+      "update": 4,
+      "objective": -0.11269022307753337,
+      "gradient_norm": 0.08839499957411687
+    },
+    {
+      "update": 5,
+      "objective": -0.11627538122089419,
+      "gradient_norm": 0.00613708352208398
+    },
+    {
+      "update": 6,
+      "objective": -0.11629222740965464,
+      "gradient_norm": 0.000557145658138607
+    },
+    {
+      "update": 7,
+      "objective": -0.11629232418305563,
+      "gradient_norm": 1.9122612156574638e-05
+    },
+    {
+      "update": 8,
+      "objective": -0.11629232431798957,
+      "gradient_norm": 1.9763260846093883e-06
+    },
+    {
+      "update": 9,
+      "objective": -0.11629232431963779,
+      "gradient_norm": 1.13867962303385e-10
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "config": {
+    "family": "gaussian",
+    "target_mode": "independence",
+    "optimizer": "gradient_descent",
+    "step": 0.01,
+    "max_updates": 500,
+    "tolerance": 1e-06,
+    "orientation": "paper_survival",
+    "bandwidth_gradient": "frozen",
+    "signed_gaussian": true,
+    "device": "cuda"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "N_samples": 4000,
+  "D": 2,
+  "cond_max": 15.0,
+  "metric_version": "centered-reference-ls-v1",
+  "baseline_path": "artifacts/metrics/revision_20260917/experience_1/outputs/exp1_independent_runs.csv",
+  "baseline_sha256": "f32d629882884dc267f8f2219bb7b4d6ccab449428fdae994610d82a926f7b21",
+  "solver_sha256": "f056e60221ca9d062f99dbbe144da64b481dfbf4f4b09f2ced49229562b4b7e1",
+  "source_sha256": {
+    "comparators/methodes/ccca_method.py": "80daf8d8bd0f49a7209554b906cf15936ce495b90aff6ed4dc21a007f93c20c1",
+    "comparators/methodes/ccca_independence.py": "d668a11c1bd0ab55eeae4ae3996787035496b7a93a7e1ac669c4915c67f17bb1",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "comparators/methodes/_utils.py": "914a31da75b48345d73e8653b31ca5b25e87563b7f8d5e0655dc65235fc1b98c",
+    "src/bss_metrics.py": "cacacc31fdbd9fba85a3b0c6b84bf9abc31054372f8b891da79fc6edf9244c21",
+    "experiments/exp1/benchmark_utils.py": "fdcf2da889fb4c8d601a06c542ac5feaa922312359e9a2e63c08027843420f4c"
+  },
+  "article_url": "https://arxiv.org/html/2309.07814v3",
+  "target_rationale": "Independence copula explicitly prescribed for independent sources",
+  "step_and_cap_source": "Original public bss2d.m: mu1=0.01, maxIter=500; exact cap here 500",
+  "tolerance_source": "Declared reconstruction choice; article gives symbolic epsilon",
+  "stopping_rule": "Frobenius norm of consecutive separators < tolerance",
+  "declared_variants": [
+    "adaptive",
+    "frozen"
+  ],
+  "primary_variant": "adaptive; chosen before these runs, not by recovery score",
+  "original_ccca_fidelity_certified": false,
+  "device_name": "NVIDIA GeForce RTX 2060",
+  "torch_version": "2.5.1+cu118",
+  "limitations": [
+    "Independent special case does not validate CoS calibration",
+    "Bandwidth differentiation convention not fully specified by article",
+    "Baseline times come from earlier runs, not simultaneous matched timing"
+  ]
+}

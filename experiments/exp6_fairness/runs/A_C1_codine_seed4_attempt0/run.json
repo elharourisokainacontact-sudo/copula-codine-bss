@@ -1,0 +1,208 @@
+{
+  "tag": "A_C1_codine_seed4_attempt0",
+  "task": "A",
+  "cell": "C1",
+  "seed": 4,
+  "method": "codine",
+  "attempt": 0,
+  "block": 4,
+  "total_s": 30.756531700026244,
+  "optimization_s": 30.745891999977175,
+  "updates": 1000,
+  "stop_reason": "update_cap",
+  "scores": {
+    "raw": {
+      "SNR": 35.32139483484504,
+      "MSE": 0.0003552527473766001,
+      "corr": 0.9998223528500221,
+      "Amari": 0.019864064297973025,
+      "worst_SNR": 32.55583466110415,
+      "per_source": [
+        {
+          "variance": 0.9999999999999855,
+          "mse": 0.00015534758247682468,
+          "abs_corr": 0.9999223231919183,
+          "snr_db": 38.08695500858593,
+          "beta": 0.9999223445104376,
+          "mse_identity": 0.00015534758247681465,
+          "estimate_variance": 0.9999999573596364
+        },
+        {
+          "variance": 0.9999999999999655,
+          "mse": 0.0005551579122763755,
+          "abs_corr": 0.999722382508126,
+          "snr_db": 32.55583466110415,
+          "beta": 0.9997223960860905,
+          "mse_identity": 0.0005551579122763192,
+          "estimate_variance": 0.9999999728364956
+        }
+      ],
+      "perm": [
+        0,
+        1
+      ]
+    },
+    "ema": {
+      "SNR": 35.129948175481445,
+      "MSE": 0.0003226903776083861,
+      "corr": 0.9998386405501247,
+      "Amari": 0.0195681588006345,
+      "worst_SNR": 33.742974205451674,
+      "per_source": [
+        {
+          "variance": 0.9999999999999855,
+          "mse": 0.00022300150058906666,
+          "abs_corr": 0.9998884930328036,
+          "snr_db": 36.51692214551122,
+          "beta": 0.9998884797985399,
+          "mse_identity": 0.0002230015005890674,
+          "estimate_variance": 1.0000000264714655
+        },
+        {
+          "variance": 0.9999999999999655,
+          "mse": 0.0004223792546277056,
+          "abs_corr": 0.9997887880674459,
+          "snr_db": 33.742974205451674,
+          "beta": 0.9997887859568407,
+          "mse_identity": 0.0004223792546278325,
+          "estimate_variance": 1.0000000042220678
+        }
+      ],
+      "perm": [
+        0,
+        1
+      ]
+    },
+    "selected": {
+      "SNR": 29.169516405639804,
+      "MSE": 0.0030264856481030064,
+      "corr": 0.9984846443856625,
+      "Amari": 0.05055169294643765,
+      "worst_SNR": 22.3655365924973,
+      "per_source": [
+        {
+          "variance": 0.9999999999999855,
+          "mse": 0.005800245031743974,
+          "abs_corr": 0.9970956598883858,
+          "snr_db": 22.3655365924973,
+          "beta": 0.9970956112045962,
+          "mse_identity": 0.0058002450317443935,
+          "estimate_variance": 1.0000000976511842
+        },
+        {
+          "variance": 0.9999999999999655,
+          "mse": 0.0002527262644620388,
+          "abs_corr": 0.9998736288829392,
+          "snr_db": 35.97349621878231,
+          "beta": 0.9998736318204344,
+          "mse_identity": 0.0002527262644623686,
+          "estimate_variance": 0.999999994124232
+        }
+      ],
+      "perm": [
+        0,
+        1
+      ]
+    }
+  },
+  "published_check": {
+    "path": ".\\audit_metrics\\revision_20260917\\experience_4\\outputs\\exp4_gumbel_tau030_runs.csv",
+    "sha256": "bf77b31a5a0efb23281b7967898517edb41b057a04f43b0ce2e9f17cd18332f9",
+    "SNR_difference": 0.0,
+    "archived_SNR": 29.169516405639804,
+    "replay_config": "{\"n_samples\": 20000, \"batch_size\": 1024, \"num_epochs\": 1000, \"lr_t\": 0.001, \"lr_b\": 0.001, \"milestones\": [700], \"lr_gamma\": 0.1, \"hidden_dim\": 128, \"eval_every\": 100, \"seed\": 4, \"use_whitening\": true, \"orthogonalize_b\": false, \"use_rotation_parameterization\": false, \"t_steps_per_epoch\": 3, \"b_grad_ema_decay\": 0.9, \"b_eval_ema_decay\": 0.96, \"plot_smoothing_alpha\": 0.2, \"checkpoint_selection\": \"target_mmd_plateau\", \"checkpoint_min_epoch\": 200, \"checkpoint_mmd_max_samples\": 1024, \"checkpoint_mmd_rel_tolerance\": 0.25, \"initial_demixing\": \"identity\", \"fastica_algorithm\": \"parallel\", \"fastica_fun\": \"logcosh\", \"fastica_max_iter\": 5000, \"fastica_tol\": 0.0001}"
+  },
+  "peak_cuda": {
+    "allocated": 38945280,
+    "reserved": 50331648
+  },
+  "baseline_cuda": {
+    "allocated": 8519680,
+    "reserved": 20971520
+  },
+  "process_peaks": {
+    "rss": 1061810176,
+    "Dedicated Usage": 166555648,
+    "Shared Usage": 88080384
+  },
+  "memory_errors": [],
+  "input_hashes": {
+    "S": "a05c0e2568925cec103d42e2247daabd05da571bac940adc86339e8f2316b27c",
+    "X": "9bfb1457c8095f9d4330c3d05a1299d9a9cd00fdb99f5ba1507760e0804f3f43",
+    "A_eff": "b8eb143d64f7b7c87cca677366d33c8ab0495d91503ebd29106bf7471d3d5ddf",
+    "A": "13ed8e79847372b3ff7bb0b427d4a5cba94a0f42c75a416f78ce50a1a6949589"
+  },
+  "output_hashes": {
+    "raw_Y": "1b1f54f975844b8056600a982b42e66c6969612ab8ccd39c61fd7ab8980fd65f",
+    "raw_W": "536aace512ba25ec439d42770e126dc3fae05a63f7a91882320f3cd8b7b6701b",
+    "raw_B": "84b7d584d5d2144d7fd55a8d4e5df0e275f2f261072df705f37e58929a24203d",
+    "ema_Y": "66a0ed711448048add0335f4df8f742b383c0585cebacda4f4e83489d7aae695",
+    "ema_W": "838ac58a25058de1f6d47c4ccce95cdf006a127c33e4baf504a324441034bda8",
+    "ema_B": "09fb0e379ea933e32e65f683b8626f121f8ca5766139bc6cd4311c5acfc92245",
+    "selected_Y": "c6e12f0b7c6938756cde5be62408ea2e25e2e712cf823a4a96b56db188c5c342",
+    "selected_W": "9a01c1571ff8f65acc7e2d94f38e1290b068fbee848f0dc01179b7056ac7aeee",
+    "selected_B": "5f929caf62a74cc467e52df5658ecd3375366c933bf511a29f0a54a689a7b462"
+  },
+  "output_file_sha256": "d79286d66e58f19f60c10239587983a47ad0756b51a94814f4ac8bbe77f9980c",
+  "protocol_sha256": "ba8fc686f200ccb5d62a66333537aa17fac678ad34ddc6fe9d7e5269ecdb6d01",
+  "code_sha256": {
+    "experiments/exp6_fairness/worker_v2.py": "1a7432a7029e73aa8bc16a4565a25513d334afffc9ecdbf8a549947045c7cd88",
+    "experiments/exp6_fairness/solvers.py": "a170f6e93fd9e57e5df2a84628769cf18388ac7ef8fc712c9b964a13102a7c8f",
+    "experiments/exp6_fairness/common.py": "6ad570b65bd6c7afff946b259da341a2e59b6404ccab362e254b215d099b9afa",
+    "experiments/exp6_fairness/sources/ccca_blocked_nd_precision.py": "b74a5cf14d75bb336be76685ea1bd0bc300f180e6dcfa688c35e969afdf24081",
+    "experiments/exp6_fairness/sources/ccca_precision_original.py": "1409126ff87dcac43ba31ce2210f735c74cb9079bc7582968d88d3444eb3ce07",
+    "experiments/exp6_fairness/sources/codine_instrumented.py": "ac5dd92d59cf4876d76e99eaf61dbfcfa2246736302ff37c549586574408e8b7",
+    "experiments/exp6_fairness/sources/gumbel_density_nd_precision.py": "2fab2f7ff758de1f7a157ad690f5ae94be03f7ea5f436c5ccf899c204332e401"
+  },
+  "environment_start": {
+    "utc": "2026-11-22T17:46:50.000518+00:00",
+    "pid": 12888,
+    "power": {
+      "ok": true,
+      "AC": 1,
+      "battery_percent": 99
+    },
+    "power_plan": {
+      "returncode": 0,
+      "stdout": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "stderr": ""
+    },
+    "locked": false,
+    "gpu": {
+      "returncode": 0,
+      "stdout": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], memory.used [MiB]\nNVIDIA GeForce RTX 2060, 536.99, P8, 300 MHz, 405 MHz, 71, 13.77 W, 693 MiB",
+      "stderr": ""
+    },
+    "python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.23.5",
+    "torch": "2.5.1+cu118",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 6
+  },
+  "environment_end": {
+    "utc": "2026-11-22T17:47:21.397119+00:00",
+    "pid": 12888,
+    "power": {
+      "ok": true,
+      "AC": 1,
+      "battery_percent": 99
+    },
+    "power_plan": {
+      "returncode": 0,
+      "stdout": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "stderr": ""
+    },
+    "locked": false,
+    "gpu": {
+      "returncode": 0,
+      "stdout": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], memory.used [MiB]\nNVIDIA GeForce RTX 2060, 536.99, P0, 1260 MHz, 5479 MHz, 71, 28.44 W, 863 MiB",
+      "stderr": ""
+    },
+    "python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.23.5",
+    "torch": "2.5.1+cu118",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 6
+  },
+  "imports_during_timing": []
+}

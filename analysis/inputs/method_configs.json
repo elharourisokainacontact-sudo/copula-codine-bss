@@ -1,0 +1,133 @@
+{
+  "1": {
+    "FASTICA_CONFIG": {
+      "max_iter": 2000,
+      "tol": 0.0001,
+      "whiten": "unit-variance"
+    },
+    "JADE_CONFIG": {},
+    "RADICAL_CONFIG": {
+      "K": 40,
+      "reps": 6,
+      "stdev": 0.175
+    },
+    "STANDARD_DV_CONFIG": {
+      "num_epochs": 800,
+      "lr": 0.001,
+      "batch_size": 1024,
+      "hidden_dim": 128,
+      "log_every": 200,
+      "verbose": false
+    },
+    "ANICA_LINEAR_CONFIG": {
+      "num_epochs": 8000,
+      "batch_size": 2048,
+      "lr": 0.0005,
+      "disc_updates": 5,
+      "rec_scaling": 1.0,
+      "ind_scaling": 0.1,
+      "log_every": 1000,
+      "task": "linear",
+      "hidden_dim": 64,
+      "return_best": false,
+      "verbose": false
+    },
+    "DDICA_CONFIG": {
+      "num_epochs": 1200,
+      "batch_size": 256,
+      "lr": 0.002,
+      "weight_decay": 1e-05,
+      "sigma": 0.7,
+      "alpha": 1.01,
+      "log_every": 100,
+      "whiten_reg": 0.0001,
+      "verbose": false
+    },
+    "GB_ICA_CONFIG": {
+      "num_epochs": 1000,
+      "batch_size": 1024,
+      "mine_steps_per_E": 7,
+      "lr_encoder": 0.0005,
+      "lr_mine": 0.0005,
+      "hidden_dim": 64,
+      "mine_layers": 7,
+      "max_exp_val": 10.0,
+      "reg_whiten": 0.0001,
+      "log_every": 200,
+      "return_best": false,
+      "verbose": false
+    }
+  },
+  "2": {
+    "FASTICA_CONFIG": {
+      "max_iter": 2000,
+      "tol": 0.0001,
+      "whiten": "unit-variance"
+    },
+    "JADE_CONFIG": {},
+    "RADICAL_CONFIG": {
+      "K": 40,
+      "reps": 6,
+      "stdev": 0.175
+    },
+    "STANDARD_DV_CONFIG": {
+      "num_epochs": 8000,
+      "lr": 0.001,
+      "batch_size": 1024,
+      "hidden_dim": 128,
+      "log_every": 2000,
+      "verbose": false
+    },
+    "ANICA_LINEAR_CONFIG": {
+      "num_epochs": 8000,
+      "batch_size": 2048,
+      "lr": 0.0005,
+      "disc_updates": 5,
+      "rec_scaling": 1.0,
+      "ind_scaling": 0.1,
+      "log_every": 1000,
+      "task": "linear",
+      "hidden_dim": 64,
+      "return_best": false,
+      "verbose": false
+    },
+    "DDICA_CONFIG": {
+      "num_epochs": 1200,
+      "batch_size": 256,
+      "lr": 0.002,
+      "weight_decay": 1e-05,
+      "sigma": 0.7,
+      "alpha": 1.01,
+      "log_every": 100,
+      "whiten_reg": 0.0001,
+      "verbose": false
+    },
+    "GB_ICA_CONFIG": {
+      "num_epochs": 1000,
+      "batch_size": 1024,
+      "mine_steps_per_E": 7,
+      "lr_encoder": 0.0005,
+      "lr_mine": 0.0005,
+      "hidden_dim": 64,
+      "mine_layers": 7,
+      "max_exp_val": 10.0,
+      "reg_whiten": 0.0001,
+      "log_every": 200,
+      "return_best": false,
+      "verbose": false
+    }
+  },
+  "3": {},
+  "4": {},
+  "5": {},
+  "6": {
+    "STANDARD_DV_CONFIG": {
+      "num_epochs": 1000,
+      "lr": 0.001,
+      "batch_size": 1024,
+      "hidden_dim": 128,
+      "log_every": 200,
+      "verbose": false
+    }
+  }
+}

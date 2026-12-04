@@ -1,0 +1,26 @@
+{
+  "config": {
+    "family": "gaussian",
+    "max_updates": 500,
+    "step": 0.01,
+    "tolerance": 1e-06,
+    "orientation": "cdf",
+    "bandwidth_gradient": "adaptive",
+    "signed_gaussian": true,
+    "device": "cuda"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "N_samples": 4000,
+  "D": 2,
+  "cond_max": 15.0,
+  "metric_version": "centered-reference-ls-v1",
+  "baseline_path": "artifacts/metrics/revision_20260917/experience_1/outputs/exp1_independent_runs.csv",
+  "baseline_sha256": "f32d629882884dc267f8f2219bb7b4d6ccab449428fdae994610d82a926f7b21",
+  "solver_sha256": "f056e60221ca9d062f99dbbe144da64b481dfbf4f4b09f2ced49229562b4b7e1"
+}

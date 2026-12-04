@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "N": 20000,
+  "copula": "Gumbel",
+  "tau": 0.3,
+  "theta": 1.4285714285714286,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "cells": {
+    "C1": [
+      1,
+      2
+    ],
+    "C2": [
+      1,
+      2,
+      3
+    ],
+    "C3": [
+      7,
+      8
+    ],
+    "C4": [
+      4,
+      9
+    ]
+  },
+  "order": {
+    "A": [
+      "C1",
+      "C2",
+      "C3",
+      "C4"
+    ],
+    "B": [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "method_order": "global Task A block index even: CODINE,CCCA; odd: CCCA,CODINE; Task B CCCA only"
+  },
+  "codine_config_by_D": {
+    "2": {
+      "n_samples": 20000,
+      "batch_size": 1024,
+      "num_epochs": 1000,
+      "lr_t": 0.001,
+      "lr_b": 0.001,
+      "milestones": [
+        700
+      ],
+      "lr_gamma": 0.1,
+      "hidden_dim": 128,
+      "eval_every": 100,
+      "seed": 0,
+      "use_whitening": true,
+      "orthogonalize_b": false,
+      "use_rotation_parameterization": false,
+      "t_steps_per_epoch": 3,
+      "b_grad_ema_decay": 0.9,
+      "b_eval_ema_decay": 0.96,
+      "plot_smoothing_alpha": 0.2,
+      "checkpoint_selection": "target_mmd_plateau",
+      "checkpoint_min_epoch": 200,
+      "checkpoint_mmd_max_samples": 1024,
+      "checkpoint_mmd_rel_tolerance": 0.25,
+      "initial_demixing": "identity",
+      "fastica_algorithm": "parallel",
+      "fastica_fun": "logcosh",
+      "fastica_max_iter": 5000,
+      "fastica_tol": 0.0001
+    },
+    "3": {
+      "n_samples": 20000,
+      "batch_size": 1024,
+      "num_epochs": 1000,
+      "lr_t": 0.001,
+      "lr_b": 0.001,
+      "milestones": [
+        700
+      ],
+      "lr_gamma": 0.1,
+      "hidden_dim": 128,
+      "eval_every": 100,
+      "seed": 0,
+      "use_whitening": true,
+      "orthogonalize_b": false,
+      "use_rotation_parameterization": false,
+      "t_steps_per_epoch": 3,
+      "b_grad_ema_decay": 0.9,
+      "b_eval_ema_decay": 0.96,
+      "plot_smoothing_alpha": 0.2,
+      "checkpoint_selection": "target_mmd_plateau",
+      "checkpoint_min_epoch": 200,
+      "checkpoint_mmd_max_samples": 1024,
+      "checkpoint_mmd_rel_tolerance": 0.25,
+      "initial_demixing": "identity",
+      "fastica_algorithm": "parallel",
+      "fastica_fun": "logcosh",
+      "fastica_max_iter": 5000,
+      "fastica_tol": 0.0001
+    }
+  },
+  "CCCA": {
+    "dtype": "float32",
+    "target": "known theta",
+    "cap": 500,
+    "tolerance": 1e-06,
+    "step": 0.01,
+    "block_size": 2048,
+    "orientation": "cdf",
+    "bandwidth_gradient": "adaptive",
+    "initialization": "identity",
+    "whitening": false,
+    "selection": "last iterate",
+    "device": "cuda"
+  },
+  "B": {
+    "cap": 1000,
+    "tolerance": "record first crossing of absolute update norm <1e-6; continue",
+    "milestones": [
+      250,
+      500,
+      750,
+      1000
+    ],
+    "relative_update": "norm(Bk-Bk-1)/norm(Bk-1)",
+    "objective": "evaluated at stored post-update B, outside optimization time",
+    "condition": "2-norm, singular values at stored B",
+    "time_gate": "before C3 ask if estimated remaining >4h; use observed B cost per update"
+  },
+  "rng": {
+    "legacy_data": "distinct PCG64 objects initialized at successive states of published default_rng(seed); preserves legacy draws exactly; these are partitioned historical streams, not independently seeded streams",
+    "new_profiles": "marginals default_rng(SeedSequence([20261122,cell_number,seed])); copula and mixing clone C1 stage-start states for same seed",
+    "initialization": "Torch CPU manual_seed(seed), native network construction on CPU",
+    "batches": "distinct Torch CUDA generator initialized to native CUDA state after native seed reset; source and target minibatch draws retain native interleaving",
+    "target_pool": "NumPy default_rng(100000+seed)",
+    "MMD": "native fixed seed 7919+seed",
+    "bootstrap": 20261122
+  },
+  "timing": {
+    "outside": [
+      "all imports including deferred Torch imports",
+      "CPU data load and pairing",
+      "CUDA context",
+      "identical ones(256,256) CUDA matrix multiply, synchronization, delete, gc, empty_cache",
+      "reset CUDA peaks",
+      "true-source scoring",
+      "all file serialization and logging"
+    ],
+    "inside": [
+      "native preprocessing",
+      "CODINE target pool",
+      "CPU-GPU transfer and initialization",
+      "updates",
+      "CODINE MMD checkpoints and selection",
+      "return all declared outputs to CPU"
+    ],
+    "CODINE_diagnostics": "defer true-source checkpoint diagnostics until outside timed call; no optimizer or selection dependency; verify bitwise replay",
+    "optimization": "synchronized time spanning native update loop including MMD evaluations but excluding preprocessing/initialization/selection/CPU export and true-source scoring; Task B exclude milestone diagnostic work",
+    "memory": "100ms PDH dedicated/shared GPU and host RSS with boundary samples; CUDA allocated and reserved peaks every run; keep baseline; counters not additive"
+  },
+  "environment": {
+    "threads": 6,
+    "TF32": false,
+    "AMP": false,
+    "process": "fresh Python per run, serial GPU",
+    "power": "start/end AC, powercfg, lock if detectable, GPU clocks and temperature; battery blocks start; wait/log every <=60s",
+    "reference": "each seed block: warm CPU and GPU ones(512,512) matmul then 20 CPU and 100 CUDA matrix products, synchronize; record total and component seconds",
+    "validity": "reference >1.25 median first 3 blocks OR total >2 median first attempts same task/method/cell => invalid timing; fixed initial medians, retrospectively flag early blocks; retain all; rerun at end with new reference; recovery must match; if 3 reruns invalid stop and report",
+    "recovery_rerun_tolerance": "SNR <=1e-6 dB; matrices bitwise equality reported",
+    "no_other_heavy_jobs": true
+  },
+  "density_validation": {
+    "theta": [
+      1,
+      1.4285714285714286,
+      2,
+      5
+    ],
+    "grid": [
+      1e-12,
+      1e-08,
+      0.0001,
+      0.01,
+      0.1,
+      0.5,
+      0.9,
+      0.99,
+      0.9999,
+      0.99999999,
+      0.999999999999
+    ],
+    "reference": "symbolic mixed differentiation of exp(-sum((-log(u))**theta)**(1/theta)), mpmath 80-digit evaluation; D2 independent closed form",
+    "density_tolerance": {
+      "atol": 1e-10,
+      "rtol": 1e-09
+    },
+    "score_tolerance": {
+      "atol": 1e-08,
+      "rtol": 2e-08
+    },
+    "normalization": "8 scrambled Sobol integrations, 2^17 points each, seeds 31000..31007, theta10/7; change of variables radial exponential and uniform simplex, exact Jacobian; SE across scrambles",
+    "normalization_accept": "abs(mean-1)<=max(.002,6*SE), SE<=.002",
+    "failure": "real error stops all training and is reported"
+  },
+  "replay": {
+    "seed": 10007,
+    "N": 128,
+    "D": [
+      2,
+      3
+    ],
+    "CODINE": "1000 iterations and all published settings; compare selected/EMA/raw separators and outputs bitwise; uninstrumented native reference obtained by local Python return tracing",
+    "CCCA": "500 cap all settings unchanged; compare W,Y bitwise with original dtype implementations",
+    "failure": "stop and report before evaluation training"
+  },
+  "data_validation": "S,A_eff,X byte-identical to A5 archives for C1/C2; archive raw A too, all arrays SHA256 and file SHA256; log stage RNG states, tau pairs, cond(A)",
+  "primary": {
+    "CODINE": "MMD-selected EMA checkpoint",
+    "CCCA": "final",
+    "metric": "mean source SNR dB, shared centered-reference-ls-v1 evaluator and effective mixing matrix"
+  },
+  "other_outputs": [
+    "CODINE raw final 1000",
+    "CODINE EMA1000",
+    "worst-source SNR",
+    "MSE",
+    "absolute correlation",
+    "Amari",
+    "per-source metrics"
+  ],
+  "analysis": {
+    "contrast": "CODINE minus CCCA, paired by cell/seed",
+    "summaries": [
+      "per-seed",
+      "mean",
+      "sample SD ddof1",
+      "win count /5",
+      "percentile bootstrap95% 10000 paired resamples fixed RNG20261122"
+    ],
+    "win_direction": {
+      "SNR": ">0",
+      "worst_SNR": ">0",
+      "corr": ">0",
+      "MSE": "<0",
+      "Amari": "<0"
+    },
+    "selection_ablation": "raw final versus CCCA same analysis",
+    "time": "valid current-session runs only, mean/sample SD, CODINE/CCCA ratio of means and per-seed ratios",
+    "budget": "CCCA SNR750-SNR500 and SNR1000-SNR500 paired, all milestones all seeds",
+    "no_seed_exclusion": true,
+    "published_match": "CCCA C1/C2 SNR within1e-6 dB of A5; CODINE differences reported with cause"
+  },
+  "failure_policy": "No setting selection on seeds0-4. Protocol immutable. Defect requiring protocol change => stop, exclusive amendment_N and affected-run inventory, report. No fabricated values; missing outcomes explicitly missing.",
+  "source_hashes": {
+    "src/copula_codine_bss_demo.py": "a7e23ecc3cb127fc94b3e6784273c8dff677748c7a3a5207e0a76c57f0d87cb5",
+    "src/codine_experiment_utils.py": "014ff4fd5f0139bed5f19b82bb176e2535aeff40b5c9eb5f17522f4cc30d0b70",
+    "src/bss_metrics.py": "cacacc31fdbd9fba85a3b0c6b84bf9abc31054372f8b891da79fc6edf9244c21",
+    "src/copula_target_samplers.py": "4d233ef33c53ed0a4cac5ceeb0cde36836ba864c34ea509c65a6da0aed6aa9d5",
+    "experiments/exp6/run_exp4_gumbel_tau_dimensionality.py": "3eb66024b0324d8e52499ef03685cfb3e6ed8c16c6816dcfe7e1dda50eca663a",
+    "experiments/exp6/benchmark_utils.py": "5dc178e60d772211c8812e302b0c83bc8a159d432f678b264fc61000bcebb0d4",
+    "experiments/ccca_d3/gumbel_density_nd.py": "fd6f1bbf2c843932034bbdefce754d8f1ca2bcf9d53f641e4f3c57ea464984da",
+    "comparators/methodes/ccca_blocked.py": "4e657ef0cbaecd2c30a93f7886f92e08d4493dacd05fe7bd5bd1a8c79cada8e0",
+    "comparators/methodes/ccca_article_bivariate.py": "ad28e47493993778f3f1e917668904cdec61f3c9cc91d795fc432af3fbbc2cab",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "analysis/profile_table7_resources.py": "7a0cd950dde904405445ad5f681c03bd49a7ef463c156158187c18547625a517",
+    "experiments/precision_flops/ccca_precision.py": "2745e88c1c84ad5146935104c219a13630e778b6172e87f8c1ee7cbd9bb0919b",
+    "experiments/exp6_fairness/sources/ccca_blocked_nd_precision.py": "b74a5cf14d75bb336be76685ea1bd0bc300f180e6dcfa688c35e969afdf24081",
+    "experiments/exp6_fairness/sources/gumbel_density_nd_precision.py": "2fab2f7ff758de1f7a157ad690f5ae94be03f7ea5f436c5ccf899c204332e401"
+  },
+  "request_sha256": "952f4375877b8cb6917725fc086541b50d45c463042f27d78708cb4b2594e9d7"
+}

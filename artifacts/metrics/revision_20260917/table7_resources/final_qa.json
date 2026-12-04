@@ -1,0 +1,43 @@
+{
+  "runs": 40,
+  "allocation_control_runs": 6,
+  "all_score_checks_passed": true,
+  "maximum_score_difference": 1.0881434642229237e-12,
+  "maximum_control_output_difference": 0.0,
+  "unchanged_recovery_values": true,
+  "previous_tables_and_amari_appendix_preserved": true,
+  "pages": 29,
+  "pages_for_visual_review": [
+    11,
+    13,
+    16,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "no_overfull_or_undefined_references": true,
+  "publication": {
+    "tex_sha256": "226cbc5ed93f1ee3cecf2eea0ecf9c6f4a61834ea25753f1df760a622230ff73",
+    "pdf_sha256": "25218644c1e30c9c9d7319eda615556d751cc4ba3200891dfb12aa80d6444074",
+    "runs": 40,
+    "control_runs": 6,
+    "appendix": "app:computational_audit",
+    "new_tables": 4,
+    "changes_in_red": true
+  },
+  "visual_review_passed": true,
+  "visual_review_pages": [
+    11,
+    13,
+    16,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27
+  ]
+}

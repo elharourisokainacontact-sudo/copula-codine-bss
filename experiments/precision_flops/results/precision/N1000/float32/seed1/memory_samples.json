@@ -1,0 +1,200 @@
+[
+  {
+    "t": 312722.7809399,
+    "rss": 596582400,
+    "Dedicated Usage": 128806912,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312722.8852575,
+    "rss": 716972032,
+    "Dedicated Usage": 181235712,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312722.9933276,
+    "rss": 738607104,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.1035523,
+    "rss": 738619392,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.2136161,
+    "rss": 738648064,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.3247878,
+    "rss": 738668544,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.4256852,
+    "rss": 738717696,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.5274975,
+    "rss": 738742272,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.6280896,
+    "rss": 738762752,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.7302667,
+    "rss": 738779136,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.8319566,
+    "rss": 738807808,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312723.9482908,
+    "rss": 738816000,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.048926,
+    "rss": 738938880,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.1516317,
+    "rss": 738951168,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.2605699,
+    "rss": 738967552,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.36664,
+    "rss": 738971648,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.4775282,
+    "rss": 738975744,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.5884629,
+    "rss": 738988032,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.7114243,
+    "rss": 739004416,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.8170081,
+    "rss": 739012608,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312724.9260096,
+    "rss": 739020800,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.0264416,
+    "rss": 739028992,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.1268425,
+    "rss": 739045376,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.2413649,
+    "rss": 739053568,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.3418163,
+    "rss": 739061760,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.4549526,
+    "rss": 739069952,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.5586067,
+    "rss": 739082240,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.6599199,
+    "rss": 739094528,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.7716718,
+    "rss": 739106816,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.8745969,
+    "rss": 739119104,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312725.9902642,
+    "rss": 739131392,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312726.1055634,
+    "rss": 739143680,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  },
+  {
+    "t": 312726.1768364,
+    "rss": 739721216,
+    "Dedicated Usage": 206401536,
+    "Shared Usage": 88080384
+  }
+]

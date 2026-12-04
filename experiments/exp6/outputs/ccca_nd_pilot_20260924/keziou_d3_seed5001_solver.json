@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "theta_pair": 0.3,
+    "copula_family": "fgm",
+    "copula_param": 0.3,
+    "copula_kendall_tau": 0.06666666666666667,
+    "num_epochs": 30,
+    "learning_rate": 1.0,
+    "schedule_power": 0.8,
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2060",
+    "backend": "torch",
+    "torch_dtype": "float64"
+  },
+  "history": []
+}

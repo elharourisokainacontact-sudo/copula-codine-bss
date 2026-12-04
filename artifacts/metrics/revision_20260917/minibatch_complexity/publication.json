@@ -1,0 +1,9 @@
+{
+  "tex_sha256": "620dafffe32254fe39e785427c76a914164be77ba911b520c5552d038f1633b4",
+  "pdf_sha256": "a94b93967fb4ad26d9306a50e560b1a68d08d35c886e23b7e2cffd1063575976",
+  "subsection": "subsec:minibatch_complexity",
+  "numbered_tables_preserved": true,
+  "numerical_results_unchanged": true,
+  "appendices_preserved": true,
+  "changes_in_red": true
+}

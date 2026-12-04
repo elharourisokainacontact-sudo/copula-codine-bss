@@ -1,0 +1,9 @@
+{
+  "tex_sha256": "7aa2d3e8b7b51905610ea6801b5e4889abdbc85515a290cddb3bdb3109abc3d8",
+  "pdf_sha256": "290e8e9e57e2ebc112190586be157c3967b7c98467ac8c4343a31e760db605dd",
+  "appendix": "app:amari_seed_audit",
+  "added_tables": 2,
+  "numerical_runs_checked": 20,
+  "additions_in_red": true,
+  "prior_red_markup_preserved": true
+}

@@ -1,0 +1,57 @@
+{
+  "dimensions": [
+    2,
+    3,
+    5,
+    10
+  ],
+  "seeds": [
+    5001,
+    5002,
+    5003
+  ],
+  "N": 1000,
+  "theta_ratio": 0.9,
+  "cond_max": 15.0,
+  "target": "1 + theta * sum_{i<j} (1-2u_i)(1-2u_j)",
+  "theta": "0.9 / binomial(D,2)",
+  "known_parameter": true,
+  "ccca": {
+    "max_updates": 500,
+    "gtol": 1e-06,
+    "ftol": 1e-12,
+    "maxls": 30,
+    "maxfun": 5000,
+    "optimizer": "L-BFGS-B"
+  },
+  "keziou": {
+    "updates": 30,
+    "learning_rate": 1.0,
+    "schedule_power": 0.8
+  },
+  "input": "standardized, no whitening",
+  "initialization": "identity",
+  "evaluation": "centered-reference-ls-v1",
+  "device": "NVIDIA GeForce RTX 2060",
+  "torch": "2.5.1+cu118",
+  "dtype": "float64",
+  "timing": "synchronized solver wall time, separate process, after 48-sample warmup",
+  "memory": "CUDA peak allocated/reserved; total process RSS sampled at 10 ms",
+  "worker_timeout_seconds": 600,
+  "limitations": [
+    "exploratory extension, not original CCCA",
+    "FGM pairwise dependence decreases with dimension",
+    "different optimizer/update budgets; not equal-work timing",
+    "not the main fixed-tau Gumbel manuscript benchmark"
+  ],
+  "source_sha256": {
+    "comparators/methodes/ccca_fgm_nd.py": "5a59e6e0c9c624eef4df15bac0f1ec483bbda5316c4162532bf2c7a4e0e66357",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "comparators/methodes/keziou_method.py": "95dab37936b8eaf871da1b06f12b14302c94f0a892144c318c42ba5d0467c614",
+    "comparators/methodes/_copula_utils.py": "82ce31f62a20c1da5cc6444a76991b48ad72b1421370db6185006060b49aa66a",
+    "comparators/methodes/_utils.py": "914a31da75b48345d73e8653b31ca5b25e87563b7f8d5e0655dc65235fc1b98c",
+    "src/bss_metrics.py": "cacacc31fdbd9fba85a3b0c6b84bf9abc31054372f8b891da79fc6edf9244c21",
+    "experiments/exp6/run_exp4_dimensionality.py": "d2f6c3a40b08db65a58321b5bb6752563774cc7c171fd011b0df223efaa7c698",
+    "experiments/exp6/benchmark_utils.py": "5dc178e60d772211c8812e302b0c83bc8a159d432f678b264fc61000bcebb0d4"
+  }
+}

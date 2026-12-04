@@ -1,0 +1,50 @@
+{
+  "tex_sha256": "3eda2ce558eb055eab2f3275eba07bd7fee9e3fcdf32788e34d00cea22c4b76c",
+  "pdf_sha256": "2175c51f2b2d10c7b4fbf73ccb63b60ba5377943baa71a347f8de2cbfd394002",
+  "sensitivity_runs": 30,
+  "reused_outputs": 45,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "changes_in_red": true,
+  "existing_recovery_tables_preserved": true,
+  "existing_appendices_preserved": true,
+  "status": "passed",
+  "unchanged_existing_tables": 15,
+  "matched_inputs_all_seeds": true,
+  "baseline_outputs_reproduced": true,
+  "existing_45_outputs_unchanged": true,
+  "production_code_unchanged": true,
+  "no_undefined_references": true,
+  "no_overfull_boxes": true,
+  "pdf_pages": 36,
+  "metric_validation": {
+    "status": "passed",
+    "analytic_vs_piecewise_quadrature_abs_error": 4.85722573273506e-17,
+    "rank_monotone_invariance": true,
+    "permutation_invariance": true,
+    "sign_alignment_invariance": true,
+    "average_ties_checked": true
+  },
+  "visual_review": {
+    "status": "passed",
+    "pages_inspected": [
+      11,
+      22,
+      23,
+      24,
+      25,
+      26,
+      31,
+      32,
+      33
+    ],
+    "new_tables_red": true,
+    "appendix_heading_kept_with_text": true,
+    "equations_and_tables_legible": true
+  }
+}

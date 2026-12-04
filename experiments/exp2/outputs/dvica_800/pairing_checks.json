@@ -1,0 +1,107 @@
+{
+  "0": {
+    "checks": {
+      "X": true,
+      "S": true,
+      "A": true,
+      "S_vs_DV_archive": true,
+      "A_whitened_vs_DV_archive": true
+    },
+    "hashes": {
+      "X": "f1b8be08a7ef53edf98a5194686bd9eed7b389c506b014cffb324e8e18e8af2b",
+      "S": "f4acfb3bfc117d8f8f6f3e640e63c6215bd4a1b85fffaf97afd9887b69667b07",
+      "A": "b8d017ec3b94695d41e7edf3f9b828407da120f8af440c620acf672e08ebf92d",
+      "X_whitened": "86796f01e55138cb522d73cde6873ac5a1bc8f3291ef81cd4258e592e99c09cf",
+      "A_whitened": "a8359760ba06ba5be84bd8ff1dad6bad7cb610c184d69f29f91f1e773f510080"
+    },
+    "shared_input_archive": ".\\audit_metrics\\revision_20260917\\smoothing_sensitivity\\alpha1_batch1024_seed0.npz",
+    "shared_input_archive_sha256": "a103b408127c75445172a1859e5ccbf1879851f7fdc0c36a9ab5a8fb67437963",
+    "old_DV_archive": ".\\audit_metrics\\retained_outputs\\c10efc27fab854d42b3ac432873a42560e5c22f364058dc17a90d582af9ef93e.npz",
+    "old_DV_archive_sha256": "a550f4ae9d042071bd6b1b53af897d06a77db34a7636c35d4257c2c05455c51e",
+    "note": "Old DV NPZ retains S,A_whitened,Y,W but not X; X,S,A are compared bytewise with the paired published Exp.2 input archive."
+  },
+  "1": {
+    "checks": {
+      "X": true,
+      "S": true,
+      "A": true,
+      "S_vs_DV_archive": true,
+      "A_whitened_vs_DV_archive": true
+    },
+    "hashes": {
+      "X": "50792915618aed1268dbf7b7325c0d2a5f2942bd6c836707a31be4ede077075c",
+      "S": "5f3dd784f617b343eafc2a350612189f4e11991fad34b3ebc003d1a484ffb792",
+      "A": "e1276336c54cdad226d94eb18f8cbd5bef881feb426bd00d98db21abf23d529a",
+      "X_whitened": "17aabc6c4c57aba2f92f4e9779e0e5b2f1cc5d7adedc69da19296ff1a1cf47d0",
+      "A_whitened": "8a129ad78e91e2c14031db755bbf29958c7701df730ee0901935242ff580c5bc"
+    },
+    "shared_input_archive": ".\\audit_metrics\\revision_20260917\\smoothing_sensitivity\\alpha1_batch1024_seed1.npz",
+    "shared_input_archive_sha256": "8f04c82c3249f646deec12ba8ca16fa566f9a605f9dac802de2fb0b70b8916e0",
+    "old_DV_archive": ".\\audit_metrics\\retained_outputs\\c97984788e59c0caf0e4439e97b467280e3bb27ac0ba778e49e3bf0f493a7cfd.npz",
+    "old_DV_archive_sha256": "eec778217b7e25ccee8ffd72c5cb7311d84bb13c96b2c967287d75c970d45b56",
+    "note": "Old DV NPZ retains S,A_whitened,Y,W but not X; X,S,A are compared bytewise with the paired published Exp.2 input archive."
+  },
+  "2": {
+    "checks": {
+      "X": true,
+      "S": true,
+      "A": true,
+      "S_vs_DV_archive": true,
+      "A_whitened_vs_DV_archive": true
+    },
+    "hashes": {
+      "X": "f428ae3b2544320d59b2c5ce83a1c50f248a0e9370245b613d2cd0a9a843d1cd",
+      "S": "4ba34402def686911f25fefe244c29007bfb2dcd3f29115b0ae95971c8596513",
+      "A": "f575b7b03c2b56857a3f245fe3a1725c78b6d4e326589f579d6818c0aed946b8",
+      "X_whitened": "cc720277db8b8b39ea60f8776e08d2249b292d41fab1d4cea0549bbc10652036",
+      "A_whitened": "ac99e7755aecd28aebba8230dd04751aff4909168dc4e323360870f9bec265da"
+    },
+    "shared_input_archive": ".\\audit_metrics\\revision_20260917\\smoothing_sensitivity\\alpha1_batch1024_seed2.npz",
+    "shared_input_archive_sha256": "73f4479fa5e14d1804fbe081cc379e4dbc5747364e23131318ee019fe4d05887",
+    "old_DV_archive": ".\\audit_metrics\\retained_outputs\\6993872f9efb8e3bf75e4ff8d89ef1d5621affb8543d0b8d255bf3ec75fc6eb8.npz",
+    "old_DV_archive_sha256": "c534beaa970b626f8c1b070acb2aa76977ce753337dec906bff6253e2d8420bf",
+    "note": "Old DV NPZ retains S,A_whitened,Y,W but not X; X,S,A are compared bytewise with the paired published Exp.2 input archive."
+  },
+  "3": {
+    "checks": {
+      "X": true,
+      "S": true,
+      "A": true,
+      "S_vs_DV_archive": true,
+      "A_whitened_vs_DV_archive": true
+    },
+    "hashes": {
+      "X": "5c453e89f0d21e391a75fc37e73cedebcae70e7f185fd322b1b936cf21ca4c17",
+      "S": "2df545c94d74ed7cadbd97f40f6df42b3d4b389425d64000434a35f047c2b894",
+      "A": "75c8082b0b7b9804b3ddaa92b28d5af79ece116774e8ac25ad28ba37cb95de34",
+      "X_whitened": "183372223f8b698da78fd76eea8a7f1c122dda6d3eff9201be19655945f9bc05",
+      "A_whitened": "393029a57b4dd27a28fd2fd028a8d8d1ece64e7b61cabc0fa3d99748ca7b0577"
+    },
+    "shared_input_archive": ".\\audit_metrics\\revision_20260917\\smoothing_sensitivity\\alpha1_batch1024_seed3.npz",
+    "shared_input_archive_sha256": "bd94fc5da5165d8206388f2a0b4da9e8092ed8d039b2a544c2f58ee08e695953",
+    "old_DV_archive": ".\\audit_metrics\\retained_outputs\\a45b7cafd1c5ac5366534ae881dcdd036120a840c5b3c7d27fb9393a7fd7911b.npz",
+    "old_DV_archive_sha256": "26302abc67a653e7f6b7df11743f9bf4ce113d0820260aabfabab2b0275297f9",
+    "note": "Old DV NPZ retains S,A_whitened,Y,W but not X; X,S,A are compared bytewise with the paired published Exp.2 input archive."
+  },
+  "4": {
+    "checks": {
+      "X": true,
+      "S": true,
+      "A": true,
+      "S_vs_DV_archive": true,
+      "A_whitened_vs_DV_archive": true
+    },
+    "hashes": {
+      "X": "6e9b1b1c228d30e04e62373be62049a55c1c6c6cf931f6bd2acdf2ab983b4436",
+      "S": "b8389e020ed0c46dbdad1a30c7b41c5ac8b5977a58633e84f8a8a83d10e7274f",
+      "A": "26415dc45fcb01749038d9fc0503bcd74670e1527ab81b121270c1552968b62c",
+      "X_whitened": "c5e1c507f193957f80a0f3f584ac5966c9ae390f58f57ea559f3cd4c459e8389",
+      "A_whitened": "a96f7d3d4f7823f6894c78d7ccd7cef9bc992ce2c6d10a493c0f8b95540c3ca2"
+    },
+    "shared_input_archive": ".\\audit_metrics\\revision_20260917\\smoothing_sensitivity\\alpha1_batch1024_seed4.npz",
+    "shared_input_archive_sha256": "b7e6b921cf1aade28e21d6d2672a523b45443b05cc693b39a724fc8f1ca1e444",
+    "old_DV_archive": ".\\audit_metrics\\retained_outputs\\b75eec5e03c7eb1233cd52df4074c11aa0e769c4f8579d866ec4271d9e5eacdf.npz",
+    "old_DV_archive_sha256": "f5b0cca37c2f64c0cb1ce4a6dd841c210a99dea963014e8a8ece3dc948ebf213",
+    "note": "Old DV NPZ retains S,A_whitened,Y,W but not X; X,S,A are compared bytewise with the paired published Exp.2 input archive."
+  }
+}

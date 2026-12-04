@@ -1,0 +1,202 @@
+{
+  "tag": "A_C4_codine_seed1_attempt0",
+  "task": "A",
+  "cell": "C4",
+  "seed": 1,
+  "method": "codine",
+  "attempt": 0,
+  "block": 16,
+  "total_s": 30.37109580001561,
+  "optimization_s": 30.35949729999993,
+  "updates": 1000,
+  "stop_reason": "update_cap",
+  "scores": {
+    "raw": {
+      "SNR": 40.584263149048965,
+      "MSE": 0.00014486185008493564,
+      "corr": 0.9999275647832848,
+      "Amari": 0.01196087769957705,
+      "worst_SNR": 35.84395536315607,
+      "per_source": [
+        {
+          "variance": 0.9999999999999666,
+          "mse": 2.9345594120162932e-05,
+          "abs_corr": 0.999985327095293,
+          "snr_db": 45.32457093494186,
+          "beta": 0.9999852533181043,
+          "mse_identity": 2.9345594119932892e-05,
+          "estimate_variance": 1.000000147556525
+        },
+        {
+          "variance": 0.9999999999999661,
+          "mse": 0.00026037810604970837,
+          "abs_corr": 0.9998698024712768,
+          "snr_db": 35.84395536315607,
+          "beta": 0.9998697461517477,
+          "mse_identity": 0.0002603781060499433,
+          "estimate_variance": 1.000000112653701
+        }
+      ],
+      "perm": [
+        0,
+        1
+      ]
+    },
+    "ema": {
+      "SNR": 40.58342247666178,
+      "MSE": 0.00015642844127586265,
+      "corr": 0.9999217806166536,
+      "Amari": 0.012253978948021483,
+      "worst_SNR": 35.43416396762958,
+      "per_source": [
+        {
+          "variance": 0.9999999999999666,
+          "mse": 2.671356818178351e-05,
+          "abs_corr": 0.9999866431267062,
+          "snr_db": 45.73268098569399,
+          "beta": 0.9999866221736075,
+          "mse_identity": 2.6713568181623512e-05,
+          "estimate_variance": 1.0000000419067248
+        },
+        {
+          "variance": 0.9999999999999661,
+          "mse": 0.0002861433143699418,
+          "abs_corr": 0.9998569181066009,
+          "snr_db": 35.43416396762958,
+          "beta": 0.9998569410611937,
+          "mse_identity": 0.00028614331436992575,
+          "estimate_variance": 0.9999999540842116
+        }
+      ],
+      "perm": [
+        0,
+        1
+      ]
+    },
+    "selected": {
+      "SNR": 40.58342247666178,
+      "MSE": 0.00015642844127586265,
+      "corr": 0.9999217806166536,
+      "Amari": 0.012253978948021483,
+      "worst_SNR": 35.43416396762958,
+      "per_source": [
+        {
+          "variance": 0.9999999999999666,
+          "mse": 2.671356818178351e-05,
+          "abs_corr": 0.9999866431267062,
+          "snr_db": 45.73268098569399,
+          "beta": 0.9999866221736075,
+          "mse_identity": 2.6713568181623512e-05,
+          "estimate_variance": 1.0000000419067248
+        },
+        {
+          "variance": 0.9999999999999661,
+          "mse": 0.0002861433143699418,
+          "abs_corr": 0.9998569181066009,
+          "snr_db": 35.43416396762958,
+          "beta": 0.9998569410611937,
+          "mse_identity": 0.00028614331436992575,
+          "estimate_variance": 0.9999999540842116
+        }
+      ],
+      "perm": [
+        0,
+        1
+      ]
+    }
+  },
+  "published_check": {},
+  "peak_cuda": {
+    "allocated": 38945280,
+    "reserved": 50331648
+  },
+  "baseline_cuda": {
+    "allocated": 8519680,
+    "reserved": 20971520
+  },
+  "process_peaks": {
+    "rss": 1063763968,
+    "Dedicated Usage": 166555648,
+    "Shared Usage": 88080384
+  },
+  "memory_errors": [],
+  "input_hashes": {
+    "S": "54e380ec6c74795216bea9a5bb311e62ae48bee00d76b1479d9a00856796bbae",
+    "X": "89771c2b4727b353687bc1e958d1646f55ad591a70a86c8bf493358aa52ccde5",
+    "A_eff": "af1611f7b647a446b74d068daf05d114abd537566f82a8826e4407ad2a5164e2",
+    "A": "06db343cc6806912074a2a890906b286a06b96ddb2706abfe8146f5f788a6bcd"
+  },
+  "output_hashes": {
+    "raw_Y": "fc1ba6a1e61dff79764c15bb6f423a8fb38bcc14576f7022a00679304a3b03a4",
+    "raw_W": "597eeed61f3715d4bcb1d0d7306b343d999cb281c031c6e460d122d91a5b2935",
+    "raw_B": "767a606e02dba61033b1131b3b4329402f22dcef2cfc162e54a27efe84475cad",
+    "ema_Y": "9d2cf617a0f6507c02926e8e007fa396ce6edac174e17237c7624efb801e3245",
+    "ema_W": "7617cd4dc76d373dae145fc1d50ec94f65c02f7471112efad4a4bc3199451f44",
+    "ema_B": "c8e06c11e50c3b6a7b44db2964e37c2d68c51894d38337dd171d140965cf94ad",
+    "selected_Y": "9d2cf617a0f6507c02926e8e007fa396ce6edac174e17237c7624efb801e3245",
+    "selected_W": "7617cd4dc76d373dae145fc1d50ec94f65c02f7471112efad4a4bc3199451f44",
+    "selected_B": "c8e06c11e50c3b6a7b44db2964e37c2d68c51894d38337dd171d140965cf94ad"
+  },
+  "output_file_sha256": "8c1734fe4c71934299cc8c90173c679c815026460e4339297bc3c34765a929b1",
+  "protocol_sha256": "ba8fc686f200ccb5d62a66333537aa17fac678ad34ddc6fe9d7e5269ecdb6d01",
+  "code_sha256": {
+    "experiments/exp6_fairness/worker_v2.py": "1a7432a7029e73aa8bc16a4565a25513d334afffc9ecdbf8a549947045c7cd88",
+    "experiments/exp6_fairness/solvers.py": "a170f6e93fd9e57e5df2a84628769cf18388ac7ef8fc712c9b964a13102a7c8f",
+    "experiments/exp6_fairness/common.py": "6ad570b65bd6c7afff946b259da341a2e59b6404ccab362e254b215d099b9afa",
+    "experiments/exp6_fairness/sources/ccca_blocked_nd_precision.py": "b74a5cf14d75bb336be76685ea1bd0bc300f180e6dcfa688c35e969afdf24081",
+    "experiments/exp6_fairness/sources/ccca_precision_original.py": "1409126ff87dcac43ba31ce2210f735c74cb9079bc7582968d88d3444eb3ce07",
+    "experiments/exp6_fairness/sources/codine_instrumented.py": "ac5dd92d59cf4876d76e99eaf61dbfcfa2246736302ff37c549586574408e8b7",
+    "experiments/exp6_fairness/sources/gumbel_density_nd_precision.py": "2fab2f7ff758de1f7a157ad690f5ae94be03f7ea5f436c5ccf899c204332e401"
+  },
+  "environment_start": {
+    "utc": "2026-11-22T19:40:18.016070+00:00",
+    "pid": 34044,
+    "power": {
+      "ok": true,
+      "AC": 1,
+      "battery_percent": 100
+    },
+    "power_plan": {
+      "returncode": 0,
+      "stdout": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "stderr": ""
+    },
+    "locked": false,
+    "gpu": {
+      "returncode": 0,
+      "stdout": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], memory.used [MiB]\nNVIDIA GeForce RTX 2060, 536.99, P8, 300 MHz, 405 MHz, 69, 13.09 W, 1011 MiB",
+      "stderr": ""
+    },
+    "python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.23.5",
+    "torch": "2.5.1+cu118",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 6
+  },
+  "environment_end": {
+    "utc": "2026-11-22T19:40:49.087305+00:00",
+    "pid": 34044,
+    "power": {
+      "ok": true,
+      "AC": 1,
+      "battery_percent": 100
+    },
+    "power_plan": {
+      "returncode": 0,
+      "stdout": "Power Scheme GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (Balanced)",
+      "stderr": ""
+    },
+    "locked": false,
+    "gpu": {
+      "returncode": 0,
+      "stdout": "name, driver_version, pstate, clocks.current.sm [MHz], clocks.current.memory [MHz], temperature.gpu, power.draw [W], memory.used [MiB]\nNVIDIA GeForce RTX 2060, 536.99, P0, 1065 MHz, 5479 MHz, 69, 25.59 W, 1106 MiB",
+      "stderr": ""
+    },
+    "python": "3.10.4 (tags/v3.10.4:9d38120, Mar 23 2022, 23:13:41) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "1.23.5",
+    "torch": "2.5.1+cu118",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "threads": 6
+  },
+  "imports_during_timing": []
+}

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "analytic_vs_piecewise_quadrature_abs_error": 4.85722573273506e-17,
+  "rank_monotone_invariance": true,
+  "permutation_invariance": true,
+  "sign_alignment_invariance": true,
+  "average_ties_checked": true
+}

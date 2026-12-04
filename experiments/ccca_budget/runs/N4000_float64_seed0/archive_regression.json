@@ -1,0 +1,16 @@
+{
+  "W": {
+    "bit_identical": true,
+    "max_abs_difference": 0.0
+  },
+  "Y": {
+    "bit_identical": true,
+    "max_abs_difference": 0.0
+  },
+  "metrics": {
+    "SNR(dB)": 0.0,
+    "MSE": 0.0,
+    "|r|": 0.0,
+    "Amari": 0.0
+  }
+}

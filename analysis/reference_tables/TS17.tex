@@ -1,0 +1,22 @@
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{6pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{\revtwo{Selected operator timings from the FLOP-enabled
+profile, in seconds. ``Self'' excludes recorded child calls;
+``inclusive'' includes them. These fallback measurements are not
+individual CUDA-kernel durations.}}
+\label{tab:instrumented_operator_times}
+\revtwo{%
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Operator & Calls & Self (s) & Inclusive (s) \\
+\midrule
+\texttt{quantile} & 12800 & 3.375 & 18.830 \\
+\texttt{mul} & 60000 & 5.624 & 5.624 \\
+\texttt{div} & 41600 & 5.039 & 5.039 \\
+\texttt{sort} & 12800 & 1.937 & 4.250 \\
+\texttt{mm} & 41608 & 2.727 & 2.801 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "seed": 3,
+  "metric_version": "centered-reference-ls-v1",
+  "pairing_gaps": {
+    "empirical_tau_mean": 0.0,
+    "mixing_condition_number": 0.0
+  },
+  "metric_reevaluation_gaps": {
+    "SNR(dB)": 0.0,
+    "|r|": 0.0,
+    "MSE": 0.0,
+    "Amari": 0.0
+  },
+  "per_source_identical": true,
+  "W_identical": true,
+  "available_seeds": 4,
+  "seed4_not_launched": true,
+  "protected_sha256": {
+    "experiments/ccca_d3/outputs/d3_ccca_seed0.json": "2753724f0420be4b1128eb7bcd8f95973374f29e6c5cc5056306fadc96f9ba8b",
+    "experiments/ccca_d3/outputs/d3_ccca_seed1.json": "3f3bec4d00aba09b6cad062614b0987c59a7193f5d411ad57b73403aa85d44ed",
+    "experiments/ccca_d3/outputs/d3_ccca_seed2.json": "16dc6e03e9ee67a4da0cc260918a340b49f854d93294e179fdf3fe734acadc9f",
+    "experiments/ccca_d3/run_campaign_d3.py": "28d81cf6155f595c5f8641b9b236f8cc26e7d6cf815ed9ea5fa418f699985846",
+    "experiments/ccca_d3/ccca_blocked_nd.py": "4a292ad6718d98e6e8e11fe0775ae9f678870d137b75d411f79c78ba8480dacd",
+    "experiments/ccca_d3/gumbel_density_nd.py": "fd6f1bbf2c843932034bbdefce754d8f1ca2bcf9d53f641e4f3c57ea464984da"
+  },
+  "protected_unchanged": {
+    ".\\A8\\outputs\\d3_ccca_seed0.json": true,
+    ".\\A8\\outputs\\d3_ccca_seed1.json": true,
+    ".\\A8\\outputs\\d3_ccca_seed2.json": true,
+    ".\\A8\\run_campaign_d3.py": true,
+    ".\\A8\\ccca_blocked_nd.py": true,
+    ".\\A8\\gumbel_density_nd.py": true
+  },
+  "evaluation_artifact": ".\\A8\\outputs\\d3_retained\\432328069f35ea4814e9310bac307e22c63bf39e1d3ef19652f5dcb2c73e4270.npz",
+  "evaluation_artifact_sha256": "777f72523c6478f65509a345eda336ce7e0acda7e3d4a85d202d3beacb8213a9",
+  "result_json_sha256": "9b65a93cbd58e03729be5e186a1aedc87232a1c48070801e38c214b2e6e31dc1",
+  "aggregate_csv_sha256": "2202acb3f7e60e4caaa8ea98fb7f6f7308acd9443174bf25d0045233844e5912",
+  "aggregate_report_sha256": "61a8da91158f46cf3b9aec4a23f2c4e60c8d1932b1b42cb2757a2e8de97f1c8c"
+}

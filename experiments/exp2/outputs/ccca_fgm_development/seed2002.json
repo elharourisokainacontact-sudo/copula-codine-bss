@@ -1,0 +1,128 @@
+{
+  "row": {
+    "Method": "CCCA 2023 (extension FGM, theta connu)",
+    "SNR(dB)": 51.17311977953759,
+    "|r|": 0.999995975655414,
+    "MSE": 8.048671346868795e-06,
+    "Amari": 0.0029215619719688488,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999853,
+    "source_1.mse": 5.495170990692128e-06,
+    "source_1.abs_corr": 0.99999725241073,
+    "source_1.snr_db": 52.60018789289862,
+    "source_1.beta": 0.9595613261776563,
+    "source_1.mse_identity": 5.495170990688e-06,
+    "source_1.estimate_variance": 1.0860558055523302,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999658,
+    "source_2.mse": 1.0602171703045463e-05,
+    "source_2.abs_corr": 0.9999946989000978,
+    "source_2.snr_db": 49.74605166617657,
+    "source_2.beta": 0.9820157723172467,
+    "source_2.mse_identity": 1.0602171702677935e-05,
+    "source_2.estimate_variance": 1.0369515599497705,
+    "source_2.estimated_column": 1,
+    "meta.evaluation_artifact": "audit_metrics\\retained_outputs\\d0963e7ee71240802a416e5d711830a6d97ea3e53ef70721f050a12759b020ab.npz",
+    "seed": 2002,
+    "time(s)": 0.14863349962979555,
+    "scenario": "dependent_fgm",
+    "preprocess": "standardized",
+    "meta.family": "fgm",
+    "meta.theta_pair": 0.9,
+    "meta.target_mode": "known_parameter",
+    "meta.parameter_source": "experiment_protocol",
+    "meta.implementation": "ccca_direct_kde_fgm_extension",
+    "meta.original_ccca_fidelity_certified": false,
+    "meta.optimizer": "lbfgs",
+    "meta.initialization": "identity",
+    "meta.orientation": "cdf",
+    "meta.bandwidth_gradient": "adaptive",
+    "meta.max_updates": 500,
+    "meta.tolerance": 1e-06,
+    "meta.optimizer_ftol": 1e-12,
+    "meta.optimizer_maxfun": 5000,
+    "meta.optimizer_maxls": 30,
+    "meta.device": "cuda",
+    "meta.torch_dtype": "float64",
+    "meta.stop_reason": "gradient_tolerance",
+    "meta.attempted_updates": 8,
+    "meta.objective_calls": 10,
+    "meta.final_objective": -0.11281620840221762,
+    "meta.final_gradient_norm": 9.387691120775287e-09,
+    "meta.optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+    "N_samples": 1000,
+    "D": 2,
+    "source_theta": 0.9,
+    "initial_SNR_dB": 21.51403004585877
+  },
+  "history": [
+    {
+      "update": 1,
+      "objective": -0.1000370603974514,
+      "parameter": 0.9,
+      "objective_calls": 3,
+      "gradient_norm": 0.10812007853239042,
+      "condition": 1.4031548862450043
+    },
+    {
+      "update": 2,
+      "objective": -0.10435795800906374,
+      "parameter": 0.9,
+      "objective_calls": 4,
+      "gradient_norm": 0.08061441339402091,
+      "condition": 1.4676044059911237
+    },
+    {
+      "update": 3,
+      "objective": -0.1091451045114509,
+      "parameter": 0.9,
+      "objective_calls": 5,
+      "gradient_norm": 0.09181366961633577,
+      "condition": 1.478864449581631
+    },
+    {
+      "update": 4,
+      "objective": -0.1119665854982895,
+      "parameter": 0.9,
+      "objective_calls": 6,
+      "gradient_norm": 0.0396626871637482,
+      "condition": 1.4106172408695654
+    },
+    {
+      "update": 5,
+      "objective": -0.112786458041053,
+      "parameter": 0.9,
+      "objective_calls": 7,
+      "gradient_norm": 0.011580698137932107,
+      "condition": 1.4075523066184448
+    },
+    {
+      "update": 6,
+      "objective": -0.11281618903554,
+      "parameter": 0.9,
+      "objective_calls": 8,
+      "gradient_norm": 0.00032584200702973846,
+      "condition": 1.3997086099371852
+    },
+    {
+      "update": 7,
+      "objective": -0.1128162083942558,
+      "parameter": 0.9,
+      "objective_calls": 9,
+      "gradient_norm": 4.214051337905747e-06,
+      "condition": 1.3994962179832464
+    },
+    {
+      "update": 8,
+      "objective": -0.11281620840221762,
+      "parameter": 0.9,
+      "objective_calls": 10,
+      "gradient_norm": 9.387691120775287e-09,
+      "condition": 1.3994945468025344
+    }
+  ]
+}

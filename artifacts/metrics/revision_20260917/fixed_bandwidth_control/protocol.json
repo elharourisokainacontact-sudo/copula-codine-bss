@@ -1,0 +1,26 @@
+{
+  "benchmark": "Exp. 2 FGM",
+  "N": 4000,
+  "D": 2,
+  "theta": 0.9,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "batches": [
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "runs": 20,
+  "calibration": "For each seed, whiten the original observations, take 1024 rows without replacement with independent numpy seed 900000+seed, and apply the original clamped Silverman rule to the two columns at identity initialization.",
+  "bandwidth": "Two float32 marginal constants per seed, frozen over all batches, phases and iterations; identical across all four batch sizes within each seed.",
+  "calibration_data": "Observations only; no true sources, learned separator, recovery outcomes or trained-bandwidth statistics.",
+  "training": "Same archived configurations except batch size and the explicitly frozen bandwidth; 800 separator updates, 2400 critic updates, original checkpoint selection.",
+  "interpretation": "Conditional batch-size sensitivity at fixed numerical smoothing scales; sample visits still vary at fixed update budget. The frozen M=1024 run is a new control and is not the adaptive baseline.",
+  "archive_sha256": "3db84171984260269dfbf655931c55e7865169c3d5eccfe984231391fd7ad70c"
+}

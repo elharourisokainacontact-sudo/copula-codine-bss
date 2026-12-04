@@ -1,0 +1,219 @@
+{
+  "row": {
+    "Method": "CCCA 2023 (indep., reconstruction Python)",
+    "SNR(dB)": 47.870626223019535,
+    "|r|": 0.999986385755697,
+    "MSE": 2.7228184563978508e-05,
+    "Amari": 0.004580450828242033,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999857,
+    "source_1.mse": 5.43908027593912e-06,
+    "source_1.abs_corr": 0.9999972804561641,
+    "source_1.snr_db": 52.64474531341081,
+    "source_1.beta": 1.1212557087707073,
+    "source_1.mse_identity": 5.439080275837427e-06,
+    "source_1.estimate_variance": 0.7954049756315549,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999655,
+    "source_2.mse": 4.9017288852017895e-05,
+    "source_2.abs_corr": 0.9999754910552299,
+    "source_2.snr_db": 43.09650713262826,
+    "source_2.beta": 1.2151379105224156,
+    "source_2.mse_identity": 4.9017288851869705e-05,
+    "source_2.estimate_variance": 0.6772165620258204,
+    "source_2.estimated_column": 1,
+    "meta.evaluation_artifact": "audit_metrics\\retained_outputs\\fd3c12db9593fce07eb825c7556830200e2014272ed39dee792b354a4f81518e.npz",
+    "seed": 4,
+    "time(s)": 1.4620267003774643,
+    "scenario": "independent",
+    "preprocess": "standardized",
+    "meta.max_updates": 500,
+    "meta.tolerance": 1e-06,
+    "meta.orientation": "cdf",
+    "meta.bandwidth_gradient": "adaptive",
+    "meta.signed_gaussian": true,
+    "meta.device": "cuda",
+    "meta.family": "gaussian",
+    "meta.target_mode": "independence",
+    "meta.optimizer": "lbfgs",
+    "meta.optimizer_ftol": 1e-12,
+    "meta.optimizer_maxls": 30,
+    "meta.optimizer_maxfun": 5000,
+    "meta.initialization": "identity",
+    "meta.implementation": "ccca_paper_equation_reconstruction",
+    "meta.original_ccca_fidelity_certified": false,
+    "meta.stop_reason": "gradient_tolerance",
+    "meta.attempted_updates": 8,
+    "meta.last_target_parameter": 0.0,
+    "meta.objective_calls": 11,
+    "meta.final_objective": -0.10000239520125985,
+    "meta.final_gradient_norm": 7.941334168394602e-10,
+    "meta.optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+    "N_samples": 4000,
+    "D": 2,
+    "initial_SNR_dB": 10.823706207415878
+  },
+  "history": [
+    {
+      "update": 1,
+      "objective": -0.0902267760618151,
+      "parameter": 0.0,
+      "gradient_norm": 0.17865623012169618,
+      "condition": 1.759141595973749,
+      "h": [
+        0.1750496766875504,
+        0.1769540109155542
+      ],
+      "H": [
+        0.07115980086978693,
+        0.07175908733974527
+      ],
+      "objective_calls": 3
+    },
+    {
+      "update": 2,
+      "objective": -0.09725346505171233,
+      "parameter": 0.0,
+      "gradient_norm": 0.07969979366542185,
+      "condition": 1.9128154492754186,
+      "h": [
+        0.1736471166299688,
+        0.17014903034356435
+      ],
+      "H": [
+        0.07116506698806557,
+        0.07175067161783276
+      ],
+      "objective_calls": 5
+    },
+    {
+      "update": 3,
+      "objective": -0.09935945348907259,
+      "parameter": 0.0,
+      "gradient_norm": 0.05741413907676768,
+      "condition": 1.9394760821272956,
+      "h": [
+        0.17669638628423498,
+        0.16584700373752995
+      ],
+      "H": [
+        0.07115489499817211,
+        0.0717490151210852
+      ],
+      "objective_calls": 6
+    },
+    {
+      "update": 4,
+      "objective": -0.09998738008360221,
+      "parameter": 0.0,
+      "gradient_norm": 0.00838674240000941,
+      "condition": 1.8932002537654584,
+      "h": [
+        0.17935923165201018,
+        0.16595230464225602
+      ],
+      "H": [
+        0.0711515020617579,
+        0.0717490580525614
+      ],
+      "objective_calls": 7
+    },
+    {
+      "update": 5,
+      "objective": -0.10000234053764522,
+      "parameter": 0.0,
+      "gradient_norm": 0.0004429396217091715,
+      "condition": 1.8854581332360583,
+      "h": [
+        0.17982385551349306,
+        0.1659609586795008
+      ],
+      "H": [
+        0.07115133343013941,
+        0.07174906928185326
+      ],
+      "objective_calls": 8
+    },
+    {
+      "update": 6,
+      "objective": -0.10000239517229631,
+      "parameter": 0.0,
+      "gradient_norm": 1.4587444094894059e-05,
+      "condition": 1.8850363051528745,
+      "h": [
+        0.17985561838036668,
+        0.16595582972779288
+      ],
+      "H": [
+        0.07115132630255845,
+        0.07174907139563934
+      ],
+      "objective_calls": 9
+    },
+    {
+      "update": 7,
+      "objective": -0.10000239520095866,
+      "parameter": 0.0,
+      "gradient_norm": 1.39577349275746e-06,
+      "condition": 1.885025277535237,
+      "h": [
+        0.1798556844624507,
+        0.16595638787116454
+      ],
+      "H": [
+        0.07115132629176067,
+        0.07174907127150205
+      ],
+      "objective_calls": 10
+    },
+    {
+      "update": 8,
+      "objective": -0.10000239520125985,
+      "parameter": 0.0,
+      "gradient_norm": 7.941334168394602e-10,
+      "condition": 1.8850261015326533,
+      "h": [
+        0.17985569514442892,
+        0.1659563322276016
+      ],
+      "H": [
+        0.07115132628914758,
+        0.07174907128442859
+      ],
+      "objective_calls": 11
+    }
+  ],
+  "initial_metrics": {
+    "Method": "Input mixture",
+    "SNR(dB)": 10.823706207415878,
+    "|r|": 0.9523431632823972,
+    "MSE": 0.09256688823430498,
+    "Amari": 0.3115074729505678,
+    "perm": [
+      0,
+      1
+    ],
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999857,
+    "source_1.mse": 0.051028517148538996,
+    "source_1.abs_corr": 0.9741516734325617,
+    "source_1.snr_db": 12.921870517650367,
+    "source_1.beta": 0.9741516734325629,
+    "source_1.mse_identity": 0.05102851714853889,
+    "source_1.estimate_variance": 0.9999999999999836,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999655,
+    "source_2.mse": 0.13410525932007095,
+    "source_2.abs_corr": 0.9305346531322327,
+    "source_2.snr_db": 8.725541897181389,
+    "source_2.beta": 0.9305346531322246,
+    "source_2.mse_identity": 0.1341052593200707,
+    "source_2.estimate_variance": 0.9999999999999833,
+    "source_2.estimated_column": 1,
+    "meta.evaluation_artifact": "audit_metrics\\retained_outputs\\b98148d54f85415b755b0b0b50e7c8b856e4153d44bb464e0b2a490e3f9aeeef.npz"
+  }
+}

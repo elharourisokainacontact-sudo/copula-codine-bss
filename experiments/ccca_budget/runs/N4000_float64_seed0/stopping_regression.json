@@ -1,0 +1,6 @@
+{
+  "archived_updates": 500,
+  "new_updates": 500,
+  "archived_stop_reason": "update_cap",
+  "new_stop_reason": "update_cap"
+}

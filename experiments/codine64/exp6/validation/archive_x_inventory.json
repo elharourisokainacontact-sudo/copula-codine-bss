@@ -1,0 +1,21 @@
+{
+  "scope": "@repo/",
+  "command": "rg --files --hidden --no-ignore PROJECT -g *.npz -g !.git/**",
+  "npz_scanned": 3298,
+  "archives_with_X": 1463,
+  "candidates": [],
+  "matches": {
+    "exp6_d2_n20000_seed0": [],
+    "exp6_d2_n20000_seed1": [],
+    "exp6_d2_n20000_seed2": [],
+    "exp6_d2_n20000_seed3": [],
+    "exp6_d2_n20000_seed4": [],
+    "exp6_d3_n20000_seed0": [],
+    "exp6_d3_n20000_seed1": [],
+    "exp6_d3_n20000_seed2": [],
+    "exp6_d3_n20000_seed3": [],
+    "exp6_d3_n20000_seed4": []
+  },
+  "errors": [],
+  "limitation": "An absent matching archived X is recorded as null, never as a zero difference. The new frozen codine64 inputs are not historical archives."
+}

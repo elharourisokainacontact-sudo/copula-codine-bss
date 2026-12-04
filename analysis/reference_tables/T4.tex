@@ -1,0 +1,98 @@
+\begin{table}[!htbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Marginal-source library used by the synthetic benchmarks.}
+\label{tab:source_library}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{cll}
+\toprule
+\textbf{Index} &
+\textbf{Short description} &
+\textbf{Raw source generator \(\widetilde{s}_{k,t}\)} \\
+\midrule
+
+\(G_1\) &
+Laplace &
+\(\widetilde{s}_{1,t}\sim\operatorname{Laplace}(0,1)\) \\
+
+\(G_2\) &
+Tanh--Gaussian sinusoid &
+\(\widetilde{s}_{2,t}
+=
+\tanh\!\left(
+0.8Z_{2,t}
++
+0.4\sin(2\pi f_2t+\phi_2)
+\right)\) \\
+
+\(G_3\) &
+Student &
+\(\widetilde{s}_{3,t}=T_{3,t},
+\quad T_{3,t}\sim t_5\) \\
+
+\(G_4\) &
+Uniform sinusoid &
+\(\widetilde{s}_{4,t}
+=
+V_{4,t}
++
+0.2\sin(2\pi f_4t+\phi_4)\) \\
+
+\(G_5\) &
+Noisy binary waveform &
+\(\widetilde{s}_{5,t}
+=
+\operatorname{sign}\!\left[
+\sin(2\pi f_5t+\phi_5)
+\right]
++
+0.25Z_{5,t}\) \\
+
+\(G_6\) &
+Centered chi-square &
+\(\widetilde{s}_{6,t}
+=
+Q_{6,t}-2,
+\quad Q_{6,t}\sim\chi^2_2\) \\
+
+\(G_7\) &
+Logistic &
+\(\widetilde{s}_{7,t}
+\sim
+\operatorname{Logistic}(0,1)\) \\
+
+\(G_8\) &
+Bimodal Gaussian mixture &
+\(\widetilde{s}_{8,t}
+\sim
+0.6\,\mathcal N(-2,0.45^2)
++
+0.4\,\mathcal N(1.7,0.8^2)\) \\
+
+\(G_9\) &
+Noisy sawtooth &
+\(\widetilde{s}_{9,t}
+=
+2\left[
+\left(
+f_9t+\frac{\phi_9}{2\pi}
+\right)
+\bmod 1
+\right]
+-1
++
+0.12Z_{9,t}\) \\
+
+\(G_{10}\) &
+Signed exponential sinusoid &
+\(\widetilde{s}_{10,t}
+=
+R_{10,t}\bigl(E_{10,t}-1\bigr)
++
+0.15\sin(2\pi f_{10}t+\phi_{10})\) \\
+
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,25 @@
+\begin{table}[H]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Measured peak memory (GiB, maximum of five per-run peaks). Alloc. and Res.: PyTorch tensor allocation and caching-allocator counters; Ded. and Shared: Windows GPU process-memory counters; RSS: host resident memory. \revtwo{CCCA uses the later paired float64 reruns described above.} Counters have different scopes and must not be added together.}
+\label{tab:resource_memory}
+\begin{tabular}{rlrrrrr}
+\toprule
+\(N\) & Method & Alloc. & Res. & Ded. & Shared & RSS \\
+\midrule
+1000 & Copula-CODINE BSS & 0.036 & 0.045 & 0.153 & 0.082 & 0.957 \\
+1000 & Keziou & 0.114 & 0.150 & 0.251 & 0.080 & 0.623 \\
+\revtwo{1000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{0.077} & \revtwo{0.092} & \revtwo{0.223} & \revtwo{0.082} & \revtwo{0.704} \\
+2000 & Copula-CODINE BSS & 0.036 & 0.045 & 0.153 & 0.082 & 0.964 \\
+2000 & Keziou & 0.429 & 0.451 & 0.552 & 0.080 & 0.623 \\
+\revtwo{2000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{0.279} & \revtwo{0.359} & \revtwo{0.491} & \revtwo{0.082} & \revtwo{0.690} \\
+5000 & Copula-CODINE BSS & 0.036 & 0.047 & 0.155 & 0.082 & 0.963 \\
+5000 & Keziou & 2.618 & 2.639 & 2.739 & 0.080 & 0.625 \\
+\revtwo{5000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{0.771} & \revtwo{1.029} & \revtwo{1.161} & \revtwo{0.082} & \revtwo{0.692} \\
+7000 & Copula-CODINE BSS & 0.036 & 0.047 & 0.155 & 0.082 & 0.965 \\
+7000 & Keziou & 5.122 & 5.135 & 5.058 & 0.570 & 1.691 \\
+\revtwo{7000} & \revtwo{CCCA (known \(\theta\))} & \revtwo{1.078} & \revtwo{1.418} & \revtwo{1.550} & \revtwo{0.082} & \revtwo{0.693} \\
+\bottomrule
+\end{tabular}
+\end{table}

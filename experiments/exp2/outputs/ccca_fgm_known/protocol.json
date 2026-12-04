@@ -1,0 +1,30 @@
+{
+  "config": {
+    "theta_pair": 0.9,
+    "max_updates": 500,
+    "tolerance": 1e-06,
+    "device": "cuda"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "N_samples": 4000,
+  "D": 2,
+  "cond_max": 15.0,
+  "source_theta": 0.9,
+  "method": "CCCA direct-KDE extension, FGM with known theta, L-BFGS",
+  "metric_version": "centered-reference-ls-v1",
+  "development": false,
+  "baseline_path": "artifacts/metrics/revision_20260917/experience_2/outputs/exp2_dependent_runs.csv",
+  "baseline_sha256": "3db84171984260269dfbf655931c55e7865169c3d5eccfe984231391fd7ad70c",
+  "source_sha256": {
+    "comparators/methodes/ccca_fgm_method.py": "8d223d9f3b1f9c5f99f3dc17f6b37f3796dead969e44e432375faf769a475b16",
+    "comparators/methodes/ccca_paper.py": "4a0dbc19b5d5282befa2764e4579a51fc2609ca298b761b18a2fab156fed9bdd",
+    "experiments/exp2/benchmark_utils.py": "dd43d6bd696baec5a3d5ff9c1a92524169e9724452580a92aa36d87ae7eaba71"
+  },
+  "notebook_sha256": "9592df96332b27470f51e3ad4315bf744a19bff0e3ca835bedad6b49c64f4eba"
+}

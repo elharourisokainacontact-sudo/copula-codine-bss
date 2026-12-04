@@ -1,0 +1,97 @@
+{
+  "method": "codine",
+  "variant": "original",
+  "n": 2000,
+  "seed": 4,
+  "status": "ok",
+  "total_seconds": 29.08715539984405,
+  "core_seconds": 27.73676440026611,
+  "counts": {
+    "critic_updates": 2400,
+    "separator_updates": 800,
+    "source_draws": 3276800,
+    "target_draws": 2457600,
+    "checkpoints": 8,
+    "marginal_cdf_calls": 0,
+    "density_calls": 0,
+    "gradient_calls": 0
+  },
+  "selected_epoch": 800,
+  "cuda_baseline": {
+    "allocated": 8519680,
+    "reserved": 20971520,
+    "driver_free": 5324668928
+  },
+  "cuda_peak": {
+    "allocated": 38673920,
+    "reserved": 48234496
+  },
+  "sampled_peaks": {
+    "rss": 1010266112,
+    "Dedicated Usage": 164462592,
+    "Shared Usage": 88080384
+  },
+  "monitor_errors": [],
+  "sample_count": 279,
+  "config": {
+    "n_samples": 2000,
+    "batch_size": 1024,
+    "num_epochs": 800,
+    "lr_t": 0.001,
+    "lr_b": 0.001,
+    "milestones": [
+      600
+    ],
+    "lr_gamma": 0.1,
+    "hidden_dim": 128,
+    "eval_every": 100,
+    "seed": 4,
+    "use_whitening": true,
+    "orthogonalize_b": false,
+    "use_rotation_parameterization": false,
+    "t_steps_per_epoch": 3,
+    "b_grad_ema_decay": 0.9,
+    "b_eval_ema_decay": 0.96,
+    "plot_smoothing_alpha": 0.2,
+    "checkpoint_selection": "target_mmd_plateau",
+    "checkpoint_min_epoch": 0,
+    "checkpoint_mmd_max_samples": 1024,
+    "checkpoint_mmd_rel_tolerance": 0.25,
+    "initial_demixing": "identity",
+    "fastica_algorithm": "parallel",
+    "fastica_fun": "logcosh",
+    "fastica_max_iter": 5000,
+    "fastica_tol": 0.0001
+  },
+  "metric_differences": {
+    "MSE": 0.0,
+    "|r|": 0.0,
+    "SNR(dB)": 7.105427357601002e-15,
+    "Amari": 1.0043363710132702e-12
+  },
+  "output_max_difference": 0.0,
+  "archived_table_total_seconds": 29.111292799934745,
+  "archived_table_core_seconds": 29.10793809965253,
+  "environment": {
+    "platform": "Windows-10-10.0.22631-SP0",
+    "python": "3.10.4",
+    "torch": "2.5.1+cu118",
+    "cuda_runtime": "11.8",
+    "numpy": "1.23.5",
+    "scipy": "1.14.1",
+    "sklearn": "1.6.1",
+    "gpu": "NVIDIA GeForce RTX 2060",
+    "gpu_bytes": 6442123264,
+    "ram_bytes": 17083187200,
+    "torch_cpu_threads": 6,
+    "cpu_logical": 12,
+    "cpu_physical": 6,
+    "allow_tf32_matmul": false,
+    "float32_matmul_precision": "highest"
+  },
+  "implementation_sha256": {
+    "src/copula_codine_bss_demo.py": "a7e23ecc3cb127fc94b3e6784273c8dff677748c7a3a5207e0a76c57f0d87cb5",
+    "src/codine_experiment_utils.py": "014ff4fd5f0139bed5f19b82bb176e2535aeff40b5c9eb5f17522f4cc30d0b70",
+    "comparators/methodes/keziou_method.py": "95dab37936b8eaf871da1b06f12b14302c94f0a892144c318c42ba5d0467c614"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "method": "ccca",
+  "dtype": "float32",
+  "mode": "baseline",
+  "pid": 37440,
+  "N": 4000,
+  "D": 2,
+  "seed": 0,
+  "theta": 0.9,
+  "status": "ok",
+  "input_hashes": {
+    "X": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "19a89e8f7a8cb7160aa6c932805e6995bb4801ec6ebc2a9f34515a29dc1bc105"
+    },
+    "S": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "f4acfb3bfc117d8f8f6f3e640e63c6215bd4a1b85fffaf97afd9887b69667b07"
+    },
+    "A_eff": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "07d78fee730bceaebe7e43d36890061ba1cdcd15bd345bc3c1ee7e8778502f74"
+    }
+  },
+  "driver_free_bytes_before": 5322571776,
+  "driver_total_bytes_before": 6442123264,
+  "time_total_s": 19.568089300009888,
+  "peak_cuda_allocated_bytes": 332490240,
+  "peak_cuda_reserved_bytes": 455081984,
+  "updates": 500,
+  "stop_reason": "update_cap",
+  "output_hashes": {
+    "Y": {
+      "shape": [
+        4000,
+        2
+      ],
+      "dtype": "float64",
+      "sha256": "8659cbbf8e54edc207552bfff2827af5ad6e01c1607bc909222549b9bb9ec88a"
+    },
+    "W": {
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float32",
+      "sha256": "81022bcdcfba1438fc5fdcad4bcb767178a1e3fba9ad5e947b390d2b41674d78"
+    }
+  },
+  "solver_metadata": {
+    "family": "fgm",
+    "target_mode": "known_parameter",
+    "step": 0.01,
+    "max_updates": 500,
+    "tolerance": 1e-06,
+    "orientation": "cdf",
+    "bandwidth_gradient": "adaptive",
+    "block_size": 2048,
+    "stop_reason": "update_cap",
+    "attempted_updates": 500,
+    "last_parameter": 0.9,
+    "torch_dtype": "float32",
+    "device": "cuda",
+    "original_ccca_fidelity_certified": false,
+    "selection": "last iterate"
+  },
+  "time_core_s": 19.56519550003577,
+  "metrics": {
+    "Method": "ccca float32",
+    "SNR(dB)": 33.18866755839314,
+    "|r|": 0.9997558004277418,
+    "MSE": 0.0004883374630768114,
+    "Amari": 0.022879415087722732,
+    "perm": "[0, 1]",
+    "meta.metric_version": "centered-reference-ls-v1",
+    "source_1.variance": 0.9999999999999861,
+    "source_1.mse": 0.0005788252165448469,
+    "source_1.abs_corr": 0.9997105454997739,
+    "source_1.snr_db": 32.37452557083528,
+    "source_1.beta": 0.9795883923223292,
+    "source_1.mse_identity": 0.0005788252165445016,
+    "source_1.estimate_variance": 1.0415048244894582,
+    "source_1.estimated_column": 0,
+    "source_2.variance": 0.9999999999999657,
+    "source_2.mse": 0.0003978497096087759,
+    "source_2.abs_corr": 0.9998010553557098,
+    "source_2.snr_db": 34.002809545951,
+    "source_2.beta": 1.0021814608321713,
+    "source_2.mse_identity": 0.00039784970960875265,
+    "source_2.estimate_variance": 0.9952551936525074,
+    "source_2.estimated_column": 1,
+    "max_identity_gap": 3.4531839193663316e-16
+  }
+}

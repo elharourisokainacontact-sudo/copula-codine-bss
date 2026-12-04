@@ -1,0 +1,23 @@
+{
+  "seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "N_samples": 1000,
+  "D": 2,
+  "variants": [
+    "independence_lbfgs"
+  ],
+  "max_updates": 500,
+  "step": 0.01,
+  "tolerance": 1e-06,
+  "device": "cuda",
+  "source": "https://arxiv.org/html/2309.07814v3",
+  "reason": "Introduction and conclusion prescribe independence copula for independent sources",
+  "optimizer": "L-BFGS-B",
+  "gtol": 1e-06,
+  "ftol": 1e-12,
+  "maxls": 30,
+  "maxfun": 5000
+}

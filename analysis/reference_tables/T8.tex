@@ -1,0 +1,98 @@
+\begin{table}[!htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\caption{Independent-source reference benchmark. Values are mean \(\pm\) standard deviation over five random seeds; best values are shown in bold.  \revtwo{All times are elapsed total method-call times, including internal preprocessing.}}
+\label{tab:exp1_independent}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Method} & \textbf{SNR (dB)} & \(\boldsymbol{|r|}\) & \textbf{MSE} & \textbf{Amari index} & \textbf{Time (s)} \\
+\midrule
+\revisiontext{ANICA-linear} &
+\(\mathbf{48.21\pm8.20}\) &
+\revisiontext{\(\mathbf{0.999966\pm0.000046}\)} &
+\(\mathbf{6.71\times 10^{-5}\pm9.18\times 10^{-5}}\) &
+\revisiontext{\(\mathbf{0.006063\pm0.004894}\)} &
+\revtwo{\(189.99\pm28.43\)} \\
+
+\revisiontext{DDICA-linear} &
+\revisiontext{\(45.95\pm10.48\)} &
+\revisiontext{\(0.999931\pm0.000078\)} &
+\(1.38\times 10^{-4}\pm1.56\times 10^{-4}\) &
+\revisiontext{\(0.008858\pm0.006531\)} &
+\revtwo{\(50.19\pm0.91\)} \\
+
+DV-ICA &
+\revisiontext{\(42.44\pm7.45\)} &
+\revisiontext{\(0.999886\pm0.000163\)} &
+\(2.28\times 10^{-4}\pm3.26\times 10^{-4}\) &
+\revisiontext{\(0.011666\pm0.009779\)} &
+\revtwo{\(9.59\pm0.35\)} \\
+
+Keziou 2014 &
+\(41.66\pm8.12\) &
+\revisiontext{\(0.999841\pm0.000159\)} &
+\revisiontext{\(3.17\times 10^{-4}\pm3.19\times 10^{-4}\)} &
+\revisiontext{\(0.013879\pm0.009171\)} &
+\revtwo{\(5.68\pm0.10\)} \\
+
+Copula-CODINE BSS &
+\(36.54\pm5.60\) &
+\revisiontext{\(0.999805\pm0.000155\)} &
+\(3.89\times 10^{-4}\pm3.10\times 10^{-4}\) &
+\revisiontext{\(0.017965\pm0.008211\)} &
+\revisiontext{\(32.30\pm1.60\)} \\
+
+FastICA &
+\(39.64\pm6.10\) &
+\revisiontext{\(0.999850\pm0.000160\)} &
+\(3.01\times 10^{-4}\pm3.20\times 10^{-4}\) &
+\revisiontext{\(0.013890\pm0.008817\)} &
+\revtwo{\(\mathbf{0.0116\pm0.0103}\)} \\
+
+RADICAL &
+\(38.32\pm3.78\) &
+\revisiontext{\(0.999886\pm0.000080\)} &
+\revisiontext{\(2.29\times 10^{-4}\pm1.60\times 10^{-4}\)} &
+\revisiontext{\(0.013684\pm0.005385\)} &
+\revtwo{\(0.1081\pm0.0033\)} \\
+
+GB-ICA &
+\(36.45\pm5.66\) &
+\revisiontext{\(0.999784\pm0.000231\)} &
+\revisiontext{\(4.32\times 10^{-4}\pm4.61\times 10^{-4}\)} &
+\revisiontext{\(0.018040\pm0.010350\)} &
+\revtwo{\(125.11\pm1.26\)} \\
+
+JADE &
+\revisiontext{\(32.68\pm4.59\)} &
+\revisiontext{\(0.999589\pm0.000257\)} &
+\(8.21\times 10^{-4}\pm5.14\times 10^{-4}\) &
+\revisiontext{\(0.026211\pm0.010542\)} &
+\revtwo{\(0.0124\pm0.0141\)} \\
+
+\revtwo{CCCA (independence target)} &
+\revtwo{\(41.16\pm5.89\)} &
+\revtwo{\(0.999899\pm0.000127\)} &
+\revtwo{\(2.01\times 10^{-4}\pm2.54\times 10^{-4}\)} &
+\revtwo{\(0.011503\pm0.007726\)} &
+\revtwo{\(50.56\pm0.69\)} \\
+
+\revtwo{ECOPICA} &
+\revtwo{\(37.07\pm5.70\)} &
+\revtwo{\(0.999798\pm0.000231\)} &
+\revtwo{\(4.04\times 10^{-4}\pm4.62\times 10^{-4}\)} &
+\revtwo{\(0.017013\pm0.010990\)} &
+\revtwo{\(0.4542\pm0.0099\)} \\
+
+\revtwo{CorInfoMax} &
+\revtwo{\(26.39\pm14.52\)} &
+\revtwo{\(0.914809\pm0.096379\)} &
+\revtwo{\(1.41\times 10^{-1}\pm1.54\times 10^{-1}\)} &
+\revtwo{\(0.183557\pm0.154241\)} &
+\revtwo{\(0.8686\pm0.0268\)} \\
+\bottomrule
+\end{tabular}}
+\end{table}

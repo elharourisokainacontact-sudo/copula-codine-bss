@@ -1,0 +1,57 @@
+{
+  "cell": "C2",
+  "seed": 1,
+  "D": 3,
+  "profile": [
+    1,
+    2,
+    3
+  ],
+  "rng_states": {
+    "marginals": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 207833532711051698738587646355624148094,
+        "inc": 194290289479364712180083596243593368443
+      },
+      "has_uint32": 0,
+      "uinteger": 0
+    },
+    "copula": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 78669700476101658876083311259769424982,
+        "inc": 194290289479364712180083596243593368443
+      },
+      "has_uint32": 0,
+      "uinteger": 0
+    },
+    "mixing": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 214981266304095708417142360438975249491,
+        "inc": 194290289479364712180083596243593368443
+      },
+      "has_uint32": 0,
+      "uinteger": 0
+    }
+  },
+  "hashes": {
+    "S": "1bdaa77c95c1108cba7f779be854d4b87254d5c5fa1fd6cc19e951c1db1484b4",
+    "X": "aaa9054040f090090ba59dec9cf5250a180ec79de561b0a84d54389b4f79adb7",
+    "A_eff": "41c5847fa4e015b0ece9b0200d2880dc81e97350704e82d2b8d7fba4ce717cd9",
+    "A": "577b7ae6575a8ddd8cc82b800bcce7ad8116d717f90d862d8a0358ccf6885856"
+  },
+  "npz_sha256": "8b4a98175e58684e667404174fbbce1b3d05dc59f1542a095e11311ad7d0e0b8",
+  "pairing": {
+    "S": true,
+    "X": true,
+    "A_eff": true
+  },
+  "empirical_tau": [
+    0.2988080904045202,
+    0.3001109755487774,
+    0.29587325366268313
+  ],
+  "mixing_condition": 1.8166954110578997
+}

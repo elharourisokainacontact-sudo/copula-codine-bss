@@ -1,0 +1,71 @@
+{
+  "tex_sha256": "ede7ac42f47852e1d476e5d4477a188c0edbbfb10e1e0a9970f9b9c4f1eb9237",
+  "pdf_sha256": "dd7585ea690bdefd207ffe4f267dd09b9c43d2eb0a8d582064a1e1f7a970ef25",
+  "new_fixed_bandwidth_runs": 20,
+  "total_sensitivity_runs": 50,
+  "numerical_bandwidth_calls_verified": 128000,
+  "changes_in_red": true,
+  "status": "passed",
+  "previous_tables_preserved": 20,
+  "exp8_unchanged": true,
+  "no_undefined_references": true,
+  "no_overfull_boxes": true,
+  "pdf_pages": 38,
+  "validation": {
+    "status": "passed",
+    "runs": 20,
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "numerical_bandwidth_exactly_constant_within_and_between_batches": true,
+    "checked_bandwidth_calls": 128000,
+    "same_inputs_as_adaptive_sweep": true,
+    "all_nonvaried_config_fields_match": true,
+    "production_code_unchanged": true,
+    "calibration_independently_recomputed_from_observations": true,
+    "max_calibration_formula_abs_error": 6.854534151390368e-08,
+    "calibration": [
+      {
+        "seed": 0,
+        "h1": 0.15740619599819183,
+        "h2": 0.22782079875469208
+      },
+      {
+        "seed": 1,
+        "h1": 0.182386115193367,
+        "h2": 0.2219238430261612
+      },
+      {
+        "seed": 2,
+        "h1": 0.16071102023124695,
+        "h2": 0.2246367335319519
+      },
+      {
+        "seed": 3,
+        "h1": 0.15667890012264252,
+        "h2": 0.22730685770511627
+      },
+      {
+        "seed": 4,
+        "h1": 0.1766970306634903,
+        "h2": 0.22200538218021393
+      }
+    ]
+  },
+  "visual_review": {
+    "status": "passed",
+    "pages": [
+      23,
+      24,
+      25,
+      35,
+      36
+    ],
+    "new_content_and_tables_red": true,
+    "no_clipping_or_overlap": true
+  }
+}

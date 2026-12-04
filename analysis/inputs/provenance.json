@@ -1,0 +1,218 @@
+[
+  {
+    "source": "article_bss_R2/revision_figures_ccca32_20261120/figure_anytime_values.csv",
+    "source_sha256": "7191b5211e1bfcf5820a5e4ad01aa297f6023db78ab62c0453ad1b336d21f33c",
+    "output": "analysis/inputs/anytime_curves.csv",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "source": "article_bss_R2/A7_precision_flops/A5/campaign_20261121/runs.csv",
+    "source_sha256": "4b160d8eae68631ab6765e805751f7caf4d87627ecedc02719620e23cfc8d658",
+    "output": "analysis/inputs/ccca_precision_exp6.csv",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "source": "audit_metrics/revision_20260927/exp6_dimension_audit/resource_summary.csv",
+    "source_sha256": "46afecba9ed394cc32d8ae1edf93fa99c28b962b1ffbf77cd0f96de76d8a6435",
+    "output": "analysis/inputs/dimension_memory.csv",
+    "operation": "byte-for-byte copy"
+  },
+  {
+    "source": "article_bss_R2/supplementary_R2/scaling_runs.csv",
+    "source_sha256": "a5d29e7282b48818893c6b0469dacac16cf372b8bcac62dc61dafefa055eb81b",
+    "output": "analysis/inputs/scaling_extended.csv",
+    "operation": "Concatenate the recorded float32 CCCA extension; no interpolation"
+  },
+  {
+    "source": "article_bss_R2/revision_figures_ccca32_20261120/scaling_float32.csv",
+    "source_sha256": "120a0ef37046dfa371502594c1b118f0d3537153588c677ebce8d0abdf28930e",
+    "output": "analysis/inputs/scaling_extended.csv",
+    "operation": "Concatenate the recorded float32 CCCA extension; no interpolation"
+  },
+  {
+    "source": "A2/outputs/profile/breakdown_blocking.tsv",
+    "source_sha256": "1fcd5410bc75c5279d1423eed7429e27631585afc44208f0fa1b8006737233da",
+    "output": "analysis/inputs/profile_breakdown.csv",
+    "operation": "Parse original cProfile TSV; percent of recorded 55.823 s"
+  },
+  {
+    "source": "A9/outputs/with_flops/run.json",
+    "source_sha256": "4dfd7e12767134a2b97d649b39c285eb8747504a5a9c621b51df28eca7b500cc",
+    "output": "analysis/inputs/instrumented_flops.csv",
+    "operation": "Recorded component FLOPs divided by 800 outer iterations; original analytical formula values"
+  },
+  {
+    "source": "A9/outputs/summary.json",
+    "source_sha256": "aac1444b5b185bdfddcfae9434bfcb1a798c9bd002e0fe9cb6ec1a64a62e5706",
+    "output": "analysis/inputs/instrumented_flops.csv",
+    "operation": "Recorded component FLOPs divided by 800 outer iterations; original analytical formula values"
+  },
+  {
+    "source": "A9/outputs/with_flops/run.json",
+    "source_sha256": "4dfd7e12767134a2b97d649b39c285eb8747504a5a9c621b51df28eca7b500cc",
+    "output": "analysis/inputs/operator_times.csv",
+    "operation": "Recorded fallback operator self/inclusive timings in seconds, not CUDA kernel durations"
+  },
+  {
+    "source": "audit_metrics/revision_20260917/d8_diagnostics/separator_matrices.npz",
+    "source_sha256": "9468b37ca7f1651d2196c85788f55f0f59dec81859b7daab019a7e13d4e7f8ae",
+    "output": "analysis/inputs/d8_spectrum.csv",
+    "operation": "Export recorded separator singular values only"
+  },
+  {
+    "source": "audit_metrics/revision_20260917/visual_diagnostics/copula_cdf_grids.npz",
+    "source_sha256": "9b0cbd686e320e0a6e52a2b149c9b1e800b124bc6dcfd55e2bb1da1b26f9c24c",
+    "output": "analysis/inputs/copula_residual_grids.csv",
+    "operation": "Export recorded 101 by 101 residual grids; no training or re-estimation"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D2_seed0.npz",
+    "source_sha256": "2af85d65623d068adec5b9395867446cdb12c209069f62196638b28f49c7ac49",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D2_seed1.npz",
+    "source_sha256": "b25c6ac476898c71020e3fb9ff1f0fb37dbc29892d8bfc12d5f2597c03ff0ada",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D2_seed2.npz",
+    "source_sha256": "ba9e4aee44c148981c14daf055a10fa4e19baee6795796a82191086428a5b9a8",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D2_seed3.npz",
+    "source_sha256": "3ab8e767ac90bd1912e079dd767af8c7583448c3000bc52c63ac62fdf781d318",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D2_seed4.npz",
+    "source_sha256": "e3f9e4cc8630e4d9ebd875608ee39d34a3e932b98f8b2c581ec93f1a67c8ebb4",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D3_seed0.npz",
+    "source_sha256": "1895e511846c70ddae8ff141a2fe157c47f1929d3059584ebc4456e0c17f3d53",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D3_seed1.npz",
+    "source_sha256": "c9d02c925e5aa7d5cb15585dabe13f554573aa5fd554bf2a14f7337e6aa16fc6",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D3_seed2.npz",
+    "source_sha256": "9fb554a90203d9f49ec9b4a565e1bfb619655404d0350cd9cbdcb3897f62f723",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D3_seed3.npz",
+    "source_sha256": "2d1797a71385a24a65b82f8daa0ab36397ad1e732e63d2378689e024cc47a82d",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D3_seed4.npz",
+    "source_sha256": "24725dea0bd173f4ae4b0fa8af76bfd545fc98ae2e6d41b40896cf4a27a406b1",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D5_seed0.npz",
+    "source_sha256": "b7f100f44ccbe3d620f760a72fa2592d11482f2dba0ddea65d1e77b530d00bd0",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D5_seed1.npz",
+    "source_sha256": "c27de1504e4a6901749ebaac68d770ec38160141d1f8494caf7983fb6c75087a",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D5_seed2.npz",
+    "source_sha256": "4dc62473838fa67190a607b29bbf93cc28708bbb417e1e21f618d5f7b0621525",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D5_seed3.npz",
+    "source_sha256": "db281972cc6af656e6485ce3593b5aef98bdfe67f973695aa4ef224c657a3d10",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D5_seed4.npz",
+    "source_sha256": "134e9f8f63449444cb59bf0ca407b69aa96c4312aa5887dc589489531680dbdc",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D8_seed0.npz",
+    "source_sha256": "134326807c7a074792666f8703ff45f9a9b37d3975b4947f2b575e8d219fc03b",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D8_seed1.npz",
+    "source_sha256": "70e5db71cd0fe44b96b7a6a0458ff543acee6ec425bf3ba45ab40c28631c1f73",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D8_seed2.npz",
+    "source_sha256": "831e2e63c8c59e9265d1a0a7ab6c7730fdd6a73fc131a270cdcaa94cf4fa6c13",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D8_seed3.npz",
+    "source_sha256": "3e87a265848ea9e070cfd0820d6f988d189f4339c811ed55ca145d8c0d58267e",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D8_seed4.npz",
+    "source_sha256": "df26b7dd28919fe70e14e0bb03803fbb3b9f67257ffcd684823a0a4b08eaa870",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D10_seed0.npz",
+    "source_sha256": "e8ab42bb035990c411dc09946deebf21618585880dd351bcfffcea0db2bd9715",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D10_seed1.npz",
+    "source_sha256": "057997168e3b916da40a46495171694d2a805e6930fa53dde83747903eef0351",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D10_seed2.npz",
+    "source_sha256": "d003f52c31cecb33a6338c97c738f90ac1f07175c550636eddc723e7bce26184",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D10_seed3.npz",
+    "source_sha256": "45bd376f7f40d3a2ad7980665261504b546b6b6d1aa272093e0cec61d07f3f9e",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  },
+  {
+    "source": "article_bss_R2/R2_2_stationarity/outputs/D10_seed4.npz",
+    "source_sha256": "c920f3978b53584f707cd918fb948e90015790cdf4621319a9d9ddfa5b51d452",
+    "output": "analysis/inputs/stationarity_curves.csv",
+    "operation": "Frobenius change over a rolling 100-update window; identity at update zero; verified at all CSV checkpoints"
+  }
+]

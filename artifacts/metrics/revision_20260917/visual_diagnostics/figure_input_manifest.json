@@ -1,0 +1,50 @@
+[
+  {
+    "path": "artifacts/metrics/revision_20260917/d8_diagnostics/original_checkpoints.csv",
+    "sha256": "96bfd979eb15e58db9d70a840162ce608c9c218e0b8b17aad0eda4b43887326e"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/d8_diagnostics/per_source_metrics.csv",
+    "sha256": "d7ec1ae63c4d765befad6aa30549d5f8c05cf0575568b6140a3a1932514fd9ff"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/d8_diagnostics/retained_separator_metrics.csv",
+    "sha256": "3c30a898bf72cb2ad5b005dd3fa82546eb29f6f0488747baf58bf36cad3d73f0"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/fixed_bandwidth_control/per_seed_results.csv",
+    "sha256": "9f0b466ec4648250ce7773289f97c010755579d2ee356cd279b41731dfe83f6d"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/rank_copula_evaluation/existing_outputs_per_seed.csv",
+    "sha256": "c5832c39a89edeb5b79196b52c25f98ab99f869fdbb1893e76e55112a749488a"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/smoothing_sensitivity/alpha1_batch1024_seed0.json",
+    "sha256": "0891f19503e02620f64673deccdc73285da5614c83ad5e8b8b6a3c268d78db46"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/smoothing_sensitivity/alpha1_batch1024_seed1.json",
+    "sha256": "4ce9b7c6709130fc6ed7e819646dfdc2507ee34650fd285fe5389b8ecc176733"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/smoothing_sensitivity/alpha1_batch1024_seed2.json",
+    "sha256": "452ae8d5ba06e6a7314dedede61a0b08bb4d8c0b7d1ffe3a19d7a5f4183dab85"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/smoothing_sensitivity/alpha1_batch1024_seed3.json",
+    "sha256": "9a2472832b136618661f35b048aea505b39f460e794b279760c0d0d787eb7a57"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/smoothing_sensitivity/alpha1_batch1024_seed4.json",
+    "sha256": "ef5c293313b020939fa98746141e4f86cabfd50646e490c180452fa6cc08be2b"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/smoothing_sensitivity/per_seed_results.csv",
+    "sha256": "eae6e24ad43d858eb8e9f5b56ba501d86ab88129d2cb7e6fd042bbc33ab41695"
+  },
+  {
+    "path": "artifacts/metrics/revision_20260917/table7_resources/resource_runs.csv",
+    "sha256": "579910c4cd5c6dbf90e5c4aba259d7c35060bfeb15a7f1aad3a70efb95b8eaf0"
+  }
+]

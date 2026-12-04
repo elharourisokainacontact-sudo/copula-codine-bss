@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "seed": 1,
+  "completed_seeds": [
+    0,
+    1
+  ],
+  "unexecuted_seeds": [
+    2,
+    3,
+    4
+  ],
+  "protected_files_unchanged": 5095,
+  "validated_implementation_unchanged": true,
+  "seed0_unchanged": true,
+  "pairing_gaps": {
+    "empirical_tau_mean": 0.0,
+    "mixing_condition_number": 0.0
+  },
+  "cpu_metric_reevaluation_gaps": {
+    "SNR(dB)": 0.0,
+    "|r|": 0.0,
+    "MSE": 0.0,
+    "Amari": 0.0
+  },
+  "all_per_source_fields_exactly_reproduced": true,
+  "metric_version": "centered-reference-ls-v1",
+  "original_csv_columns_preserved": true,
+  "gpu_attempts": 1,
+  "block_size": 2048,
+  "result_json_sha256": "3f3bec4d00aba09b6cad062614b0987c59a7193f5d411ad57b73403aa85d44ed",
+  "runs_csv_sha256": "94cad0895001f26e5b908acd35363e554ef255c1b4d837d071abf68628e74d89",
+  "report_sha256": "07d0673259617c924516f9435a93cba0f3067baa1fe6da36335f71e0009d8793"
+}
